@@ -35,6 +35,6 @@
 <rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">平均 124.06，標準差 34.30（除以 6）</text>
 <text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">差異程度＝34.30÷124.06＝27.65%</text>
-<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">要幾站：(27.65÷8)²＝11.94 → 12</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">要幾站：(27.65÷8)²≈11.9 → 12</text>
 <text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">已有 7 站，再增設 5 站</text>
 </svg>

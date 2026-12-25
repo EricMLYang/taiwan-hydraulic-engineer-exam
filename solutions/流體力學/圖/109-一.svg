@@ -26,5 +26,5 @@
 <text x="300" y="134" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓力 kN/m²</text>
 <rect x="12.0" y="336.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">介面：0.66×9.8×5.2＝33.6</text>
-<text x="24" y="383" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">桶底：33.6＋9.8×0.9＝42.5</text>
+<text x="24" y="383" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">桶底：33.63＋9.8×0.9＝42.5</text>
 </svg>

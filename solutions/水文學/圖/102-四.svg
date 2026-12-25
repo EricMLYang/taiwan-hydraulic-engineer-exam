@@ -34,6 +34,6 @@
 <rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">36 年的 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>：1.516、2.976、3.590</text>
 <text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">斜率＝標準差＝2500÷2.074＝1205</text>
-<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">50 年：3173＋2.976×1205＝6760 cms</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">50 年：3173＋2.976×1205≈6760 cms</text>
 <text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">5 年內來 2 次以上：0.38%</text>
 </svg>

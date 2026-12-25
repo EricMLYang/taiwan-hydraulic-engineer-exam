@@ -36,7 +36,7 @@
 <text x="323.889" y="91.6" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">剛開始，吸得快</text>
 <text x="122.5" y="223.6" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">水吸越多，越接近 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan></text>
 <rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
-<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">斜率＝1.51÷0.139＝10.83</text>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">斜率＝1.51÷0.1394＝10.83</text>
 <text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">10.83÷12.0＝0.903 cm（吸力×含水量差）</text>
 <text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">含水量差＝0.4×(1－0.5)＝0.2</text>
 <text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">吸力 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ψ</tspan>＝0.903÷0.2＝4.5 cm</text>

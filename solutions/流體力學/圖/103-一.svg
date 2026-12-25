@@ -33,5 +33,5 @@
 <text x="242" y="352" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">水銀</text>
 <rect x="12.0" y="384.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="409" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">摩擦用掉 9.14 m 油柱，把水銀壓低一邊</text>
-<text x="24" y="431" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>＝9.14÷(13.6/0.87－1)＝0.624 m</text>
+<text x="24" y="431" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>＝9.137÷(13.6/0.87－1)＝0.624 m</text>
 </svg>

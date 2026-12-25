@@ -23,7 +23,7 @@
 <rect x="12.0" y="276.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="301" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">岩塊重 246.4，往下滑 174.2＋0.9＝175.1</text>
 <text x="24" y="323" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">壓住＝174.2－20.8－0.9＝152.5</text>
-<text x="24" y="345" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">抗滑＝10×8.485＋152.5×0.577＝172.9</text>
+<text x="24" y="345" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">抗滑＝10×8.485＋152.53×0.5774＝172.9</text>
 <text x="24" y="367" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">安全係數＝172.9÷175.1＝0.99，會滑</text>
 <text x="24" y="389" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">沒有水的話：1.06　（力的單位 kN/m）</text>
 </svg>

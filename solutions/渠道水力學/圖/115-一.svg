@@ -20,7 +20,7 @@
 <polygon points="327.1,90.0 321.1,93.1 321.1,86.9" fill="#b4bfcd"/>
 <text x="180" y="84" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">水面寬 4.24 m</text>
 <rect x="12.0" y="250.0" width="336.0" height="132.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
-<text x="24" y="275" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan>＝1.77＋1.13×2＝4.02 m²</text>
+<text x="24" y="275" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan>＝1.767＋1.125×2＝4.02 m²</text>
 <text x="24" y="297" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan>，剛好是水深的一半＝0.75 m</text>
 <text x="24" y="319" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">T</tspan>＝4.017/4.243＝0.947 m</text>
 <text x="24" y="341" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">剪應力＝9810×0.75×0.0004＝2.94 N/m²</text>
