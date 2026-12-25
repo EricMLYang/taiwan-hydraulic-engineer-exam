@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="892" viewBox="0 0 360 446" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>最高的水位，是一層一層疊上去的</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="446" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">最高的水位，是一層一層疊上去的</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">堤頂高度 ＝ 潮位 ＋ 暴潮 ＋ 溯升 ＋ 餘裕</text>
+<rect x="0.0" y="300.0" width="262.0" height="40.0" rx="0" fill="#143b5c"/>
+<text x="12" y="325" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">平均海面</text>
+<rect x="0.0" y="262.0" width="262.0" height="38.0" rx="0" fill="#1b5580"/>
+<text x="12" y="286" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">天文潮：月亮、太陽</text>
+<rect x="0.0" y="204.0" width="262.0" height="58.0" rx="0" fill="#2f8fd0"/>
+<text x="12" y="238" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">暴潮：颱風</text>
+<rect x="0.0" y="150.0" width="262.0" height="54.0" rx="0" fill="#7cc4ff"/>
+<text x="12" y="182" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="start">波浪溯升</text>
+<line x1="0.0" y1="120.0" x2="262.0" y2="120.0" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="12" y="140" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">餘裕</text>
+<text x="12" y="110" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">堤頂高度</text>
+<path d="M222.0 340.0L262.0 120.0L296.0 120.0L330.0 340.0Z" fill="#56637d"/>
+<rect x="0.0" y="340.0" width="360.0" height="10.0" rx="0" fill="#7a5f43"/>
+<text x="278" y="240" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">海堤</text>
+<rect x="12.0" y="362.0" width="336.0" height="72.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="388" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">暴潮：低氣壓吸高海面，強風把水推向岸</text>
+<text x="24" y="416" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">異常潮位 ＝ 實際潮位 − 天文潮預測</text>
+</svg>

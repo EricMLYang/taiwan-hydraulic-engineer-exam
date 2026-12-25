@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 360 560" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>海堤受什麼力？位置決定大小</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="560" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">海堤受什麼力？位置決定大小</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">上：受力　下：三個位置的波壓</text>
+<rect x="0.0" y="142.0" width="132.0" height="120.0" rx="0" fill="url(#w)"/>
+<rect x="228.0" y="142.0" width="132.0" height="120.0" rx="0" fill="url(#w)"/>
+<path d="M0.0 170.0L0.0 145.9L3.0 143.8L6.0 141.4L9.0 138.7L12.0 136.0L15.0 133.3L18.0 130.6L21.0 128.2L24.0 126.1L27.0 124.4L30.0 123.1L33.0 122.3L36.0 122.0L39.0 122.3L42.0 123.1L45.0 124.4L48.0 126.1L51.0 128.2L54.0 130.6L57.0 133.3L60.0 136.0L63.0 138.7L66.0 141.4L69.0 143.8L72.0 145.9L75.0 147.6L78.0 148.9L81.0 149.7L84.0 150.0L87.0 149.7L90.0 148.9L93.0 147.6L96.0 145.9L99.0 143.8L102.0 141.4L105.0 138.7L108.0 136.0L111.0 133.3L114.0 130.6L117.0 128.2L120.0 126.1L123.0 124.4L126.0 123.1L129.0 122.3L132.0 122.0L132.0 170.0Z" fill="url(#w)"/>
+<path d="M0.0 145.9L3.0 143.8L6.0 141.4L9.0 138.7L12.0 136.0L15.0 133.3L18.0 130.6L21.0 128.2L24.0 126.1L27.0 124.4L30.0 123.1L33.0 122.3L36.0 122.0L39.0 122.3L42.0 123.1L45.0 124.4L48.0 126.1L51.0 128.2L54.0 130.6L57.0 133.3L60.0 136.0L63.0 138.7L66.0 141.4L69.0 143.8L72.0 145.9L75.0 147.6L78.0 148.9L81.0 149.7L84.0 150.0L87.0 149.7L90.0 148.9L93.0 147.6L96.0 145.9L99.0 143.8L102.0 141.4L105.0 138.7L108.0 136.0L111.0 133.3L114.0 130.6L117.0 128.2L120.0 126.1L123.0 124.4L126.0 123.1L129.0 122.3L132.0 122.0" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="228.0" y1="142.0" x2="360.0" y2="142.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M88.0 262.0L118.0 232.0L242.0 232.0L272.0 262.0Z" fill="#56637d"/>
+<rect x="132.0" y="96.0" width="96.0" height="136.0" rx="0" fill="#8f96a8"/>
+<rect x="0.0" y="262.0" width="360.0" height="14.0" rx="0" fill="#d9b36c"/>
+<line x1="100.0" y1="126.0" x2="121.0" y2="126.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="130.0,126.0 121.0,130.7 121.0,121.3" fill="#ff9b85"/>
+<line x1="88.0" y1="148.0" x2="121.0" y2="148.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="130.0,148.0 121.0,152.7 121.0,143.3" fill="#ff9b85"/>
+<line x1="94.0" y1="172.0" x2="121.0" y2="172.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="130.0,172.0 121.0,176.7 121.0,167.3" fill="#ff9b85"/>
+<line x1="99.0" y1="196.0" x2="121.0" y2="196.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="130.0,196.0 121.0,200.7 121.0,191.3" fill="#ff9b85"/>
+<line x1="103.0" y1="220.0" x2="121.0" y2="220.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="130.0,220.0 121.0,224.7 121.0,215.3" fill="#ff9b85"/>
+<text x="52" y="172" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">波壓</text>
+<line x1="180.0" y1="112.0" x2="180.0" y2="150.0" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+<polygon points="180.0,162.0 173.8,150.0 186.2,150.0" fill="#f4f7fb"/>
+<text x="192" y="132" font-size="14" fill="#10151f" font-weight="800" text-anchor="start">自重</text>
+<line x1="144.0" y1="256.0" x2="144.0" y2="239.0" stroke="#d0b3ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="144.0,232.0 147.6,239.0 140.4,239.0" fill="#d0b3ff"/>
+<line x1="162.0" y1="256.0" x2="162.0" y2="243.0" stroke="#d0b3ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="162.0,236.0 165.6,243.0 158.4,243.0" fill="#d0b3ff"/>
+<line x1="180.0" y1="256.0" x2="180.0" y2="247.0" stroke="#d0b3ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="180.0,240.0 183.6,247.0 176.4,247.0" fill="#d0b3ff"/>
+<line x1="198.0" y1="256.0" x2="198.0" y2="251.0" stroke="#d0b3ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="198.0,244.0 201.6,251.0 194.4,251.0" fill="#d0b3ff"/>
+<line x1="216.0" y1="256.0" x2="216.0" y2="255.0" stroke="#d0b3ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="216.0,248.0 219.6,255.0 212.4,255.0" fill="#d0b3ff"/>
+<text x="180" y="222" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">揚壓力</text>
+<line x1="240.0" y1="160.0" x2="238.0" y2="160.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="230.0,160.0 238.0,155.8 238.0,164.2" fill="#f4f7fb"/>
+<line x1="250.0" y1="184.0" x2="238.0" y2="184.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="230.0,184.0 238.0,179.8 238.0,188.2" fill="#f4f7fb"/>
+<line x1="260.0" y1="210.0" x2="238.0" y2="210.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="230.0,210.0 238.0,205.8 238.0,214.2" fill="#f4f7fb"/>
+<text x="302" y="190" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">靜水壓</text>
+<rect x="12.0" y="290.0" width="108.0" height="176.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="66" y="312" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">I 深水</text>
+<rect x="88.0" y="330.0" width="14.0" height="96.0" rx="0" fill="#8f96a8"/>
+<path d="M87.0 334.0L74.0 352.0L75.0 394.0L77.0 422.0L87.0 422.0L87.0 334.0Z" fill="#ff9b85" opacity="0.85"/>
+<text x="66" y="450" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">重複波，平緩</text>
+<rect x="126.0" y="290.0" width="108.0" height="176.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="312" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">II 淺水</text>
+<rect x="202.0" y="330.0" width="14.0" height="96.0" rx="0" fill="#8f96a8"/>
+<path d="M201.0 334.0L177.0 358.0L181.0 394.0L185.0 422.0L201.0 422.0L201.0 334.0Z" fill="#ff9b85" opacity="0.85"/>
+<text x="180" y="450" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">浪變高，力變大</text>
+<rect x="240.0" y="290.0" width="108.0" height="176.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="294" y="312" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">III 碎波帶</text>
+<rect x="316.0" y="330.0" width="14.0" height="96.0" rx="0" fill="#8f96a8"/>
+<path d="M315.0 334.0L305.0 350.0L257.0 362.0L299.0 378.0L303.0 422.0L315.0 422.0L315.0 334.0Z" fill="#ff9b85" opacity="0.85"/>
+<text x="294" y="450" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">直接撞擊，最大</text>
+<rect x="12.0" y="476.0" width="336.0" height="72.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="502" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">浪在堤前碎掉，會像鎚子敲一下：</text>
+<text x="24" y="530" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">時間很短，力量卻最大</text>
+</svg>

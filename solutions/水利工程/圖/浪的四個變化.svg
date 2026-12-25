@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="992" viewBox="0 0 360 496" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>浪靠岸的四個變化</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="496" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">浪靠岸的四個變化</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每一種都會改變海堤要承受的力</text>
+<rect x="12.0" y="68.0" width="164.0" height="202.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="94" y="93" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">淺化</text>
+<text x="94" y="258" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">變慢、變短、變高</text>
+<rect x="184.0" y="68.0" width="164.0" height="202.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="266" y="93" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">折射</text>
+<text x="266" y="258" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">轉彎，趨近平行海岸</text>
+<rect x="12.0" y="280.0" width="164.0" height="202.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="94" y="305" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">繞射</text>
+<text x="94" y="470" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">繞進堤後的遮蔽區</text>
+<rect x="184.0" y="280.0" width="164.0" height="202.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="266" y="305" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">碎波</text>
+<text x="266" y="470" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">波高到水深的 0.78 倍</text>
+<path d="M16.0 236.0L16.0 147.1L17.5 147.4L19.0 147.9L20.5 148.6L22.0 149.4L23.5 150.4L25.0 151.4L26.5 152.5L28.0 153.6L29.5 154.6L31.0 155.4L32.5 156.2L34.0 156.7L35.5 157.1L37.0 157.1L38.5 157.0L40.0 156.5L41.5 155.9L43.0 155.0L44.5 154.0L46.0 152.8L47.5 151.6L49.0 150.4L50.5 149.2L52.0 148.2L53.5 147.4L55.0 146.8L56.5 146.5L58.0 146.5L59.5 146.8L61.0 147.5L62.5 148.4L64.0 149.6L65.5 151.0L67.0 152.4L68.5 153.9L70.0 155.3L71.5 156.5L73.0 157.4L74.5 158.0L76.0 158.2L77.5 157.9L79.0 157.3L80.5 156.2L82.0 154.8L83.5 153.2L85.0 151.4L86.5 149.6L88.0 148.0L89.5 146.6L91.0 145.6L92.5 145.1L94.0 145.1L95.5 145.7L97.0 146.9L98.5 148.5L100.0 150.5L101.5 152.7L103.0 154.8L104.5 156.8L106.0 158.4L107.5 159.5L109.0 159.8L110.5 159.4L112.0 158.3L113.5 156.5L115.0 154.2L116.5 151.6L118.0 148.9L119.5 146.5L121.0 144.6L122.5 143.4L124.0 143.2L125.5 144.1L127.0 145.8L128.5 148.4L130.0 151.5L131.5 154.7L133.0 157.8L134.5 160.1L136.0 161.5L137.5 161.7L139.0 160.6L140.5 158.2L142.0 154.9L143.5 151.0L145.0 147.1L146.5 143.9L148.0 141.8L149.5 141.2L151.0 142.3L152.5 145.1L154.0 149.1L155.5 153.7L157.0 158.2L158.5 161.8L160.0 163.7L161.5 163.5L163.0 161.1L164.5 156.8L166.0 151.5L167.5 146.0L169.0 141.6L170.5 139.3L172.0 139.7L172.0 236.0Z" fill="url(#w)"/>
+<path d="M16.0 147.1L17.5 147.4L19.0 147.9L20.5 148.6L22.0 149.4L23.5 150.4L25.0 151.4L26.5 152.5L28.0 153.6L29.5 154.6L31.0 155.4L32.5 156.2L34.0 156.7L35.5 157.1L37.0 157.1L38.5 157.0L40.0 156.5L41.5 155.9L43.0 155.0L44.5 154.0L46.0 152.8L47.5 151.6L49.0 150.4L50.5 149.2L52.0 148.2L53.5 147.4L55.0 146.8L56.5 146.5L58.0 146.5L59.5 146.8L61.0 147.5L62.5 148.4L64.0 149.6L65.5 151.0L67.0 152.4L68.5 153.9L70.0 155.3L71.5 156.5L73.0 157.4L74.5 158.0L76.0 158.2L77.5 157.9L79.0 157.3L80.5 156.2L82.0 154.8L83.5 153.2L85.0 151.4L86.5 149.6L88.0 148.0L89.5 146.6L91.0 145.6L92.5 145.1L94.0 145.1L95.5 145.7L97.0 146.9L98.5 148.5L100.0 150.5L101.5 152.7L103.0 154.8L104.5 156.8L106.0 158.4L107.5 159.5L109.0 159.8L110.5 159.4L112.0 158.3L113.5 156.5L115.0 154.2L116.5 151.6L118.0 148.9L119.5 146.5L121.0 144.6L122.5 143.4L124.0 143.2L125.5 144.1L127.0 145.8L128.5 148.4L130.0 151.5L131.5 154.7L133.0 157.8L134.5 160.1L136.0 161.5L137.5 161.7L139.0 160.6L140.5 158.2L142.0 154.9L143.5 151.0L145.0 147.1L146.5 143.9L148.0 141.8L149.5 141.2L151.0 142.3L152.5 145.1L154.0 149.1L155.5 153.7L157.0 158.2L158.5 161.8L160.0 163.7L161.5 163.5L163.0 161.1L164.5 156.8L166.0 151.5L167.5 146.0L169.0 141.6L170.5 139.3L172.0 139.7" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16.0 236.0L16.0 230.0L172.0 170.0L172.0 236.0Z" fill="#d9b36c"/>
+<rect x="188.0" y="106.0" width="156.0" height="96.0" rx="0" fill="#174a72"/>
+<rect x="188.0" y="202.0" width="156.0" height="34.0" rx="0" fill="#d9b36c"/>
+<line x1="188.0" y1="150.0" x2="290.0" y2="106.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.0" y1="168.0" x2="344.0" y2="116.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.0" y1="181.0" x2="344.0" y2="147.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.0" y1="191.0" x2="344.0" y2="171.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.0" y1="198.0" x2="344.0" y2="189.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<line x1="214.0" y1="112.0" x2="227.4" y2="134.3" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="232.0,142.0 223.4,136.7 231.4,131.9" fill="#ffd166"/>
+<text x="266" y="226" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">沙灘</text>
+<rect x="16.0" y="318.0" width="156.0" height="130.0" rx="0" fill="#174a72"/>
+<rect x="16.0" y="362.0" width="88.0" height="11.0" rx="0" fill="#56637d"/>
+<line x1="16.0" y1="326.0" x2="172.0" y2="326.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<line x1="16.0" y1="340.0" x2="172.0" y2="340.0" stroke="#9fc4e0" stroke-width="2" stroke-linecap="round"/>
+<path d="M172 386H104A18 18 0 0 1 87.1 374.1" fill="none" stroke="#9fc4e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 404H104A36 36 0 0 1 70.2 380.2" fill="none" stroke="#9fc4e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 422H104A54 54 0 0 1 53.2 386.4" fill="none" stroke="#9fc4e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 440H104A72 72 0 0 1 36.3 392.5" fill="none" stroke="#9fc4e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="357" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">防波堤</text>
+<rect x="188.0" y="318.0" width="156.0" height="130.0" rx="0" fill="none"/>
+<path d="M188 380C206 380 214 352 236 350C262 346 276 360 270 378C264 366 250 366 250 384C262 392 290 384 344 386V448H188Z" fill="url(#w)" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M188.0 448.0L188.0 436.0L344.0 400.0L344.0 448.0Z" fill="#d9b36c"/>
+<line x1="212.0" y1="334.0" x2="253.0" y2="334.0" stroke="#ffd166" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="262.0,334.0 253.0,338.7 253.0,329.3" fill="#ffd166"/>
+</svg>

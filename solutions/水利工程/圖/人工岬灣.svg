@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="828" viewBox="0 0 360 414" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>人工岬灣：兩個岬頭，夾出一彎沙灘</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="414" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">人工岬灣：兩個岬頭，夾出一彎沙灘</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從天上往下看</text>
+<rect x="0.0" y="70.0" width="360.0" height="240.0" rx="0" fill="#174a72"/>
+<line x1="0.0" y1="90.0" x2="360.0" y2="90.0" stroke="#9fc4e0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="0.0" y1="110.0" x2="360.0" y2="110.0" stroke="#9fc4e0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="0.0" y1="130.0" x2="360.0" y2="130.0" stroke="#9fc4e0" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M0 236C24 236 44 224 62 192L62 310H0Z" fill="#d9b36c"/>
+<path d="M360 236C336 236 316 224 298 192L298 310H360Z" fill="#d9b36c"/>
+<path d="M84 176C104 262 256 262 276 176L298 192V310H62V192Z" fill="#d9b36c"/>
+<path d="M110.0 159.0C127.0 206 233.0 206 250.0 159.0" fill="none" stroke="#9fc4e0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M117.2 153.6C132.4 188 227.6 188 242.8 153.6" fill="none" stroke="#9fc4e0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="48.0" y1="166.0" x2="98.0" y2="166.0" stroke="#56637d" stroke-width="14" stroke-linecap="round"/>
+<line x1="73.0" y1="166.0" x2="73.0" y2="236.0" stroke="#56637d" stroke-width="12" stroke-linecap="round"/>
+<line x1="262.0" y1="166.0" x2="312.0" y2="166.0" stroke="#56637d" stroke-width="14" stroke-linecap="round"/>
+<line x1="287.0" y1="166.0" x2="287.0" y2="236.0" stroke="#56637d" stroke-width="12" stroke-linecap="round"/>
+<line x1="0.0" y1="214.0" x2="360.0" y2="214.0" stroke="#ff9b85" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="180" y="231" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">原本的海岸線</text>
+<text x="180" y="286" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="middle">彎月形的穩定沙灘</text>
+<text x="73" y="152" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">岬頭</text>
+<text x="287" y="152" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">岬頭</text>
+<rect x="12.0" y="320.0" width="336.0" height="82.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="346" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">浪繞過岬頭，轉彎後正面打到岸上</text>
+<text x="24" y="369" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">不再斜斜推著砂走，砂就留住了</text>
+<text x="24" y="392" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">穩定之後，比較少需要補砂</text>
+</svg>

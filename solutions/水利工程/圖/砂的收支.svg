@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>海岸是砂的存摺</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">海岸是砂的存摺</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">進來的比出去的少，海岸就後退</text>
+<path d="M110.0 176.0L250.0 176.0L270.0 206.0L90.0 206.0Z" fill="#d9b36c"/>
+<text x="180" y="197" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">沙灘</text>
+<text x="12" y="104" font-size="14" fill="#8fe3b0" font-weight="400" text-anchor="start">河川送來的砂</text>
+<line x1="108.0" y1="99.0" x2="141.6" y2="158.2" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="146.0,166.0 137.5,160.5 145.6,155.9" fill="#8fe3b0"/>
+<text x="12" y="140" font-size="14" fill="#8fe3b0" font-weight="400" text-anchor="start">上游漂來的砂</text>
+<line x1="108.0" y1="135.0" x2="139.4" y2="163.9" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="146.0,170.0 136.2,167.3 142.6,160.5" fill="#8fe3b0"/>
+<text x="348" y="104" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="end">漂到下游</text>
+<line x1="214.0" y1="166.0" x2="253.0" y2="108.5" stroke="#ff9b85" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="258.0,101.0 256.8,111.1 249.1,105.8" fill="#ff9b85"/>
+<text x="348" y="140" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="end">捲到外海</text>
+<line x1="214.0" y1="170.0" x2="270.0" y2="141.1" stroke="#ff9b85" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="278.0,137.0 272.1,145.3 267.9,137.0" fill="#ff9b85"/>
+<rect x="12.0" y="226.0" width="164.0" height="82.0" rx="10" fill="#182234" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="94" y="259" font-size="16" fill="#8fe3b0" font-weight="800" text-anchor="middle">砂變少</text>
+<text x="94" y="286" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">水庫攔砂、河川採砂</text>
+<rect x="184.0" y="226.0" width="164.0" height="82.0" rx="10" fill="#182234" stroke="#ffd166" stroke-width="1.5"/>
+<text x="266" y="259" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">路被擋</text>
+<text x="266" y="286" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">突堤、港口攔住漂沙</text>
+<rect x="12.0" y="318.0" width="164.0" height="82.0" rx="10" fill="#182234" stroke="#ff9b85" stroke-width="1.5"/>
+<text x="94" y="351" font-size="16" fill="#ff9b85" font-weight="800" text-anchor="middle">地變低</text>
+<text x="94" y="378" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">抽地下水，地層下陷</text>
+<rect x="184.0" y="318.0" width="164.0" height="82.0" rx="10" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="266" y="351" font-size="16" fill="#7cc6ff" font-weight="800" text-anchor="middle">海變高</text>
+<text x="266" y="378" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">海平面上升、颱風暴潮</text>
+</svg>

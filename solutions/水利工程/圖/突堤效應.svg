@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="784" viewBox="0 0 360 392" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>突堤效應：一邊堆，一邊被刷</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="392" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">突堤效應：一邊堆，一邊被刷</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從天上往下看</text>
+<rect x="0.0" y="70.0" width="360.0" height="240.0" rx="0" fill="#174a72"/>
+<path d="M0.0 110.0L360.0 78.0" fill="none" stroke="#9fc4e0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0.0 132.0L360.0 100.0" fill="none" stroke="#9fc4e0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0.0 154.0L360.0 122.0" fill="none" stroke="#9fc4e0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 236C70 234 130 214 170 176V310H0Z" fill="#d9b36c"/>
+<path d="M182 288C220 284 270 252 360 236V310H182Z" fill="#d9b36c"/>
+<rect x="169.0" y="140.0" width="14.0" height="170.0" rx="0" fill="#56637d"/>
+<line x1="0.0" y1="236.0" x2="360.0" y2="236.0" stroke="#ff9b85" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="24.0" y1="168.0" x2="118.0" y2="168.0" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+<polygon points="132.0,168.0 118.0,175.3 118.0,160.7" fill="#ffd166"/>
+<text x="78" y="158" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">漂沙方向</text>
+<text x="92" y="268" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">上游堆砂</text>
+<text x="222" y="256" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">下游侵蝕</text>
+<text x="196" y="156" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">突堤</text>
+<text x="352" y="226" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="end">原本的岸線</text>
+<rect x="12.0" y="320.0" width="336.0" height="60.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="344" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">砂被突堤攔住，送不到下游</text>
+<text x="180" y="368" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">下游繼續被帶走砂，又沒有新的補進來</text>
+</svg>

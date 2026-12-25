@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="992" viewBox="0 0 360 496" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>溯升、回降、越波</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="496" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">溯升、回降、越波</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">浪沖上堤面，又退下來</text>
+<path d="M0.0 262.0L0.0 204.0L168.0 204.0L108.0 262.0Z" fill="url(#w)"/>
+<path d="M0.0 214.0L0.0 192.4L3.0 189.3L6.0 186.5L9.0 184.3L12.0 182.8L15.0 182.0L18.0 182.2L21.0 183.2L24.0 185.0L27.0 187.4L30.0 190.3L33.0 193.5L36.0 196.7L39.0 199.7L42.0 202.3L45.0 204.3L48.0 205.6L51.0 206.0L54.0 205.6L57.0 204.3L60.0 202.3L63.0 199.7L66.0 196.7L69.0 193.5L72.0 190.3L75.0 187.4L78.0 185.0L81.0 183.2L84.0 182.2L87.0 182.0L90.0 182.8L93.0 184.3L96.0 186.5L99.0 189.3L102.0 192.4L105.0 195.6L108.0 198.7L111.0 201.5L114.0 203.7L117.0 205.2L120.0 206.0L123.0 205.8L126.0 204.8L126.0 214.0Z" fill="url(#w)"/>
+<path d="M0.0 192.4L3.0 189.3L6.0 186.5L9.0 184.3L12.0 182.8L15.0 182.0L18.0 182.2L21.0 183.2L24.0 185.0L27.0 187.4L30.0 190.3L33.0 193.5L36.0 196.7L39.0 199.7L42.0 202.3L45.0 204.3L48.0 205.6L51.0 206.0L54.0 205.6L57.0 204.3L60.0 202.3L63.0 199.7L66.0 196.7L69.0 193.5L72.0 190.3L75.0 187.4L78.0 185.0L81.0 183.2L84.0 182.2L87.0 182.0L90.0 182.8L93.0 184.3L96.0 186.5L99.0 189.3L102.0 192.4L105.0 195.6L108.0 198.7L111.0 201.5L114.0 203.7L117.0 205.2L120.0 206.0L123.0 205.8L126.0 204.8" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82.0 286.0L276.0 112.0L312.0 112.0L344.0 286.0Z" fill="#56637d"/>
+<rect x="0.0" y="262.0" width="110.0" height="24.0" rx="0" fill="#d9b36c"/>
+<line x1="0.0" y1="204.0" x2="330.0" y2="204.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="255.9" y1="130.0" x2="60.0" y2="130.0" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="70.0" y1="167.0" x2="70.0" y2="138.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="70.0,132.0 73.1,138.0 66.9,138.0" fill="#ffd166"/>
+<line x1="70.0" y1="167.0" x2="70.0" y2="196.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="70.0,202.0 66.9,196.0 73.1,196.0" fill="#ffd166"/>
+<text x="62" y="168" font-size="15" fill="#ffd166" font-weight="800" text-anchor="end">溯升</text>
+<line x1="183.5" y1="180.0" x2="234.8" y2="134.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="243.7,126.0 238.9,138.7 230.6,129.4" fill="#ffd166"/>
+<circle cx="144.4" cy="230.0" r="6" fill="#8fe3b0"/>
+<text x="158.437" y="236" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">回降最低點</text>
+<path d="M256.62068965517244 116Q276 72 326 108" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="320.0" y1="103.0" x2="323.3" y2="106.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="330.0,112.0 320.2,109.5 326.4,102.5" fill="#7cc6ff"/>
+<text x="300" y="82" font-size="15" fill="#7cc6ff" font-weight="800" text-anchor="middle">越波</text>
+<text x="318" y="198" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="end">靜水面</text>
+<line x1="40.0" y1="416.0" x2="344.0" y2="416.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40.0" y1="416.0" x2="40.0" y2="324.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="451" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間</text>
+<text x="36" y="315" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">越波的水量</text>
+<path d="M50.9 416.0L58.2 397.6L66.1 416.0Z" fill="#7cc6ff"/>
+<path d="M81.3 416.0L88.6 370.0L96.5 416.0Z" fill="#7cc6ff"/>
+<path d="M114.8 416.0L122.1 402.2L130.0 416.0Z" fill="#7cc6ff"/>
+<path d="M148.2 416.0L155.5 335.0L163.4 416.0Z" fill="#7cc6ff"/>
+<path d="M181.7 416.0L189.0 393.9L196.9 416.0Z" fill="#7cc6ff"/>
+<path d="M215.1 416.0L222.4 382.9L230.3 416.0Z" fill="#7cc6ff"/>
+<path d="M248.5 416.0L255.8 406.8L263.7 416.0Z" fill="#7cc6ff"/>
+<path d="M278.9 416.0L286.2 360.8L294.1 416.0Z" fill="#7cc6ff"/>
+<path d="M315.4 416.0L322.7 395.8L330.6 416.0Z" fill="#7cc6ff"/>
+<line x1="40.0" y1="401.3" x2="344.0" y2="401.3" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="344" y="393.28" font-size="14" fill="#ffd166" font-weight="700" text-anchor="end">平均</text>
+<text x="165.52" y="343.04" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">瞬間最大</text>
+<text x="180" y="470" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">平均很小，但瞬間可能大上百倍</text>
+</svg>
