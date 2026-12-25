@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 360 470" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>四種灌溉：水怎麼到根部？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="470" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">四種灌溉：水怎麼到根部？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">越往下越省水，也越貴</text>
+<rect x="120.0" y="116.0" width="226.0" height="12.0" rx="0" fill="#2f8fd0" opacity="0.85"/>
+<rect x="14.0" y="128.0" width="332.0" height="20.0" rx="3" fill="#7a5f43"/>
+<path d="M136 128v-16M136 120q-8 -2 -10 -10M136 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 128v-16M158 120q-8 -2 -10 -10M158 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 128v-16M180 120q-8 -2 -10 -10M180 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202 128v-16M202 120q-8 -2 -10 -10M202 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 128v-16M224 120q-8 -2 -10 -10M224 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M246 128v-16M246 120q-8 -2 -10 -10M246 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268 128v-16M268 120q-8 -2 -10 -10M268 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290 128v-16M290 120q-8 -2 -10 -10M290 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 128v-16M312 120q-8 -2 -10 -10M312 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M334 128v-16M334 120q-8 -2 -10 -10M334 120q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="16" y="102" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">淹灌</text>
+<text x="16" y="122" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">整片泡水</text>
+<path d="M120.0 212.0L124.0 198.0L140.0 198.0L146.0 212.0L154.0 212.0L162.0 198.0L178.0 198.0L184.0 212.0L192.0 212.0L200.0 198.0L216.0 198.0L222.0 212.0L230.0 212.0L238.0 198.0L254.0 198.0L260.0 212.0L268.0 212.0L276.0 198.0L292.0 198.0L298.0 212.0L306.0 212.0L314.0 198.0L330.0 198.0L336.0 212.0L344.0 212.0L346.0 212.0Z" fill="#7a5f43"/>
+<rect x="14.0" y="212.0" width="332.0" height="20.0" rx="3" fill="#7a5f43"/>
+<path d="M144.0 205.0L158.0 205.0L155.0 212.0L146.0 212.0Z" fill="#5fb2ea"/>
+<path d="M182.0 205.0L196.0 205.0L193.0 212.0L184.0 212.0Z" fill="#5fb2ea"/>
+<path d="M220.0 205.0L234.0 205.0L231.0 212.0L222.0 212.0Z" fill="#5fb2ea"/>
+<path d="M258.0 205.0L272.0 205.0L269.0 212.0L260.0 212.0Z" fill="#5fb2ea"/>
+<path d="M296.0 205.0L310.0 205.0L307.0 212.0L298.0 212.0Z" fill="#5fb2ea"/>
+<path d="M132 198v-14.4M132 190.8q-8 -2 -10 -10M132 190.8q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170 198v-14.4M170 190.8q-8 -2 -10 -10M170 190.8q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208 198v-14.4M208 190.8q-8 -2 -10 -10M208 190.8q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M246 198v-14.4M246 190.8q-8 -2 -10 -10M246 190.8q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M284 198v-14.4M284 190.8q-8 -2 -10 -10M284 190.8q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 198v-14.4M322 190.8q-8 -2 -10 -10M322 190.8q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="16" y="186" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">溝灌</text>
+<text x="16" y="206" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">水只走溝</text>
+<rect x="14.0" y="308.0" width="332.0" height="20.0" rx="3" fill="#7a5f43"/>
+<path d="M136 308v-16M136 300q-8 -2 -10 -10M136 300q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 308v-16M158 300q-8 -2 -10 -10M158 300q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 308v-16M180 300q-8 -2 -10 -10M180 300q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 308v-16M280 300q-8 -2 -10 -10M280 300q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302 308v-16M302 300q-8 -2 -10 -10M302 300q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M324 308v-16M324 300q-8 -2 -10 -10M324 300q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="230.0" y1="308.0" x2="230.0" y2="264.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<path d="M230 264q-19 -26 -34 36" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M230 264q-34 -30 -62 40" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M230 264q-51 -26 -92 36" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M230 264q19 -26 34 36" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M230 264q34 -30 62 40" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M230 264q51 -26 92 36" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="16" y="262" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">噴灌</text>
+<text x="16" y="282" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">像下雨</text>
+<text x="16" y="302" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">怕風吹散</text>
+<rect x="14.0" y="394.0" width="332.0" height="20.0" rx="3" fill="#7a5f43"/>
+<line x1="120.0" y1="391.0" x2="344.0" y2="391.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<path d="M140 390v-16M140 382q-8 -2 -10 -10M140 382q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146.0 395.0L150.0 403.0L142.0 403.0Z" fill="#7cc6ff"/>
+<circle cx="146.0" cy="403.0" r="4" fill="#7cc6ff"/>
+<path d="M178 390v-16M178 382q-8 -2 -10 -10M178 382q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184.0 395.0L188.0 403.0L180.0 403.0Z" fill="#7cc6ff"/>
+<circle cx="184.0" cy="403.0" r="4" fill="#7cc6ff"/>
+<path d="M216 390v-16M216 382q-8 -2 -10 -10M216 382q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222.0 395.0L226.0 403.0L218.0 403.0Z" fill="#7cc6ff"/>
+<circle cx="222.0" cy="403.0" r="4" fill="#7cc6ff"/>
+<path d="M254 390v-16M254 382q-8 -2 -10 -10M254 382q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.0 395.0L264.0 403.0L256.0 403.0Z" fill="#7cc6ff"/>
+<circle cx="260.0" cy="403.0" r="4" fill="#7cc6ff"/>
+<path d="M292 390v-16M292 382q-8 -2 -10 -10M292 382q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298.0 395.0L302.0 403.0L294.0 403.0Z" fill="#7cc6ff"/>
+<circle cx="298.0" cy="403.0" r="4" fill="#7cc6ff"/>
+<path d="M330 390v-16M330 382q-8 -2 -10 -10M330 382q8 -2 10 -10" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M336.0 395.0L340.0 403.0L332.0 403.0Z" fill="#7cc6ff"/>
+<circle cx="336.0" cy="403.0" r="4" fill="#7cc6ff"/>
+<text x="16" y="368" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">滴灌</text>
+<text x="16" y="388" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">只濕根部</text>
+<rect x="12.0" y="424.0" width="336.0" height="36.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="447" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">省水：淹灌 ＜ 溝灌 ＜ 噴灌 ＜ 滴灌</text>
+</svg>

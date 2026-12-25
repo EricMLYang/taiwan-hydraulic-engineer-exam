@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>放水越放越慢：把水分成六層來算</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">放水越放越慢：把水分成六層來算</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每一層的時間 ＝ 那層的水量 ÷ 那層的平均流量</text>
+<path d="M160.6 292.0L247.4 292.0L252.2 258.0L155.8 258.0Z" fill="#2a6fa6" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="204" y="280" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">2,900 m³</text>
+<text x="346" y="280" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">13.0 小時</text>
+<text x="62" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">10.5</text>
+<path d="M155.8 258.0L252.2 258.0L257.7 224.0L150.3 224.0Z" fill="#2f7cb6" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="204" y="246" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">3,225 m³</text>
+<text x="346" y="246" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">7.0 小時</text>
+<text x="62" y="263" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">11.0</text>
+<path d="M150.3 224.0L257.7 224.0L264.0 190.0L144.0 190.0Z" fill="#368ac6" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="204" y="212" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">3,600 m³</text>
+<text x="346" y="212" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">5.8 小時</text>
+<text x="62" y="229" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">11.5</text>
+<path d="M144.0 190.0L264.0 190.0L271.1 156.0L136.9 156.0Z" fill="#4198d3" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="204" y="178" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">4,025 m³</text>
+<text x="346" y="178" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">5.5 小時</text>
+<text x="62" y="195" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">12.0</text>
+<path d="M136.9 156.0L271.1 156.0L279.1 122.0L128.9 122.0Z" fill="#53a6de" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="204" y="144" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">4,500 m³</text>
+<text x="346" y="144" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">5.3 小時</text>
+<text x="62" y="161" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">12.5</text>
+<path d="M128.9 122.0L279.1 122.0L287.7 88.0L120.3 88.0Z" fill="#69b4e8" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="204" y="110" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">5,025 m³</text>
+<text x="346" y="110" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">5.4 小時</text>
+<text x="62" y="127" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">13.0</text>
+<text x="62" y="93" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">13.5</text>
+<text x="204" y="80" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="middle">滿水位 13.5 m</text>
+<rect x="102.0" y="280.0" width="58.0" height="12.0" rx="2" fill="#ff9b85"/>
+<text x="152" y="312" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="middle">放流口 0.3 × 0.2 m，底在 10.5 m</text>
+<rect x="12.0" y="332.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="357" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">六層水量加起來：23,275 m³</text>
+<text x="24" y="382" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">六段時間加起來：約 42 小時</text>
+<text x="24" y="406" font-size="14" fill="#ffd166" font-weight="400" text-anchor="start">最後一層最慢，因為推水的水頭快沒了</text>
+</svg>

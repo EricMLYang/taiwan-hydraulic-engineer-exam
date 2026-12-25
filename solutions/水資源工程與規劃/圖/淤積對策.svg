@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>對付淤砂，跟著水走一遍就不會漏</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">對付淤砂，跟著水走一遍就不會漏</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">少下來 → 繞過去 → 弄出去 → 用掉它</text>
+<path d="M0.0 96.0L60.0 116.0L120.0 168.0L206.0 206.0L226.0 206.0L226.0 214.0L360.0 226.0L360.0 262.0L0.0 262.0Z" fill="#7a5f43" opacity="0.75"/>
+<path d="M104.0 154.0L120.0 168.0L206.0 206.0L206.0 142.0L88.0 142.0Z" fill="url(#w)"/>
+<line x1="88.0" y1="142.0" x2="206.0" y2="142.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M120.0 168.0L206.0 206.0L206.0 192.0L160.0 174.0Z" fill="#d9b27c"/>
+<path d="M206.0 130.0L218.0 130.0L232.0 210.0L206.0 206.0Z" fill="#56637d"/>
+<path d="M232 212Q300 220 360 224L360 218Q300 212 230 204Z" fill="#2f8fd0"/>
+<path d="M92 150Q150 262 262 220" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="44.0" cy="96.0" r="11" fill="#ffd166"/>
+<text x="44" y="101" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<circle cx="158.0" cy="236.0" r="11" fill="#ffd166"/>
+<text x="158" y="241" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<circle cx="176.0" cy="160.0" r="11" fill="#ffd166"/>
+<text x="176" y="165" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<circle cx="306.0" cy="204.0" r="11" fill="#ffd166"/>
+<text x="306" y="209" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">4</text>
+<text x="212" y="122" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">壩</text>
+<rect x="12.0" y="274.0" width="336.0" height="136.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<circle cx="30.0" cy="296.0" r="11" fill="#ffd166"/>
+<text x="30" y="301" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<text x="48" y="301" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">少流砂下來：水土保持、崩塌地治理、攔砂壩</text>
+<circle cx="30.0" cy="327.0" r="11" fill="#ffd166"/>
+<text x="30" y="332" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<text x="48" y="332" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">繞過去：渾水走防淤隧道，不進水庫</text>
+<circle cx="30.0" cy="358.0" r="11" fill="#ffd166"/>
+<text x="30" y="363" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<text x="48" y="363" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">沖出去、挖出來：異重流、空庫排砂、抽泥</text>
+<circle cx="30.0" cy="389.0" r="11" fill="#ffd166"/>
+<text x="30" y="394" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">4</text>
+<text x="48" y="394" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">用掉它：河道放淤、做建材、填方</text>
+</svg>

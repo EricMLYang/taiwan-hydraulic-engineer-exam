@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="884" viewBox="0 0 360 442" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>E 點沒有紀錄，向誰借資料？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="442" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">E 點沒有紀錄，向誰借資料？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">108 年第四題</text>
+<path d="M22.0 300.0L20.0 216.0L46.0 150.0L110.0 108.0L214.0 96.0L296.0 92.0L336.0 124.0L330.0 176.0L296.0 232.0L250.0 262.0L140.0 284.0Z" fill="#1c2f4a" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 300Q44 268 60 246T112 196T168 150T236 134" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 196Q134 160 166 140T240 112" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 268Q100 262 142 236T210 186T262 172" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="178.0" r="7" fill="#10151f" stroke="#f4f7fb" stroke-width="2.2"/>
+<text x="99" y="183" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">B</text>
+<circle cx="276.0" cy="122.0" r="7" fill="#10151f" stroke="#f4f7fb" stroke-width="2.2"/>
+<text x="289" y="127" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">C</text>
+<circle cx="218.0" cy="226.0" r="7" fill="#10151f" stroke="#f4f7fb" stroke-width="2.2"/>
+<text x="231" y="231" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">D</text>
+<circle cx="112.0" cy="196.0" r="8" fill="#ffd166"/>
+<text x="122" y="214" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">E</text>
+<rect x="37.0" y="261.0" width="14.0" height="14.0" rx="0" fill="#ff9b85"/>
+<text x="62" y="286" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="start">A</text>
+<circle cx="26.0" cy="319.0" r="7" fill="#ffd166"/>
+<text x="38" y="324" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">E 要開發</text>
+<rect x="124.0" y="313.0" width="12.0" height="12.0" rx="0" fill="#ff9b85"/>
+<text x="142" y="324" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="start">A 流量站</text>
+<circle cx="238.0" cy="319.0" r="6" fill="#10151f" stroke="#f4f7fb" stroke-width="2"/>
+<text x="250" y="324" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">雨量站</text>
+<rect x="12.0" y="340.0" width="336.0" height="92.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="365" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">有 A 的流量：照集水面積比例縮小</text>
+<text x="24" y="391" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">有 B、C、D 的雨：雨量 → 逕流</text>
+<text x="24" y="417" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">什麼都沒有：找像它的鄰近流域借</text>
+</svg>

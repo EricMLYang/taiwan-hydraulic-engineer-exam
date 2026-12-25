@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 360 470" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>靜水池：讓水在池子裡先把力氣用完</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="470" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">靜水池：讓水在池子裡先把力氣用完</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">福祿數 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan> 決定用哪一型</text>
+<path d="M0.0 96.0L46.0 96.0L130.0 196.0L330.0 196.0L330.0 180.0L360.0 180.0L360.0 236.0L0.0 236.0Z" fill="#56637d" opacity="0.8"/>
+<path d="M0.0 84.0L50.0 84.0L140.0 190.0L178.0 190.0L178.0 196.0L130.0 196.0L46.0 96.0L0.0 96.0Z" fill="#5fb2ea"/>
+<path d="M176.0 190.0L196.0 150.0L230.0 132.0L300.0 126.0L360.0 124.0L360.0 180.0L330.0 180.0L330.0 196.0L176.0 196.0Z" fill="url(#w)"/>
+<rect x="206.0" y="180.0" width="9.0" height="16.0" rx="0" fill="#93a2bd"/>
+<rect x="222.0" y="180.0" width="9.0" height="16.0" rx="0" fill="#93a2bd"/>
+<path d="M198 178a13 13 0 1 1 20 2M232 166a14 14 0 1 1 22 2" fill="none" stroke="#f4f7fb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.0 176.0L223.0 176.0L217.0 185.0Z" fill="#f4f7fb"/>
+<path d="M250.0 164.0L259.0 164.0L253.0 173.0Z" fill="#f4f7fb"/>
+<text x="256" y="112" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">水躍：打滾、磨掉能量</text>
+<text x="116" y="130" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">又淺又快</text>
+<text x="300" y="164" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">又深又慢</text>
+<text x="214" y="216" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">消能墩</text>
+<text x="334" y="216" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">尾檻</text>
+<rect x="20.0" y="262.0" width="24.9" height="34.0" rx="3" fill="#33415e"/>
+<rect x="46.4" y="262.0" width="28.6" height="34.0" rx="3" fill="#4b86b4"/>
+<text x="61.4118" y="284" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">I 型</text>
+<rect x="76.5" y="262.0" width="73.8" height="34.0" rx="3" fill="#caa24a"/>
+<text x="114.118" y="284" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">IV 型</text>
+<rect x="151.8" y="262.0" width="186.7" height="34.0" rx="3" fill="#3f9a6b"/>
+<text x="245.882" y="284" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">II 型、III 型</text>
+<text x="20" y="314" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<text x="46.3529" y="314" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1.7</text>
+<text x="76.4706" y="314" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2.5</text>
+<text x="151.765" y="314" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4.5</text>
+<text x="321.176" y="314" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<text x="340" y="250" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan></text>
+<rect x="12.0" y="326.0" width="336.0" height="134.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="351" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">I 型：水躍很弱，平底就好</text>
+<text x="24" y="380" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">IV 型：水躍會晃，用大導流墩壓浪</text>
+<text x="24" y="409" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">II 型：高壩、流速超過約 18 m/s，不放消能墩</text>
+<text x="24" y="438" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">III 型：流速較低，加消能墩，池子最短</text>
+</svg>
