@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 360 400" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>每年都安全八成，連續十年呢？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="400" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">每年都安全八成，連續十年呢？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">5 年重現期：每年被超過的機率是 0.2</text>
+<line x1="46.0" y1="276.0" x2="344.0" y2="276.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="280.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="238.4" x2="344.0" y2="238.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="242.9" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.2</text>
+<line x1="46.0" y1="200.8" x2="344.0" y2="200.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="205.3" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.4</text>
+<line x1="46.0" y1="163.2" x2="344.0" y2="163.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="167.7" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.6</text>
+<line x1="46.0" y1="125.6" x2="344.0" y2="125.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="130.1" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.8</text>
+<line x1="46.0" y1="88.0" x2="344.0" y2="88.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="92.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1</text>
+<line x1="66.1" y1="276.0" x2="66.1" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="66.0577" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="94.7" y1="276.0" x2="94.7" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="94.7115" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="123.4" y1="276.0" x2="123.4" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="123.365" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<line x1="152.0" y1="276.0" x2="152.0" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="152.019" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="180.7" y1="276.0" x2="180.7" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="180.673" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="209.3" y1="276.0" x2="209.3" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="209.327" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="238.0" y1="276.0" x2="238.0" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="237.981" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<line x1="266.6" y1="276.0" x2="266.6" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="266.635" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="295.3" y1="276.0" x2="295.3" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="295.288" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<line x1="323.9" y1="276.0" x2="323.9" y2="280.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="323.942" y="294" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="46.0" y1="276.0" x2="344.0" y2="276.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="276.0" x2="46.0" y2="88.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="311" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">連續幾年</text>
+<text x="42" y="79" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">都沒淹水的機率</text>
+<rect x="56.1" y="125.6" width="20.0" height="150.4" rx="3" fill="#2f8fd0"/>
+<rect x="84.7" y="155.7" width="20.0" height="120.3" rx="3" fill="#2f8fd0"/>
+<rect x="113.4" y="179.7" width="20.0" height="96.3" rx="3" fill="#2f8fd0"/>
+<rect x="142.0" y="199.0" width="20.0" height="77.0" rx="3" fill="#2f8fd0"/>
+<rect x="170.7" y="214.4" width="20.0" height="61.6" rx="3" fill="#2f8fd0"/>
+<rect x="199.3" y="226.7" width="20.0" height="49.3" rx="3" fill="#2f8fd0"/>
+<rect x="228.0" y="236.6" width="20.0" height="39.4" rx="3" fill="#2f8fd0"/>
+<rect x="256.6" y="244.5" width="20.0" height="31.5" rx="3" fill="#2f8fd0"/>
+<rect x="285.3" y="250.8" width="20.0" height="25.2" rx="3" fill="#2f8fd0"/>
+<rect x="313.9" y="255.8" width="20.0" height="20.2" rx="3" fill="#ffd166"/>
+<text x="66.0577" y="118.6" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">0.80</text>
+<text x="180.673" y="207.336" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">0.33</text>
+<text x="323.942" y="248.884" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">0.107</text>
+<rect x="12.0" y="324.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="350" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">十年都安全 ＝ 0.8 連乘十次 ＝ 0.107</text>
+<text x="180" y="374" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">也就是說，十年內約有九成機會淹一次以上</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="768" viewBox="0 0 360 384" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水比「臨界」還淺，就是陡坡</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="384" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水比「臨界」還淺，就是陡坡</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">105 年第二題的梯形斷面</text>
+<path d="M36.2 105.3L50.2 105.3L92.0 214.0L268.0 214.0L309.8 105.3L323.8 105.3L323.8 230.0L36.2 230.0Z" fill="#56637d"/>
+<path d="M73.4 165.7L92.0 214.0L268.0 214.0L286.6 165.7Z" fill="url(#w)"/>
+<line x1="73.4" y1="165.7" x2="286.6" y2="165.7" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="68.3" y1="152.5" x2="291.7" y2="152.5" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="180" y="143.453" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">臨界水深 1.08 m</text>
+<text x="180" y="195.666" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">正常水深 0.84 m</text>
+<text x="180" y="252" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">底寬 8 m（高度畫得比較誇張）</text>
+<rect x="12.0" y="266.0" width="336.0" height="106.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="292" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">正常水深：水自然流，會停在的深度</text>
+<text x="24" y="318" font-size="14" fill="#ffd166" font-weight="400" text-anchor="start">臨界水深：福祿數剛好等於 1 的深度</text>
+<text x="24" y="344" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">0.84 比 1.08 淺 → 流得急 → 陡坡</text>
+</svg>

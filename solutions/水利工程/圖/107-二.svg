@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>複式河道：切成三塊，各算各的</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">複式河道：切成三塊，各算各的</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">寬度沒有照比例畫</text>
+<path d="M10.0 88.0L24.0 88.0L24.0 192.0L120.0 192.0L120.0 268.0L206.0 268.0L206.0 142.0L336.0 142.0L336.0 88.0L350.0 88.0L350.0 286.0L10.0 286.0Z" fill="#56637d"/>
+<path d="M24.0 108.0L336.0 108.0L336.0 142.0L206.0 142.0L206.0 268.0L120.0 268.0L120.0 192.0L24.0 192.0Z" fill="url(#w)"/>
+<line x1="24.0" y1="108.0" x2="336.0" y2="108.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="120.0" y1="108.0" x2="120.0" y2="192.0" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="206.0" y1="108.0" x2="206.0" y2="142.0" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="72" y="136" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">II</text>
+<text x="72" y="160" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">深 2.8 m</text>
+<text x="163" y="150" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">I 主河道</text>
+<text x="163" y="176" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">深 6 m</text>
+<text x="271" y="131" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">III　深 0.7 m</text>
+<text x="72" y="214" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">寬 51 m</text>
+<text x="163" y="284" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">寬 22 m</text>
+<text x="271" y="166" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">寬 200 m</text>
+<rect x="12.0" y="302.0" width="336.0" height="106.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="100" y="326" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="middle">II</text>
+<text x="100" y="352" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">204</text>
+<text x="100" y="378" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">1.43</text>
+<text x="196" y="326" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="middle">I</text>
+<text x="196" y="352" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">312</text>
+<text x="196" y="378" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">2.37</text>
+<text x="292" y="326" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="middle">III</text>
+<text x="292" y="352" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">62</text>
+<text x="292" y="378" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">0.44</text>
+<text x="20" y="352" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">流量</text>
+<text x="20" y="378" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">流速</text>
+<text x="180" y="400" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">三塊相加：578 m³/s</text>
+</svg>
