@@ -29,8 +29,8 @@
 <text x="186" y="262" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">最大主應力往右下 30°</text>
 <rect x="12.0" y="300.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="325" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan>＝23.6÷40.9 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan>＝30.0°</text>
-<text x="24" y="347" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">半徑＝23.6÷cos 30°＝27.2 kPa</text>
-<text x="24" y="369" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">主應力＝54.5±27.2＝81.8、27.3 kPa</text>
+<text x="24" y="347" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">半徑＝23.6÷cos 30°＝27.25 kPa</text>
+<text x="24" y="369" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">主應力＝54.5±27.25＝81.8、27.3 kPa</text>
 <text x="24" y="391" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">最大剪應力 27.2，面和水平夾 15°、75°</text>
 <text x="24" y="413" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">（上半盒往右推；往左推就左右對調）</text>
 </svg>
