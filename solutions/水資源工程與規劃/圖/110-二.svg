@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>六種規模：看離斜線多遠</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">六種規模：看離斜線多遠</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">斜線上＝剛好回本</text>
+<line x1="52.0" y1="307.0" x2="342.0" y2="307.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="311.46" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="52.0" y1="261.8" x2="342.0" y2="261.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="266.26" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">250</text>
+<line x1="52.0" y1="216.6" x2="342.0" y2="216.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="221.06" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">300</text>
+<line x1="52.0" y1="171.4" x2="342.0" y2="171.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="175.86" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">350</text>
+<line x1="52.0" y1="126.2" x2="342.0" y2="126.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="130.66" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">400</text>
+<line x1="64.6" y1="316.0" x2="64.6" y2="320.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="64.6087" y="334" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">200</text>
+<line x1="127.7" y1="316.0" x2="127.7" y2="320.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="127.652" y="334" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">250</text>
+<line x1="190.7" y1="316.0" x2="190.7" y2="320.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="190.696" y="334" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">300</text>
+<line x1="253.7" y1="316.0" x2="253.7" y2="320.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="253.739" y="334" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">350</text>
+<line x1="316.8" y1="316.0" x2="316.8" y2="320.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="316.783" y="334" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">400</text>
+<line x1="52.0" y1="316.0" x2="342.0" y2="316.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="52.0" y1="316.0" x2="52.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="342" y="351" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">成本（百萬元）</text>
+<text x="48" y="81" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">效益（百萬元）</text>
+<line x1="52.0" y1="316.0" x2="342.0" y2="108.1" stroke="#b4bfcd" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="276.4" y1="316.0" x2="276.4" y2="90.0" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="271.435" y="304.248" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="end">預算 368</text>
+<line x1="192.0" y1="215.7" x2="192.0" y2="157.8" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="234.8" y1="184.9" x2="234.8" y2="147.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="82.3" cy="302.4" r="11" fill="#b4bfcd"/>
+<text x="82.2609" y="307.44" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<circle cx="134.0" cy="256.3" r="11" fill="#b4bfcd"/>
+<text x="133.957" y="261.336" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<circle cx="174.3" cy="214.8" r="11" fill="#b4bfcd"/>
+<text x="174.304" y="219.752" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<circle cx="192.0" cy="157.8" r="11" fill="#ffd166"/>
+<text x="191.957" y="162.8" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">4</text>
+<circle cx="234.8" cy="147.0" r="11" fill="#7cc6ff"/>
+<text x="234.826" y="151.952" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">5</text>
+<circle cx="311.7" cy="100.8" r="11" fill="#b4bfcd"/>
+<text x="311.739" y="105.848" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">6</text>
+<text x="177.957" y="151.472" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">四：賺 64</text>
+<text x="238.609" y="126.16" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="end">五：賺 42</text>
+<rect x="12.0" y="362.0" width="336.0" height="58.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="385" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">報酬率最大：四（離斜線最遠）</text>
+<text x="24" y="408" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">把錢用滿：五（預算內效益最大）</text>
+</svg>

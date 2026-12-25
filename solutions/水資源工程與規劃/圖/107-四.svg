@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩種電廠，每年花多少</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩種電廠，每年花多少</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">單位：萬元／年</text>
+<rect x="40.0" y="278.5" width="112.0" height="58.0" rx="0" fill="#5b8def"/>
+<text x="96" y="312.76" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">建造費攤還 220</text>
+<rect x="40.0" y="240.7" width="112.0" height="36.3" rx="0" fill="#8f7be0"/>
+<text x="96" y="264.119" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">稅與保險 140</text>
+<rect x="40.0" y="119.2" width="112.0" height="120.0" rx="0" fill="#ff9b85"/>
+<text x="96" y="184.469" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">燃料 450</text>
+<rect x="40.0" y="100.3" width="112.0" height="17.4" rx="0" fill="#8fe3b0"/>
+<text x="96" y="114.269" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">人工 70</text>
+<text x="96" y="362" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">火力 880</text>
+<rect x="210.0" y="204.6" width="112.0" height="131.9" rx="0" fill="#5b8def"/>
+<text x="266" y="275.783" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">建造費攤還 494</text>
+<rect x="210.0" y="123.9" width="112.0" height="79.2" rx="0" fill="#8f7be0"/>
+<text x="266" y="168.714" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">稅與保險 299</text>
+<rect x="210.0" y="116.3" width="112.0" height="6.1" rx="0" fill="#8fe3b0"/>
+<text x="266" y="108.303" font-size="14" fill="#8fe3b0" font-weight="400" text-anchor="middle">人工 28</text>
+<text x="266" y="362" font-size="17" fill="#ffd166" font-weight="800" text-anchor="middle">水力 821</text>
+<line x1="24.0" y1="338.0" x2="336.0" y2="338.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="180" y="390" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">水力蓋起來貴，但不用燃料，</text>
+<text x="180" y="410" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">每年加起來反而省 59 萬</text>
+</svg>

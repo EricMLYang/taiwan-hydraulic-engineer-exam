@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="872" viewBox="0 0 360 436" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>預算像一個箱子，看怎麼裝最賺</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="436" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">預算像一個箱子，看怎麼裝最賺</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">寬度＝年成本，箱子就是預算（百萬元）</text>
+<text x="24" y="84" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">(1) 預算 69</text>
+<rect x="24.0" y="94.0" width="179.4" height="42.0" rx="3" fill="none" stroke="#ffd166" stroke-width="2.6"/>
+<rect x="25.5" y="97.0" width="67.2" height="36.0" rx="3" fill="#5b8def"/>
+<text x="59.1" y="120" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">C 27</text>
+<rect x="95.7" y="97.0" width="98.4" height="36.0" rx="3" fill="#8fe3b0"/>
+<text x="144.9" y="120" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">F 39</text>
+<text x="24" y="154" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">C＋F：淨賺 12＋13＝25　← 選這個</text>
+<rect x="24.0" y="168.0" width="179.4" height="42.0" rx="3" fill="none" stroke="#b4bfcd" stroke-width="1.4"/>
+<rect x="25.5" y="171.0" width="173.8" height="36.0" rx="3" fill="#ffd166"/>
+<text x="112.4" y="194" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">E 68</text>
+<text x="24" y="228" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">只放 E：淨賺 22</text>
+<text x="24" y="258" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">(2) 預算 120</text>
+<rect x="24.0" y="268.0" width="312.0" height="42.0" rx="3" fill="none" stroke="#ffd166" stroke-width="2.6"/>
+<rect x="25.5" y="271.0" width="173.8" height="36.0" rx="3" fill="#ffd166"/>
+<text x="112.4" y="294" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">E 68</text>
+<rect x="202.3" y="271.0" width="98.4" height="36.0" rx="3" fill="#8fe3b0"/>
+<text x="251.5" y="294" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">F 39</text>
+<text x="24" y="328" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">E＋F：淨賺 22＋13＝35　← 選這個</text>
+<rect x="24.0" y="342.0" width="312.0" height="42.0" rx="3" fill="none" stroke="#b4bfcd" stroke-width="1.4"/>
+<rect x="25.5" y="345.0" width="67.2" height="36.0" rx="3" fill="#5b8def"/>
+<text x="59.1" y="368" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">C 27</text>
+<rect x="95.7" y="345.0" width="98.4" height="36.0" rx="3" fill="#8fe3b0"/>
+<text x="144.9" y="368" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">F 39</text>
+<rect x="197.1" y="345.0" width="132.2" height="36.0" rx="3" fill="#ff9b85"/>
+<text x="263.2" y="368" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">B 52</text>
+<text x="24" y="402" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">C＋F＋B：淨賺 12＋13＋7＝32</text>
+<text x="180" y="426" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">塞得滿不代表最賺</text>
+</svg>

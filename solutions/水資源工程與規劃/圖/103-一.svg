@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩個灌區各付多少（萬元）</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩個灌區各付多少（萬元）</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">先付自己造成的，再分共用的</text>
+<rect x="50.0" y="152.0" width="100.0" height="140.0" rx="4" fill="none" stroke="#b4bfcd" stroke-width="1.6"/>
+<rect x="50.0" y="232.0" width="100.0" height="60.0" rx="0" fill="#5b8def"/>
+<rect x="50.0" y="192.0" width="100.0" height="40.0" rx="0" fill="#ffd166"/>
+<text x="100" y="267" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">自己造成 300</text>
+<text x="100" y="217" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">分到 200</text>
+<text x="100" y="143" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">最多肯付 700</text>
+<text x="100" y="314" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">左岸付 500</text>
+<rect x="210.0" y="92.0" width="100.0" height="200.0" rx="4" fill="none" stroke="#b4bfcd" stroke-width="1.6"/>
+<rect x="210.0" y="172.0" width="100.0" height="120.0" rx="0" fill="#5b8def"/>
+<rect x="210.0" y="132.0" width="100.0" height="40.0" rx="0" fill="#ffd166"/>
+<text x="260" y="237" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">自己造成 600</text>
+<text x="260" y="157" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">分到 200</text>
+<text x="260" y="83" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">最多肯付 1000</text>
+<text x="260" y="314" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">右岸付 800</text>
+<line x1="30.0" y1="292.0" x2="330.0" y2="292.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="12.0" y="330.0" width="336.0" height="78.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="356" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">白框裡空的部分＝還肯付的空間</text>
+<text x="24" y="376" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">左 700－300＝400，右 1000－600＝400</text>
+<text x="24" y="397" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">一樣大，所以共用的 400 萬一人一半</text>
+</svg>

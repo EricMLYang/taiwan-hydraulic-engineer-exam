@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>平均每年損失＝曲線下的面積</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">平均每年損失＝曲線下的面積</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">223 萬元／年</text>
+<line x1="52.0" y1="300.0" x2="344.0" y2="300.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="304.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="52.0" y1="246.5" x2="344.0" y2="246.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="251" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="52.0" y1="193.0" x2="344.0" y2="193.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="197.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">400</text>
+<line x1="52.0" y1="139.5" x2="344.0" y2="139.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="144" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">600</text>
+<line x1="52.0" y1="86.0" x2="344.0" y2="86.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="90.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">800</text>
+<line x1="52.0" y1="300.0" x2="52.0" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="52" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="81.2" y1="300.0" x2="81.2" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="81.2" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="110.4" y1="300.0" x2="110.4" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="110.4" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.2</text>
+<line x1="198.0" y1="300.0" x2="198.0" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="198" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="344.0" y1="300.0" x2="344.0" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="344" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="52.0" y1="300.0" x2="344.0" y2="300.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="52.0" y1="300.0" x2="52.0" y2="86.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="335" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">每年發生的機率 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">p</tspan></text>
+<text x="48" y="77" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">損失（萬元）</text>
+<path d="M344.0 300.0L344.0 294.6L198.0 246.5L198.0 300.0Z" fill="#2d5fa8"/>
+<path d="M198.0 300.0L198.0 246.5L110.4 206.4L110.4 300.0Z" fill="#3b7bcb"/>
+<path d="M110.4 300.0L110.4 206.4L81.2 179.6L81.2 300.0Z" fill="#5b9be6"/>
+<path d="M81.2 300.0L81.2 179.6L63.7 139.5L63.7 300.0Z" fill="#8ab8f0"/>
+<path d="M63.7 300.0L63.7 139.5L57.8 86.0L57.8 300.0Z" fill="#b9d5f7"/>
+<path d="M344.0 294.6L198.0 246.5L110.4 206.4L81.2 179.6L63.7 139.5L57.8 86.0" fill="none" stroke="#ffd166" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="344.0" cy="294.6" r="4" fill="#ffd166"/>
+<circle cx="198.0" cy="246.5" r="4" fill="#ffd166"/>
+<circle cx="110.4" cy="206.4" r="4" fill="#ffd166"/>
+<circle cx="81.2" cy="179.6" r="4" fill="#ffd166"/>
+<circle cx="63.7" cy="139.5" r="4" fill="#ffd166"/>
+<circle cx="57.8" cy="86.0" r="4" fill="#ffd166"/>
+<text x="262.24" y="291.975" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">55</text>
+<text x="154.2" y="270.575" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">82.5</text>
+<text x="95.8" y="259.875" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">40</text>
+<text x="110.4" y="115.425" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">大洪水：損失大，但很少來</text>
+<text x="177.56" y="211.725" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">小洪水：損失小，</text>
+<text x="177.56" y="229.915" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">但常常來</text>
+<rect x="12.0" y="348.0" width="336.0" height="60.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="372" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">每塊面積＝平均損失 × 機率寬度</text>
+<text x="24" y="394" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">55＋82.5＋40＋31.5＋14＝223</text>
+</svg>
