@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="744" viewBox="0 0 360 372" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水靠近堰時已經在動，自己帶了一點能量</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="372" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水靠近堰時已經在動，自己帶了一點能量</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">106 年第二題</text>
+<path d="M12.0 250.0L210.0 250.0L210.0 140.0L222.0 140.0L222.0 262.0L12.0 262.0Z" fill="#56637d"/>
+<path d="M12.0 250.0L12.0 102.0L150.0 103.0L196.0 108.0L222.0 122.0L246.0 148.0L268.0 196.0L276.0 250.0L210.0 250.0Z" fill="url(#w)"/>
+<path d="M12.0 102.0L150.0 103.0L196.0 108.0L222.0 122.0L246.0 148.0L268.0 196.0" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="222.0" y="250.0" width="126.0" height="12.0" rx="0" fill="#56637d"/>
+<line x1="12.0" y1="88.0" x2="216.0" y2="88.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="20" y="80" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">能量線</text>
+<line x1="40.0" y1="190.0" x2="88.0" y2="190.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="96.0,190.0 88.0,194.2 88.0,185.8" fill="#f4f7fb"/>
+<text x="68" y="212" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">0.52 m/s</text>
+<line x1="120.0" y1="195.0" x2="120.0" y2="148.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="120.0,142.0 123.1,148.0 116.9,148.0" fill="#f4f7fb"/>
+<line x1="120.0" y1="195.0" x2="120.0" y2="242.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="120.0,248.0 116.9,242.0 123.1,242.0" fill="#f4f7fb"/>
+<text x="130" y="204" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">堰高 8 m</text>
+<line x1="110.0" y1="140.0" x2="210.0" y2="140.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="166.0" y1="122.0" x2="166.0" y2="111.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="166.0,105.0 169.1,111.0 162.9,111.0" fill="#ffd166"/>
+<line x1="166.0" y1="122.0" x2="166.0" y2="133.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="166.0,139.0 162.9,133.0 169.1,133.0" fill="#ffd166"/>
+<text x="174" y="128" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<rect x="12.0" y="278.0" width="336.0" height="82.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="303" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">忽略流速：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan> ＝ 1.718 m</text>
+<text x="24" y="328" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">考慮流速：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan> ＝ 1.705 m，流速水頭 0.014 m</text>
+<text x="24" y="351" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">兩個加起來一樣，堰夠高時差很少</text>
+</svg>

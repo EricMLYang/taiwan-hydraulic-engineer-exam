@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="744" viewBox="0 0 360 372" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>河道轉彎，水面會往外側斜</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="372" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">河道轉彎，水面會往外側斜</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">像車子轉彎，人會往外倒</text>
+<path d="M20.0 150.0L40.0 150.0L40.0 268.0L320.0 268.0L320.0 150.0L340.0 150.0L340.0 288.0L20.0 288.0Z" fill="#56637d"/>
+<path d="M40.0 196.0L320.0 166.0L320.0 268.0L40.0 268.0Z" fill="url(#w)"/>
+<line x1="40.0" y1="196.0" x2="320.0" y2="166.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="40.0" y1="196.0" x2="320.0" y2="196.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="306.0" y1="181.5" x2="306.0" y2="174.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="306.0,168.0 309.1,174.0 302.9,174.0" fill="#ffd166"/>
+<line x1="306.0" y1="181.5" x2="306.0" y2="189.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="306.0,195.0 302.9,189.0 309.1,189.0" fill="#ffd166"/>
+<text x="308" y="216" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">差 0.094 m</text>
+<text x="58" y="136" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">內側</text>
+<text x="306" y="136" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">外側</text>
+<line x1="130.0" y1="232.0" x2="218.0" y2="232.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="226.0,232.0 218.0,236.2 218.0,227.8" fill="#f4f7fb"/>
+<text x="180" y="256" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">慣性把水推向外側</text>
+<line x1="180.0" y1="304.0" x2="48.0" y2="304.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="42.0,304.0 48.0,300.9 48.0,307.1" fill="#f4f7fb"/>
+<line x1="180.0" y1="304.0" x2="312.0" y2="304.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="318.0,304.0 312.0,307.1 312.0,300.9" fill="#f4f7fb"/>
+<rect x="150.0" y="296.0" width="60.0" height="16.0" rx="0" fill="#10151f"/>
+<text x="180" y="309" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">20 m</text>
+<text x="180" y="88" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">（高低差畫得比較誇張）</text>
+<rect x="12.0" y="324.0" width="336.0" height="36.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="347" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">外側堤防要加高，坡腳要多保護</text>
+</svg>

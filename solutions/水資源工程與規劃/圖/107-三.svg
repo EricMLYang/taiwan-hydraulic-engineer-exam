@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 360 400" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>沉澱池：圓柱加一個很扁的圓錐</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="400" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">沉澱池：圓柱加一個很扁的圓錐</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">垂直方向放大畫</text>
+<path d="M40 110V206L180 268L320 206V110" fill="url(#w)"/>
+<line x1="40.0" y1="110.0" x2="320.0" y2="110.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M40 96V206L180 268L320 206V96" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40.0" y1="206.0" x2="320.0" y2="206.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="180.0" y1="158.5" x2="180.0" y2="119.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="180.0,113.0 183.1,119.0 176.9,119.0" fill="#f4f7fb"/>
+<line x1="180.0" y1="158.5" x2="180.0" y2="198.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="180.0,204.0 176.9,198.0 183.1,198.0" fill="#f4f7fb"/>
+<text x="190" y="164" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">圓柱 2.80 m</text>
+<line x1="180.0" y1="236.0" x2="180.0" y2="214.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="180.0,208.0 183.1,214.0 176.9,214.0" fill="#ffd166"/>
+<line x1="180.0" y1="236.0" x2="180.0" y2="258.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="180.0,264.0 176.9,258.0 183.1,258.0" fill="#ffd166"/>
+<text x="170" y="234" font-size="15" fill="#ffd166" font-weight="700" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>/16</text>
+<line x1="180.0" y1="86.0" x2="48.0" y2="86.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="42.0,86.0 48.0,82.9 48.0,89.1" fill="#f4f7fb"/>
+<line x1="180.0" y1="86.0" x2="312.0" y2="86.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="318.0,86.0 312.0,89.1 312.0,82.9" fill="#f4f7fb"/>
+<rect x="134.0" y="76.0" width="92.0" height="18.0" rx="0" fill="#10151f"/>
+<text x="180" y="91" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan> = 19.9 m</text>
+<text x="276" y="254" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">坡 1：8</text>
+<rect x="12.0" y="284.0" width="336.0" height="104.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="310" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">圓柱裝 871 m³，圓錐裝 129 m³</text>
+<text x="24" y="337" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">加起來 1000 m³ ＝ 4 小時的進水量</text>
+<text x="24" y="364" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">圓錐的用途：把泥集中到中間再抽走</text>
+</svg>

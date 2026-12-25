@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="872" viewBox="0 0 360 436" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>拱壩：把水的推力，轉給兩邊的山</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="436" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">拱壩：把水的推力，轉給兩邊的山</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從上往下看</text>
+<path d="M0.0 72.0L74.0 72.0L96.0 196.0L70.0 300.0L0.0 300.0Z" fill="#7a5f43"/>
+<path d="M360.0 72.0L286.0 72.0L264.0 196.0L290.0 300.0L360.0 300.0Z" fill="#7a5f43"/>
+<path d="M74.0 72.0L286.0 72.0L268.0 176.0L92.0 176.0Z" fill="url(#w)"/>
+<path d="M84 196Q180 118 276 196L268 214Q180 142 92 214Z" fill="#56637d" stroke="#93a2bd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="120.0" y1="84.0" x2="120.0" y2="159.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="120.0,167.0 115.8,159.0 124.2,159.0" fill="#7cc6ff"/>
+<line x1="150.0" y1="84.0" x2="150.0" y2="148.5" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="150.0,156.5 145.8,148.5 154.2,148.5" fill="#7cc6ff"/>
+<line x1="180.0" y1="84.0" x2="180.0" y2="138.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="180.0,146.0 175.8,138.0 184.2,138.0" fill="#7cc6ff"/>
+<line x1="210.0" y1="84.0" x2="210.0" y2="148.5" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="210.0,156.5 205.8,148.5 214.2,148.5" fill="#7cc6ff"/>
+<line x1="240.0" y1="84.0" x2="240.0" y2="159.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="240.0,167.0 235.8,159.0 244.2,159.0" fill="#7cc6ff"/>
+<line x1="112.0" y1="184.0" x2="75.3" y2="214.4" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="66.0,222.0 71.3,209.5 79.2,219.2" fill="#ff9b85"/>
+<line x1="248.0" y1="184.0" x2="284.7" y2="214.4" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="294.0,222.0 280.8,219.2 288.7,209.5" fill="#ff9b85"/>
+<text x="28" y="250" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">山擋住</text>
+<text x="332" y="250" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">山擋住</text>
+<text x="180" y="206" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">拱：越壓越緊</text>
+<text x="180" y="232" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">混凝土耐壓，壩可以做很薄</text>
+<text x="222" y="102" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">水壓</text>
+<rect x="12.0" y="314.0" width="336.0" height="110.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="340" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">水平方向：拱作用，推力傳到兩岸</text>
+<text x="24" y="366" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">垂直方向：懸臂作用，推力傳到壩底</text>
+<text x="24" y="392" font-size="14" fill="#ffd166" font-weight="400" text-anchor="start">條件：河谷窄、兩岸岩石又硬又完整</text>
+<text x="24" y="414" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">重力壩靠重量，拱壩靠形狀</text>
+</svg>

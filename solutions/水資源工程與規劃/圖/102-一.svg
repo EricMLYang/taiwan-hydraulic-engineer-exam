@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水源要像投資：不要全押在下雨</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水源要像投資：不要全押在下雨</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">越往右，越不怕乾旱，但越貴</text>
+<rect x="12.0" y="72.0" width="104.0" height="248.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<rect x="12.0" y="72.0" width="104.0" height="34.0" rx="8" fill="#1f4f7d"/>
+<text x="64" y="94" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">看天的</text>
+<text x="64" y="138" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">水庫</text>
+<text x="64" y="160" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">存雨季的水</text>
+<text x="64" y="206" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">河川</text>
+<text x="64" y="228" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">直接引水</text>
+<text x="64" y="274" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">地下水</text>
+<text x="64" y="296" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">不能超抽</text>
+<rect x="128.0" y="72.0" width="104.0" height="248.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<rect x="128.0" y="72.0" width="104.0" height="34.0" rx="8" fill="#2c6b5c"/>
+<text x="180" y="94" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">半看天</text>
+<text x="180" y="138" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">伏流水</text>
+<text x="180" y="160" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">河床下的水</text>
+<text x="180" y="206" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">人工湖</text>
+<text x="180" y="228" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">平地存水</text>
+<text x="180" y="274" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">雨水貯留</text>
+<text x="180" y="296" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">屋頂、校園</text>
+<rect x="244.0" y="72.0" width="104.0" height="248.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<rect x="244.0" y="72.0" width="104.0" height="34.0" rx="8" fill="#7a5a1f"/>
+<text x="296" y="94" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">不看天</text>
+<text x="296" y="138" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">再生水</text>
+<text x="296" y="160" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">污水再處理</text>
+<text x="296" y="206" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">海淡水</text>
+<text x="296" y="228" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">海水去鹽</text>
+<text x="296" y="274" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">節水、修漏</text>
+<text x="296" y="296" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">最便宜</text>
+<line x1="24.0" y1="340.0" x2="327.0" y2="340.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="336.0,340.0 327.0,344.7 327.0,335.3" fill="#f4f7fb"/>
+<text x="24" y="362" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">便宜</text>
+<text x="336" y="362" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">穩定、較貴</text>
+<rect x="12.0" y="374.0" width="336.0" height="36.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="397" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">策略：開源、節流、調度、備援</text>
+</svg>

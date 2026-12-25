@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>會不會翻倒？看趾端的「蹺蹺板」</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">會不會翻倒？看趾端的「蹺蹺板」</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">推倒的力矩 ＝ 抵抗的力矩，剛好不倒</text>
+<rect x="16.0" y="124.0" width="114.0" height="168.0" rx="0" fill="url(#w)"/>
+<line x1="16.0" y1="124.0" x2="130.0" y2="124.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M34 113h12l-6 9z" fill="none" stroke="#7cc6ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="130.0" y="92.0" width="100.0" height="200.0" rx="0" fill="#56637d" stroke="#8b9bb8" stroke-width="1.5"/>
+<rect x="16.0" y="292.0" width="328.0" height="14.0" rx="0" fill="#7a5f43"/>
+<line x1="116.0" y1="150.0" x2="122.0" y2="150.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="129.0,150.0 122.0,153.6 122.0,146.4" fill="#7cc6ff"/>
+<line x1="103.0" y1="182.0" x2="122.0" y2="182.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="129.0,182.0 122.0,185.6 122.0,178.4" fill="#7cc6ff"/>
+<line x1="90.0" y1="214.0" x2="122.0" y2="214.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="129.0,214.0 122.0,217.6 122.0,210.4" fill="#7cc6ff"/>
+<line x1="77.0" y1="246.0" x2="122.0" y2="246.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="129.0,246.0 122.0,249.6 122.0,242.4" fill="#7cc6ff"/>
+<line x1="64.0" y1="278.0" x2="122.0" y2="278.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="129.0,278.0 122.0,281.6 122.0,274.4" fill="#7cc6ff"/>
+<text x="62" y="148" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">水推</text>
+<line x1="26.0" y1="208.5" x2="26.0" y2="133.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="26.0,127.0 29.1,133.0 22.9,133.0" fill="#f4f7fb"/>
+<line x1="26.0" y1="208.5" x2="26.0" y2="284.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="26.0,290.0 22.9,284.0 29.1,284.0" fill="#f4f7fb"/>
+<text x="36" y="208.5" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">d</tspan></text>
+<line x1="118.0" y1="108.0" x2="118.0" y2="100.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="118.0,94.0 121.1,100.0 114.9,100.0" fill="#ffd166"/>
+<line x1="118.0" y1="108.0" x2="118.0" y2="116.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="118.0,122.0 114.9,116.0 121.1,116.0" fill="#ffd166"/>
+<text x="110" y="113" font-size="15" fill="#ffd166" font-weight="400" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">b</tspan></text>
+<line x1="180.0" y1="150.0" x2="180.0" y2="203.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="180.0,214.0 174.3,203.0 185.7,203.0" fill="#ffd166"/>
+<text x="188" y="184" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">重量</text>
+<line x1="136.0" y1="361.0" x2="136.0" y2="315.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="136.0,309.0 139.1,315.0 132.9,315.0" fill="#ff9b85"/>
+<line x1="154.0" y1="351.4" x2="154.0" y2="315.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="154.0,309.0 157.1,315.0 150.9,315.0" fill="#ff9b85"/>
+<line x1="172.0" y1="341.7" x2="172.0" y2="315.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="172.0,309.0 175.1,315.0 168.9,315.0" fill="#ff9b85"/>
+<line x1="190.0" y1="332.1" x2="190.0" y2="315.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="190.0,309.0 193.1,315.0 186.9,315.0" fill="#ff9b85"/>
+<line x1="208.0" y1="322.5" x2="208.0" y2="315.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="208.0,309.0 211.1,315.0 204.9,315.0" fill="#ff9b85"/>
+<line x1="226.0" y1="318.0" x2="226.0" y2="315.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="226.0,309.0 229.1,315.0 222.9,315.0" fill="#ff9b85"/>
+<path d="M130.0 362.0L130.0 309.0L230.0 309.0Z" fill="#ff9b85" opacity="0.25"/>
+<text x="196" y="352" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">上頂力</text>
+<circle cx="230.0" cy="292.0" r="6" fill="#ffd166"/>
+<text x="240" y="284" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">趾（轉軸）</text>
+<line x1="180.0" y1="82.0" x2="138.0" y2="82.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="132.0,82.0 138.0,78.9 138.0,85.1" fill="#f4f7fb"/>
+<line x1="180.0" y1="82.0" x2="222.0" y2="82.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="228.0,82.0 222.0,85.1 222.0,78.9" fill="#f4f7fb"/>
+<text x="180" y="76" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">t</tspan></text>
+<path d="M262 168A62 62 0 0 1 292 226" fill="none" stroke="#8fe3b0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M297.0 220.0L287.0 222.0L293.0 233.0Z" fill="#8fe3b0"/>
+<text x="286" y="162" font-size="14" fill="#8fe3b0" font-weight="400" text-anchor="middle">翻倒方向</text>
+<rect x="12.0" y="376.0" width="336.0" height="52.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="397" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">水推、上頂力：想把壩翻過去</text>
+<text x="180" y="418" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">自重：把壩壓住</text>
+</svg>

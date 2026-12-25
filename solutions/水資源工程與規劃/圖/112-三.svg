@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>下了很多雨，真正用到的很少</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">下了很多雨，真正用到的很少</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">單位：億立方公尺／年</text>
+<path d="M30.0 86.0L330.0 86.0L303.0 142.0L57.0 142.0Z" fill="#2f8fd0"/>
+<text x="180" y="121" font-size="20" fill="#f4f7fb" font-weight="800" text-anchor="middle">900</text>
+<text x="180" y="78" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">落在臺灣的雨：36,000 km² × 2.5 m</text>
+<path d="M85.0 168.0L275.0 168.0L257.9 224.0L102.1 224.0Z" fill="#3f9a6b"/>
+<text x="180" y="203" font-size="20" fill="#f4f7fb" font-weight="800" text-anchor="middle">180</text>
+<text x="180" y="159" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">可以運用的 20%</text>
+<path d="M120.0 250.0L240.0 250.0L229.2 306.0L130.8 306.0Z" fill="#caa24a"/>
+<text x="180" y="285" font-size="20" fill="#f4f7fb" font-weight="800" text-anchor="middle">36</text>
+<text x="180" y="241" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">民眾用掉的 20%</text>
+<rect x="12.0" y="328.0" width="336.0" height="80.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="354" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">36 億 m³ ÷ 2,300 萬人 ÷ 365 天</text>
+<text x="180" y="384" font-size="16" fill="#ffd166" font-weight="700" text-anchor="middle">＝ 每人每天約 430 公升</text>
+</svg>

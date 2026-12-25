@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 360 400" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水塔胖一點還是高一點？找谷底</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="400" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水塔胖一點還是高一點？找谷底</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩種成本，一個隨 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan> 變大，一個變小</text>
+<line x1="46.0" y1="300.0" x2="344.0" y2="300.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="304.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="251.8" x2="344.0" y2="251.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="256.318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">25</text>
+<line x1="46.0" y1="203.6" x2="344.0" y2="203.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="208.136" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">50</text>
+<line x1="46.0" y1="155.5" x2="344.0" y2="155.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="159.955" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">75</text>
+<line x1="46.0" y1="107.3" x2="344.0" y2="107.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="111.773" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="62.6" y1="300.0" x2="62.6" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="62.5556" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="145.3" y1="300.0" x2="145.3" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="145.333" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="228.1" y1="300.0" x2="228.1" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="228.111" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="310.9" y1="300.0" x2="310.9" y2="304.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="310.889" y="318" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="46.0" y1="300.0" x2="344.0" y2="300.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="300.0" x2="46.0" y2="88.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="335" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">半徑 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan>（m）</text>
+<text x="42" y="79" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">成本</text>
+<path d="M46.0 296.1L49.3 295.7L52.6 295.3L55.9 294.9L59.2 294.4L62.6 293.9L65.9 293.5L69.2 292.9L72.5 292.4L75.8 291.9L79.1 291.3L82.4 290.7L85.7 290.1L89.0 289.5L92.4 288.8L95.7 288.1L99.0 287.4L102.3 286.7L105.6 286.0L108.9 285.3L112.2 284.5L115.5 283.7L118.8 282.9L122.2 282.1L125.5 281.2L128.8 280.4L132.1 279.5L135.4 278.6L138.7 277.7L142.0 276.7L145.3 275.8L148.6 274.8L152.0 273.8L155.3 272.8L158.6 271.8L161.9 270.7L165.2 269.6L168.5 268.5L171.8 267.4L175.1 266.3L178.4 265.1L181.8 264.0L185.1 262.8L188.4 261.6L191.7 260.3L195.0 259.1L198.3 257.8L201.6 256.5L204.9 255.2L208.2 253.9L211.6 252.5L214.9 251.2L218.2 249.8L221.5 248.4L224.8 247.0L228.1 245.5L231.4 244.0L234.7 242.6L238.0 241.1L241.4 239.5L244.7 238.0L248.0 236.4L251.3 234.9L254.6 233.3L257.9 231.6L261.2 230.0L264.5 228.4L267.8 226.7L271.2 225.0L274.5 223.3L277.8 221.5L281.1 219.8L284.4 218.0L287.7 216.2L291.0 214.4L294.3 212.6L297.6 210.7L301.0 208.9L304.3 207.0L307.6 205.1L310.9 203.1L314.2 201.2L317.5 199.2L320.8 197.2L324.1 195.2L327.4 193.2L330.8 191.2L334.1 189.1L337.4 187.0L340.7 184.9L344.0 182.8" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M46.0 107.3L49.3 116.5L52.6 124.8L55.9 132.4L59.2 139.4L62.6 145.8L65.9 151.7L69.2 157.2L72.5 162.3L75.8 167.1L79.1 171.5L82.4 175.7L85.7 179.5L89.0 183.2L92.4 186.6L95.7 189.9L99.0 192.9L102.3 195.8L105.6 198.6L108.9 201.2L112.2 203.6L115.5 206.0L118.8 208.2L122.2 210.4L125.5 212.4L128.8 214.3L132.1 216.2L135.4 218.0L138.7 219.7L142.0 221.3L145.3 222.9L148.6 224.4L152.0 225.9L155.3 227.3L158.6 228.6L161.9 229.9L165.2 231.2L168.5 232.4L171.8 233.5L175.1 234.7L178.4 235.8L181.8 236.8L185.1 237.8L188.4 238.8L191.7 239.8L195.0 240.7L198.3 241.6L201.6 242.5L204.9 243.3L208.2 244.1L211.6 244.9L214.9 245.7L218.2 246.5L221.5 247.2L224.8 247.9L228.1 248.6L231.4 249.3L234.7 249.9L238.0 250.6L241.4 251.2L244.7 251.8L248.0 252.4L251.3 253.0L254.6 253.6L257.9 254.1L261.2 254.7L264.5 255.2L267.8 255.7L271.2 256.2L274.5 256.7L277.8 257.2L281.1 257.6L284.4 258.1L287.7 258.6L291.0 259.0L294.3 259.4L297.6 259.8L301.0 260.3L304.3 260.7L307.6 261.1L310.9 261.5L314.2 261.8L317.5 262.2L320.8 262.6L324.1 262.9L327.4 263.3L330.8 263.6L334.1 264.0L337.4 264.3L340.7 264.6L344.0 265.0" fill="none" stroke="#d0b3ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M46.0 103.4L49.3 112.2L52.6 120.1L55.9 127.3L59.2 133.8L62.6 139.8L65.9 145.2L69.2 150.2L72.5 154.7L75.8 158.9L79.1 162.8L82.4 166.4L85.7 169.6L89.0 172.6L92.4 175.4L95.7 178.0L99.0 180.4L102.3 182.6L105.6 184.6L108.9 186.4L112.2 188.1L115.5 189.7L118.8 191.1L122.2 192.4L125.5 193.6L128.8 194.7L132.1 195.7L135.4 196.6L138.7 197.4L142.0 198.1L145.3 198.7L148.6 199.2L152.0 199.7L155.3 200.1L158.6 200.4L161.9 200.6L165.2 200.8L168.5 200.9L171.8 201.0L175.1 200.9L178.4 200.9L181.8 200.8L185.1 200.6L188.4 200.4L191.7 200.1L195.0 199.8L198.3 199.4L201.6 199.0L204.9 198.5L208.2 198.0L211.6 197.5L214.9 196.9L218.2 196.2L221.5 195.6L224.8 194.9L228.1 194.1L231.4 193.3L234.7 192.5L238.0 191.6L241.4 190.7L244.7 189.8L248.0 188.9L251.3 187.9L254.6 186.8L257.9 185.8L261.2 184.7L264.5 183.5L267.8 182.4L271.2 181.2L274.5 180.0L277.8 178.7L281.1 177.4L284.4 176.1L287.7 174.8L291.0 173.4L294.3 172.0L297.6 170.6L301.0 169.1L304.3 167.6L307.6 166.1L310.9 164.6L314.2 163.0L317.5 161.4L320.8 159.8L324.1 158.2L327.4 156.5L330.8 154.8L334.1 153.1L337.4 151.3L340.7 149.5L344.0 147.7" fill="none" stroke="#ffd166" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="173.1" cy="201.0" r="6.5" fill="#ff9b85"/>
+<text x="173.478" y="172.8" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">谷底 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan> = 1.17</text>
+<text x="219.833" y="276.873" font-size="14" fill="#d0b3ff" font-weight="400" text-anchor="start">側面</text>
+<text x="181.756" y="295.182" font-size="13.5" fill="#8fe3b0" font-weight="400" text-anchor="middle">上下兩個圓</text>
+<text x="102.289" y="122.691" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">總成本</text>
+<rect x="12.0" y="346.0" width="336.0" height="42.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="372" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">谷底的坡度是 0 → 微分等於 0</text>
+</svg>
