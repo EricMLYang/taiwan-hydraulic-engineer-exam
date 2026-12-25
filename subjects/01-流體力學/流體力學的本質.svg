@@ -51,8 +51,8 @@
 <text x="182" y="417" font-size="17" fill="#ffd166" font-weight="700" text-anchor="start">水量帳</text>
 <text x="182" y="441" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">進多少＝出多少</text>
 <text x="182" y="461" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">管子變細，水就變快</text>
-<rect x="281.2" y="401" width="58.8" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
-<text x="310.6" y="417" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 3、7</text>
+<rect x="260.8" y="401" width="79.2" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
+<text x="300.4" y="417" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 3、7</text>
 <text x="182" y="488" font-size="17" fill="#f4f7fb" font-weight="400" text-anchor="start" font-family="Cambria Math,STIX Two Text,Times New Roman,serif"><tspan font-style="italic">A</tspan>₁<tspan font-style="italic">V</tspan>₁ = <tspan font-style="italic">A</tspan>₂<tspan font-style="italic">V</tspan>₂</text>
 <rect x="24" y="518" width="136" height="100" rx="8" fill="none" stroke="#ff9f5a" stroke-width="1.8" stroke-dasharray="6 5"/>
 <path d="M14 570H64Q78 570 78 556V510H112V570Q112 604 78 604H14Z" fill="#1f6fae" stroke="none" stroke-width="2" stroke-linejoin="round"/>
