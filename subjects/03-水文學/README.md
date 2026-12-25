@@ -2,7 +2,7 @@
 
 約 7 週，每週 8 小時。建議目標 70 分。
 
-先花 3 分鐘看整科：〈[一場雨，看完整科水文學](水文學的本質.html)〉（下載到電腦用瀏覽器開）
+先花 3 分鐘看整科：〈[一場雨，看完整科水文學](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/03-水文學/水文學的本質.html)〉
 
 ## 結論
 

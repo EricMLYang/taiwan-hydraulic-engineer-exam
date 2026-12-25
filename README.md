@@ -4,15 +4,18 @@
 
 適合大學學過、但很久沒碰的人。內容由 AI（Claude 與 Codex）撰寫並互相驗算，**還沒有人工逐題核對課本**，請搭配課本使用。
 
+**[打開網站看動畫](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/)**：手機和電腦都能直接看，不用下載。
+
 ## 從哪裡開始
 
 | 你有多少時間 | 做這件事 |
 |---|---|
+| 3 分鐘 | 看一支〈[流體力學總覽動畫](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/流體力學的本質.html)〉 |
 | 10 分鐘 | 打開〈[教材目錄](subjects/教材目錄.md)〉，挑一份讀一個小節，手機就能看 |
 | 30 分鐘 | 做〈[基礎數學小測驗](subjects/00-基礎數學/小測驗.md)〉，看自己缺什麼 |
 | 決定要考了 | 讀〈[考試事實](docs/考試事實.md)〉和〈[總規劃](docs/總規劃.md)〉，各五分鐘 |
 
-**想看動畫**：按 GitHub 的 Code → Download ZIP，解壓縮後用電腦瀏覽器開 `subjects/短片.html`。六科各有一支總覽，另有 40 支觀念短片。
+六科各有一支總覽動畫，另有 [40 支觀念短片](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/短片.html)。想離線看，就按 GitHub 的 Code → Download ZIP，解壓縮後開 `index.html`。
 
 ## 六科與完成度
 

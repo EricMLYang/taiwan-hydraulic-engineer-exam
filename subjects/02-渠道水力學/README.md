@@ -2,7 +2,7 @@
 
 約 7 週，每週 8 小時。建議目標 75 分。
 
-先花 3 分鐘看整科：〈[一道水面，看完整科渠道水力學](渠道水力學的本質.html)〉（下載到電腦用瀏覽器開）
+先花 3 分鐘看整科：〈[一道水面，看完整科渠道水力學](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/02-渠道水力學/渠道水力學的本質.html)〉
 
 ## 結論
 

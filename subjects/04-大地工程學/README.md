@@ -2,7 +2,7 @@
 
 約 7 週，每週 8 小時。建議目標 55 分（守住）。
 
-先花 3 分鐘看整科：〈[一個坑，看完整科大地工程學](大地工程學的本質.html)〉（下載到電腦用瀏覽器開）
+先花 3 分鐘看整科：〈[一個坑，看完整科大地工程學](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/04-大地工程學/大地工程學的本質.html)〉
 
 ## 結論
 
