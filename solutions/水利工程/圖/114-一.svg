@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="796" viewBox="0 0 360 398" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水池的存摺：每個月底剩多少</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="398" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水池的存摺：每個月底剩多少</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">單位：萬噸</text>
+<line x1="44.0" y1="292.0" x2="346.0" y2="292.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="296.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="44.0" y1="238.3" x2="346.0" y2="238.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="242.816" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">50</text>
+<line x1="44.0" y1="184.6" x2="346.0" y2="184.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="189.132" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="44.0" y1="130.9" x2="346.0" y2="130.9" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="135.447" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">150</text>
+<line x1="59.8" y1="292.0" x2="59.8" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="59.7761" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="82.3" y1="292.0" x2="82.3" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="82.3134" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="104.9" y1="292.0" x2="104.9" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="104.851" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="127.4" y1="292.0" x2="127.4" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="127.388" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<line x1="149.9" y1="292.0" x2="149.9" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="149.925" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="172.5" y1="292.0" x2="172.5" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="172.463" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="195.0" y1="292.0" x2="195.0" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="195" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="217.5" y1="292.0" x2="217.5" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="217.537" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<line x1="240.1" y1="292.0" x2="240.1" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="240.075" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="262.6" y1="292.0" x2="262.6" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="262.612" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<line x1="285.1" y1="292.0" x2="285.1" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="285.149" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="307.7" y1="292.0" x2="307.7" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="307.687" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">11</text>
+<line x1="330.2" y1="292.0" x2="330.2" y2="296.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="330.224" y="310" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">12</text>
+<line x1="44.0" y1="292.0" x2="346.0" y2="292.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="44.0" y1="292.0" x2="44.0" y2="88.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="346" y="327" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">月底（0 ＝ 年初）</text>
+<rect x="50.8" y="163.2" width="18.0" height="128.8" rx="2" fill="#2f8fd0"/>
+<rect x="73.3" y="169.6" width="18.0" height="122.4" rx="2" fill="#2f8fd0"/>
+<rect x="95.9" y="175.0" width="18.0" height="117.0" rx="2" fill="#2f8fd0"/>
+<rect x="118.4" y="179.3" width="18.0" height="112.7" rx="2" fill="#2f8fd0"/>
+<rect x="140.9" y="184.6" width="18.0" height="107.4" rx="2" fill="#2f8fd0"/>
+<rect x="163.5" y="185.7" width="18.0" height="106.3" rx="2" fill="#2f8fd0"/>
+<rect x="186.0" y="176.0" width="18.0" height="116.0" rx="2" fill="#2f8fd0"/>
+<rect x="208.5" y="158.9" width="18.0" height="133.1" rx="2" fill="#ffd166"/>
+<rect x="231.1" y="138.5" width="18.0" height="153.5" rx="2" fill="#2f8fd0"/>
+<rect x="253.6" y="114.8" width="18.0" height="177.2" rx="2" fill="#2f8fd0"/>
+<rect x="276.1" y="113.8" width="18.0" height="178.2" rx="2" fill="#2f8fd0"/>
+<rect x="298.7" y="120.2" width="18.0" height="171.8" rx="2" fill="#ffd166"/>
+<rect x="321.2" y="125.6" width="18.0" height="166.4" rx="2" fill="#2f8fd0"/>
+<text x="217.537" y="149.863" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">124</text>
+<text x="307.687" y="104.211" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">160</text>
+<text x="59.7761" y="154.158" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">120</text>
+<rect x="12.0" y="340.0" width="336.0" height="46.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="368" font-size="15" fill="#f4f7fb" font-weight="400" text-anchor="middle">月底 ＝ 上月底 ＋ 流入 − 流出</text>
+</svg>

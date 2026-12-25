@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 360 470" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三條曲線接起來，就是「一年平均賠多少」</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="470" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三條曲線接起來，就是「一年平均賠多少」</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每種工程，改變的是不同的一環</text>
+<rect x="10.0" y="74.0" width="104.0" height="44.0" rx="8" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="62" y="101" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">機率 → 流量</text>
+<text x="62" y="138" font-size="13.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">水庫、滯洪池</text>
+<line x1="115.0" y1="96.0" x2="119.0" y2="96.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="126.0,96.0 119.0,99.6 119.0,92.4" fill="#f4f7fb"/>
+<rect x="128.0" y="74.0" width="104.0" height="44.0" rx="8" fill="#182234" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="180" y="101" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">流量 → 水位</text>
+<text x="180" y="138" font-size="13.5" fill="#8fe3b0" font-weight="700" text-anchor="middle">疏濬、拓寬</text>
+<line x1="233.0" y1="96.0" x2="237.0" y2="96.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="244.0,96.0 237.0,99.6 237.0,92.4" fill="#f4f7fb"/>
+<rect x="246.0" y="74.0" width="104.0" height="44.0" rx="8" fill="#182234" stroke="#ff9b85" stroke-width="1.5"/>
+<text x="298" y="101" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">水位 → 損失</text>
+<text x="298" y="138" font-size="13.5" fill="#ff9b85" font-weight="700" text-anchor="middle">堤防</text>
+<line x1="54.0" y1="360.0" x2="342.0" y2="360.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="364.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="54.0" y1="327.2" x2="342.0" y2="327.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="331.741" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1000</text>
+<line x1="54.0" y1="294.5" x2="342.0" y2="294.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="298.983" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">2000</text>
+<line x1="54.0" y1="261.7" x2="342.0" y2="261.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="266.224" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">3000</text>
+<line x1="54.0" y1="229.0" x2="342.0" y2="229.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="233.466" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">4000</text>
+<line x1="54.0" y1="196.2" x2="342.0" y2="196.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="200.707" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">5000</text>
+<line x1="54.0" y1="360.0" x2="54.0" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="54" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="100.5" y1="360.0" x2="100.5" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="100.452" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.01</text>
+<line x1="146.9" y1="360.0" x2="146.9" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="146.903" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.02</text>
+<line x1="193.4" y1="360.0" x2="193.4" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="193.355" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.03</text>
+<line x1="239.8" y1="360.0" x2="239.8" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="239.806" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.04</text>
+<line x1="286.3" y1="360.0" x2="286.3" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="286.258" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="332.7" y1="360.0" x2="332.7" y2="364.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="332.71" y="378" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.06</text>
+<line x1="54.0" y1="360.0" x2="342.0" y2="360.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="54.0" y1="360.0" x2="54.0" y2="170.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="342" y="395" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">每年被超過的機率</text>
+<text x="50" y="161" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">損失（千元）</text>
+<path d="M54.0 360.0L54.0 186.9L63.3 186.9L77.2 234.4L100.5 290.1L146.9 333.1L286.3 354.5L332.7 355.5L332.7 360.0Z" fill="#ffd166" opacity="0.28"/>
+<path d="M54.0 186.9L63.3 186.9L77.2 234.4L100.5 290.1L146.9 333.1L286.3 354.5L332.7 355.5" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54.0 203.5L63.3 203.5L77.2 281.1L100.5 332.6L146.9 350.7L286.3 359.2L332.7 359.3" fill="none" stroke="#7cc6ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M54.0 212.9L63.3 212.9L77.2 289.3L100.5 331.5L146.9 352.1L286.3 359.5L332.7 359.6" fill="none" stroke="#8fe3b0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="150" y="214" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">原本：面積 ＝ 74.4</text>
+<text x="150" y="240" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">削減洪峰後：39.9</text>
+<text x="150" y="266" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="start">降低水位後：36.3</text>
+<rect x="12.0" y="410.0" width="336.0" height="48.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="440" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">曲線下的面積 ＝ 年期望損失（千元）</text>
+</svg>

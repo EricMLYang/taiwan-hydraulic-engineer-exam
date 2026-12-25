@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="796" viewBox="0 0 360 398" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>面積一樣，誰碰到牆最少？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="398" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">面積一樣，誰碰到牆最少？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">濕周越短，摩擦越小，流得越多</text>
+<path d="M18.0 110V110.0A52.0 52.0 0 0 0 122.0 110.0V110Z" fill="url(#w)"/>
+<path d="M18.0 96V110.0A52.0 52.0 0 0 0 122.0 110.0V96" fill="none" stroke="#ffd166" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="20.0" y1="110.0" x2="120.0" y2="110.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="70" y="206" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">半圓</text>
+<text x="70" y="230" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">濕周 3.14</text>
+<path d="M146.4 110V128.4A41.6 41.6 0 0 0 229.6 128.4V110Z" fill="url(#w)"/>
+<path d="M146.4 96V128.4A41.6 41.6 0 0 0 229.6 128.4V96" fill="none" stroke="#56637d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="148.4" y1="110.0" x2="227.6" y2="110.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="188" y="206" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">加一點直牆</text>
+<text x="188" y="230" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">濕周 3.22</text>
+<path d="M262.8 110V153.6A31.2 31.2 0 0 0 325.2 153.6V110Z" fill="url(#w)"/>
+<path d="M262.8 96V153.6A31.2 31.2 0 0 0 325.2 153.6V96" fill="none" stroke="#56637d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="264.8" y1="110.0" x2="323.2" y2="110.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="294" y="206" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">直牆更高</text>
+<text x="294" y="230" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">濕周 3.56</text>
+<rect x="12.0" y="250.0" width="336.0" height="136.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="276" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">三個的水面下面積都相同</text>
+<text x="24" y="303" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">半圓的濕周最短 → 最佳水力斷面</text>
+<text x="24" y="330" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">U 型溝的最佳水深 ＝ 寬度的一半</text>
+<text x="24" y="357" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">實際會加直牆：要留出水高、好清淤</text>
+</svg>

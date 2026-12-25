@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="780" viewBox="0 0 360 390" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>提高標準：從 5 年升到 25 年</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="390" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">提高標準：從 5 年升到 25 年</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">甘保分布：右邊的尾巴拖得比較長</text>
+<line x1="62.6" y1="280.0" x2="62.6" y2="284.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="62.64" y="298" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">500</text>
+<line x1="127.0" y1="280.0" x2="127.0" y2="284.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="127.04" y="298" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1000</text>
+<line x1="191.4" y1="280.0" x2="191.4" y2="284.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="191.44" y="298" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1500</text>
+<line x1="255.8" y1="280.0" x2="255.8" y2="284.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="255.84" y="298" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2000</text>
+<line x1="320.2" y1="280.0" x2="320.2" y2="284.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="320.24" y="298" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2500</text>
+<line x1="24.0" y1="280.0" x2="346.0" y2="280.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="24.0" y1="280.0" x2="24.0" y2="104.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="346" y="315" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">流量（m³/s）</text>
+<path d="M192.6 280.0L192.6 200.5L195.2 204.1L197.8 207.7L200.3 211.1L202.9 214.3L205.5 217.5L208.1 220.6L210.6 223.5L213.2 226.3L215.8 229.0L218.4 231.6L220.9 234.1L223.5 236.4L226.1 238.7L228.7 240.9L231.2 242.9L233.8 244.9L236.4 246.8L239.0 248.5L241.5 250.2L244.1 251.8L246.7 253.4L249.3 254.8L251.8 256.2L254.4 257.5L257.0 258.7L259.6 259.9L262.2 261.0L264.7 262.1L267.3 263.1L269.9 264.0L272.5 264.9L275.0 265.7L277.6 266.5L280.2 267.3L282.8 268.0L285.3 268.7L287.9 269.3L290.5 269.9L293.1 270.5L295.6 271.0L298.2 271.6L300.8 272.0L303.4 272.5L305.9 272.9L308.5 273.3L311.1 273.7L313.7 274.1L316.2 274.4L318.8 274.7L321.4 275.0L324.0 275.3L326.6 275.6L329.1 275.8L331.7 276.1L334.3 276.3L336.9 276.5L339.4 276.7L342.0 276.9L344.6 277.1L344.7 280.0Z" fill="#7cc6ff" opacity="0.5"/>
+<path d="M266.0 280.0L266.0 262.6L268.6 263.5L271.2 264.5L273.7 265.3L276.3 266.2L278.9 266.9L281.5 267.7L284.0 268.4L286.6 269.0L289.2 269.6L291.8 270.2L294.4 270.8L296.9 271.3L299.5 271.8L302.1 272.3L304.7 272.7L307.2 273.1L309.8 273.5L312.4 273.9L315.0 274.2L317.5 274.6L320.1 274.9L322.7 275.2L325.3 275.4L327.8 275.7L330.4 276.0L333.0 276.2L335.6 276.4L338.1 276.6L340.7 276.8L343.3 277.0L343.4 280.0Z" fill="#ffd166" opacity="0.9"/>
+<path d="M24.0 279.9L27.2 279.8L30.4 279.7L33.7 279.4L36.9 279.0L40.1 278.4L43.3 277.4L46.5 275.9L49.8 273.9L53.0 271.3L56.2 267.8L59.4 263.5L62.6 258.3L65.9 252.1L69.1 244.9L72.3 236.9L75.5 228.1L78.7 218.7L82.0 208.8L85.2 198.7L88.4 188.4L91.6 178.3L94.8 168.5L98.1 159.3L101.3 150.7L104.5 142.9L107.7 136.0L110.9 130.1L114.2 125.3L117.4 121.5L120.6 118.8L123.8 117.1L127.0 116.4L130.3 116.6L133.5 117.7L136.7 119.5L139.9 122.1L143.1 125.2L146.4 128.9L149.6 133.0L152.8 137.5L156.0 142.3L159.2 147.3L162.5 152.5L165.7 157.8L168.9 163.1L172.1 168.5L175.3 173.8L178.6 179.0L181.8 184.2L185.0 189.2L188.2 194.1L191.4 198.8L194.7 203.4L197.9 207.8L201.1 212.1L204.3 216.1L207.5 220.0L210.8 223.6L214.0 227.1L217.2 230.5L220.4 233.6L223.6 236.6L226.9 239.4L230.1 242.0L233.3 244.5L236.5 246.8L239.7 249.1L243.0 251.1L246.2 253.1L249.4 254.9L252.6 256.6L255.8 258.2L259.1 259.7L262.3 261.1L265.5 262.4L268.7 263.6L271.9 264.7L275.2 265.8L278.4 266.8L281.6 267.7L284.8 268.6L288.0 269.4L291.3 270.1L294.5 270.8L297.7 271.5L300.9 272.1L304.1 272.6L307.4 273.1L310.6 273.6L313.8 274.1L317.0 274.5L320.2 274.9L323.5 275.3L326.7 275.6L329.9 275.9L333.1 276.2L336.3 276.5L339.6 276.7L342.8 277.0L346.0 277.2" fill="none" stroke="#f4f7fb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="192.6" y1="280.0" x2="192.6" y2="148.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="266.0" y1="280.0" x2="266.0" y2="148.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="192.599" y="138" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">5 年 1,509</text>
+<text x="272.015" y="138" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">25 年 2,079</text>
+<line x1="229.3" y1="172.0" x2="200.6" y2="172.0" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="194.6,172.0 200.6,168.9 200.6,175.1" fill="#ff9b85"/>
+<line x1="229.3" y1="172.0" x2="258.0" y2="172.0" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="264.0,172.0 258.0,175.1 258.0,168.9" fill="#ff9b85"/>
+<text x="229.307" y="192" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">＋570</text>
+<rect x="12.0" y="328.0" width="336.0" height="50.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="359" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">右邊的面積 ＝ 被超過的機率：0.2 和 0.04</text>
+</svg>

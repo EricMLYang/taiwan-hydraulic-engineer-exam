@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>滯洪池：把藍色這塊水先存起來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">滯洪池：把藍色這塊水先存起來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">開發後的尖峰，要壓回開發前</text>
+<path d="M40.0 292.0L136.7 122.0L156.0 156.0Z" fill="#7cc6ff" opacity="0.6"/>
+<path d="M40.0 292.0L136.7 122.0L233.3 292.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40.0 292.0L156.0 156.0L272.0 292.0" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40.0" y1="292.0" x2="344.0" y2="292.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40.0" y1="292.0" x2="40.0" y2="96.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40.0" y1="122.0" x2="136.7" y2="122.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="40.0" y1="156.0" x2="156.0" y2="156.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="34" y="127" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="end">0.20</text>
+<text x="34" y="161" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">0.16</text>
+<line x1="136.7" y1="122.0" x2="136.7" y2="292.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="136.667" y="311" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">90 分</text>
+<text x="233.333" y="311" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">180 分</text>
+<text x="147.407" y="253.75" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">藍色 ＝ 216 m³</text>
+<text x="201.111" y="143.25" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">開發後流入</text>
+<text x="231.185" y="179.8" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">放出去的水</text>
+<rect x="12.0" y="332.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="358" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">要存的水 ＝ 0.04 × 90 × 60 ＝ 216 m³</text>
+<text x="24" y="384" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">水池 300 m²，所以要挖深 0.72 m</text>
+<text x="24" y="406" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量單位：m³/s</text>
+</svg>

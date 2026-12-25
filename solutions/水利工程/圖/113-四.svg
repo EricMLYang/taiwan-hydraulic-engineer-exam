@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="744" viewBox="0 0 360 372" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水力半徑一樣，矩形比較大</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="372" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水力半徑一樣，矩形比較大</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩個都是底寬 ＝ 水深，流速都是 3 m/s</text>
+<path d="M37.0 121.0V226H127.0V121.0" fill="none" stroke="#56637d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="40.0" y="136.0" width="84.0" height="87.0" rx="0" fill="url(#w)"/>
+<line x1="40.0" y1="136.0" x2="124.0" y2="136.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<text x="82" y="177" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">9.0 m²</text>
+<text x="82" y="201" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">3 × 3 m</text>
+<path d="M165.9 168.6L223.3 226.0L280.7 226.0L338.1 168.6Z" fill="url(#w)"/>
+<path d="M151.9 154.6L223.3 226.0L280.7 226.0L352.1 154.6" fill="none" stroke="#56637d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="165.9" y1="168.6" x2="338.1" y2="168.6" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<text x="252" y="195.29" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">7.33 m²</text>
+<text x="252" y="217.29" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">底寬 1.91 m</text>
+<text x="82" y="252" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">27.0 m³/s</text>
+<text x="252" y="252" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">22.0 m³/s</text>
+<rect x="12.0" y="284.0" width="336.0" height="76.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="310" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">坡度、粗糙、水力半徑都一樣 → 流速一樣</text>
+<text x="180" y="340" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">流量比 ＝ 面積比 ＝ 0.81</text>
+</svg>
