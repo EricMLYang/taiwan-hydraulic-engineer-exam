@@ -60,14 +60,14 @@
 題號寫法：「109 一」是 109 年第一題。
 
 **開讀前**　大學的微積分與力學忘了，先看圖找回來，一次看一組就好
-- 〈[微積分，只做兩件事](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/00-基礎數學/微積分.html)〉：第 1 週前至少看第 1～7 節
-- 〈[力學，只問三句話](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/00-基礎數學/力學.html)〉：第 1 週前看第 1～6 節；第 7～12 節到第 3 週前看完
+- 〈[微積分，只做兩件事](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/00-基礎數學/互動/微積分.html)〉：第 1 週前至少看第 1～7 節
+- 〈[力學，只問三句話](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/00-基礎數學/互動/力學.html)〉：第 1 週前看第 1～6 節；第 7～12 節到第 3 週前看完
 
 **第 1 週　靜水壓 I**　先補數學 4
 - 先花 3 分鐘看整科：〈[一張圖，看完整科流體力學](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/流體力學的本質.html)〉
-- 週末寫 109 一、104 一、106 一，每題自己先寫一次，再看解題動畫對步驟：〈[109 一](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/解題-109一.html)〉、〈[104 一](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/解題-104一.html)〉、〈[106 一](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/解題-106一.html)〉
-- 先看 2 分鐘短片：〈[水沒在動，是誰在壓你？](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/01-越深越重.html)〉（其他支從[全部短片](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/短片.html)進去）
-- 平日先讀 [靜水壓一](教材/1-靜水壓一.md)，一晚一個小節（F01～F04）。想邊拉圖邊練，再開互動版，各 15～20 分鐘：① 〈[單位與錶壓](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/教材1-單位與錶壓.html)〉　② 〈[往下就加](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/教材2-往下就加.html)〉（分層液體）　③ 〈[沿著管子走](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/教材3-沿著管子走.html)〉（壓力計）　④ 〈[閘門](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/靜水壓/教材4-閘門.html)〉（合力與壓力中心）
+- 週末寫 109 一、104 一、106 一，每題自己先寫一次，再看解題動畫對步驟：〈[109 一](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/解題/109-一.html)〉、〈[104 一](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/解題/104-一.html)〉、〈[106 一](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/解題/106-一.html)〉
+- 先看 2 分鐘短片：〈[水沒在動，是誰在壓你？](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/短片/01-越深越重.html)〉（其他支從[全部短片](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/短片.html)進去）
+- 平日先讀 [靜水壓一](教材/1-靜水壓一.md)，一晚一個小節（F01～F04）。想邊拉圖邊練，再開互動版，各 15～20 分鐘：① 〈[單位與錶壓](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/互動/1-單位與錶壓.html)〉　② 〈[往下就加](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/互動/2-往下就加.html)〉（分層液體）　③ 〈[沿著管子走](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/互動/3-沿著管子走.html)〉（壓力計）　④ 〈[閘門](https://ericmlyang.github.io/taiwan-hydraulic-engineer-exam/subjects/01-流體力學/互動/4-閘門.html)〉（合力與壓力中心）
 - 週末：六 109 一、104 一｜日 106 一（第一週只排 3 題）
 
 **第 2 週　靜水壓 II**　先補數學 3、4

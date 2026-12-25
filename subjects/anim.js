@@ -95,68 +95,71 @@ function diver(x, y, { strain = 0, lift = 0, now = 0, r = 36, look = 0 } = {}) {
   return y - 2 * r * sy
 }
 
-// 播放清單：[科目, [[路徑, 標題], …]]，順序就是讀書順序
+// 播放清單：[科目, [[路徑, 標題, 主要教材], …]]，順序就是讀書順序。短片是輔助，頁尾會連回主要教材
 const LIST = [
   ['流體力學', [
-    ['01-流體力學/靜水壓/01-越深越重', '水沒在動，是誰在壓你？'],
-    ['01-流體力學/靜水壓/02-整面牆的力', '整面牆要扛多少力？力落在哪？'],
-    ['01-流體力學/靜水壓/03-彎管量壓力', '一根彎管，怎麼量出壓力？'],
-    ['01-流體力學/靜水壓/04-彎的閘門', '閘門是彎的，怎麼算？'],
-    ['01-流體力學/靜水壓/05-歪掉的水面', '水桶加速或旋轉，水面為什麼會歪？'],
-    ['01-流體力學/水流/06-管子變窄', '管子變窄，水為什麼變快？'],
-    ['01-流體力學/水流/07-水桶戳個洞', '水桶戳個洞，水會噴多快？'],
-    ['01-流體力學/水流/08-水轉個彎', '水只是轉個彎，為什麼要出力？'],
-    ['01-流體力學/水流/09-越流越累', '水怎麼會越流越累？'],
-    ['01-流體力學/相似律/10-小模型', '小模型怎麼代表大壩？'],
+    ['01-流體力學/短片/01-越深越重', '水沒在動，是誰在壓你？', '1-靜水壓一'],
+    ['01-流體力學/短片/02-整面牆的力', '整面牆要扛多少力？力落在哪？', '1-靜水壓一'],
+    ['01-流體力學/短片/03-彎管量壓力', '一根彎管，怎麼量出壓力？', '1-靜水壓一'],
+    ['01-流體力學/短片/04-彎的閘門', '閘門是彎的，怎麼算？', '2-靜水壓二'],
+    ['01-流體力學/短片/05-歪掉的水面', '水桶加速或旋轉，水面為什麼會歪？', '2-靜水壓二'],
+    ['01-流體力學/短片/06-管子變窄', '管子變窄，水為什麼變快？', '3-連續與白努利'],
+    ['01-流體力學/短片/07-水桶戳個洞', '水桶戳個洞，水會噴多快？', '3-連續與白努利'],
+    ['01-流體力學/短片/08-水轉個彎', '水只是轉個彎，為什麼要出力？', '4-動量'],
+    ['01-流體力學/短片/09-越流越累', '水怎麼會越流越累？', '5-能量與管流'],
+    ['01-流體力學/短片/10-小模型', '小模型怎麼代表大壩？', '6-相似律與運動學'],
   ]],
   ['渠道水力學', [
-    ['02-渠道水力學/短片/01-深或快', '同樣的能量，為什麼有兩種水深？'],
-    ['02-渠道水力學/短片/02-墊高渠底', '渠底墊高，水面會升還是降？'],
-    ['02-渠道水力學/短片/03-太窄過不去', '渠道太窄，水過不去會怎樣？'],
-    ['02-渠道水力學/短片/04-漣漪賽跑', '丟顆石頭，漣漪能往上游走嗎？'],
-    ['02-渠道水力學/短片/05-突然跳起來', '急流為什麼會突然跳起來？'],
-    ['02-渠道水力學/短片/06-不會越來越快', '水往下坡流，為什麼不會越來越快？'],
-    ['02-渠道水力學/短片/07-水面往哪彎', '水面會往上翹，還是往下彎？'],
-    ['02-渠道水力學/短片/08-會走的水躍', '閘門突然關上，浪怎麼跑？'],
+    ['02-渠道水力學/短片/01-深或快', '同樣的能量，為什麼有兩種水深？', '2-比能與臨界流'],
+    ['02-渠道水力學/短片/02-墊高渠底', '渠底墊高，水面會升還是降？', '2-比能與臨界流'],
+    ['02-渠道水力學/短片/03-太窄過不去', '渠道太窄，水過不去會怎樣？', '3-束縮與壅塞'],
+    ['02-渠道水力學/短片/04-漣漪賽跑', '丟顆石頭，漣漪能往上游走嗎？', '1-斷面與曼寧'],
+    ['02-渠道水力學/短片/05-突然跳起來', '急流為什麼會突然跳起來？', '4-比力與水躍'],
+    ['02-渠道水力學/短片/06-不會越來越快', '水往下坡流，為什麼不會越來越快？', '1-斷面與曼寧'],
+    ['02-渠道水力學/短片/07-水面往哪彎', '水面會往上翹，還是往下彎？', '5-水面剖線'],
+    ['02-渠道水力學/短片/08-會走的水躍', '閘門突然關上，浪怎麼跑？', '6-湧浪與轉折'],
   ]],
   ['水文學', [
-    ['03-水文學/短片/01-雨去哪了', '下了 100 毫米的雨，為什麼河裡沒那麼多？'],
-    ['03-水文學/短片/02-河水何時漲', '一陣雨過後，河水什麼時候漲？'],
-    ['03-水文學/短片/03-一場接一場', '雨連下三小時，河水怎麼疊？'],
-    ['03-水文學/短片/04-洪峰壓扁', '水庫怎麼把洪峰壓扁？'],
-    ['03-水文學/短片/05-百年洪水', '百年洪水，一百年才來一次嗎？'],
-    ['03-水文學/短片/06-抽水成漏斗', '抽井水時，水面為什麼變成漏斗？'],
-    ['03-水文學/短片/07-假想的井', '井旁邊有條河，怎麼算？'],
+    ['03-水文學/短片/01-雨去哪了', '下了 100 毫米的雨，為什麼河裡沒那麼多？', '1-降雨與入滲'],
+    ['03-水文學/短片/02-河水何時漲', '一陣雨過後，河水什麼時候漲？', '2-單位歷線'],
+    ['03-水文學/短片/03-一場接一場', '雨連下三小時，河水怎麼疊？', '2-單位歷線'],
+    ['03-水文學/短片/04-洪峰壓扁', '水庫怎麼把洪峰壓扁？', '3-洪水演算'],
+    ['03-水文學/短片/05-百年洪水', '百年洪水，一百年才來一次嗎？', '4-頻率分析'],
+    ['03-水文學/短片/06-抽水成漏斗', '抽井水時，水面為什麼變成漏斗？', '5-穩態地下水'],
+    ['03-水文學/短片/07-假想的井', '井旁邊有條河，怎麼算？', '6-井的時間與邊界'],
   ]],
   ['大地工程學', [
-    ['04-大地工程學/短片/01-一塊土裡有什麼', '一塊土裡，到底有什麼？'],
-    ['04-大地工程學/短片/02-水讓土變弱', '地下水位上升，土為什麼變弱？'],
-    ['04-大地工程學/短片/03-浮起來的砂', '水往上冒，砂為什麼會浮起來？'],
-    ['04-大地工程學/短片/04-慢慢沉的房子', '房子蓋好多年，為什麼還在沉？'],
-    ['04-大地工程學/短片/05-斜著裂', '往下壓，土為什麼斜著裂？'],
-    ['04-大地工程學/短片/06-會滑的楔形', '擋土牆一退，土為什麼跟著滑？'],
-    ['04-大地工程學/短片/07-地變成水', '地震時，地為什麼變成水？'],
+    ['04-大地工程學/短片/01-一塊土裡有什麼', '一塊土裡，到底有什麼？', '1-三相與分類'],
+    ['04-大地工程學/短片/02-水讓土變弱', '地下水位上升，土為什麼變弱？', '2-有效應力與滲流'],
+    ['04-大地工程學/短片/03-浮起來的砂', '水往上冒，砂為什麼會浮起來？', '2-有效應力與滲流'],
+    ['04-大地工程學/短片/04-慢慢沉的房子', '房子蓋好多年，為什麼還在沉？', '3-壓密'],
+    ['04-大地工程學/短片/05-斜著裂', '往下壓，土為什麼斜著裂？', '4-剪力強度'],
+    ['04-大地工程學/短片/06-會滑的楔形', '擋土牆一退，土為什麼跟著滑？', '5-土壓力與邊坡'],
+    ['04-大地工程學/短片/07-地變成水', '地震時，地為什麼變成水？', '6-承載力與液化'],
   ]],
   ['水資源工程與規劃', [
-    ['05-水資源工程與規劃/短片/01-未來的錢', '今天花十億，每年省五千萬，划算嗎？'],
-    ['05-水資源工程與規劃/短片/02-水庫多大', '水庫要蓋多大才夠？'],
-    ['05-水資源工程與規劃/短片/03-賠電也要做', '抽水發電會賠電，為什麼還要做？'],
-    ['05-水資源工程與規劃/短片/04-碰到角', '水不夠分，最好的分法在哪？'],
+    ['05-水資源工程與規劃/短片/01-未來的錢', '今天花十億，每年省五千萬，划算嗎？', '1-工程經濟'],
+    ['05-水資源工程與規劃/短片/02-水庫多大', '水庫要蓋多大才夠？', '2-水庫與發電'],
+    ['05-水資源工程與規劃/短片/03-賠電也要做', '抽水發電會賠電，為什麼還要做？', '2-水庫與發電'],
+    ['05-水資源工程與規劃/短片/04-碰到角', '水不夠分，最好的分法在哪？', '3-最佳化與灌溉'],
   ]],
   ['水利工程', [
-    ['06-水利工程/短片/01-浪為什麼變高', '浪靠岸，為什麼變高？'],
-    ['06-水利工程/短片/02-沙灘不見了', '蓋一道突堤，為什麼隔壁沙灘不見了？'],
-    ['06-水利工程/短片/03-柏油與淹水', '鋪了柏油，為什麼就淹水？'],
-    ['06-水利工程/短片/04-堤防多高', '堤防蓋越高越好嗎？'],
+    ['06-水利工程/短片/01-浪為什麼變高', '浪靠岸，為什麼變高？', '1-波浪與海堤'],
+    ['06-水利工程/短片/02-沙灘不見了', '蓋一道突堤，為什麼隔壁沙灘不見了？', '2-海岸地形與防護'],
+    ['06-水利工程/短片/03-柏油與淹水', '鋪了柏油，為什麼就淹水？', '4-排水與涵洞'],
+    ['06-水利工程/短片/04-堤防多高', '堤防蓋越高越好嗎？', '3-防洪與都市淹水'],
   ]],
 ]
+
+const BOOK = 'https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/'
 
 // ── 播放器 ──
 // beats[k].drag：這一段也能拖。ask.yes／no 可以是函式。next：[路徑, 標題] 指定下一支，null 就不接
 function film({ title, beats, draw, drag, nudge, poster = [0, .9], note = '', next }) {
   document.title = title
-  // 自己在清單的哪裡、下一支是誰
+  // 自己在清單的哪裡、下一支是誰、主要教材是哪一份（短片→教材，解題→詳解，本質→該科說明頁）
   const here = decodeURI(location.pathname).normalize('NFC'), all = LIST.flatMap(([, v]) => v), at0 = all.findIndex(([p]) => here.endsWith(p + '.html')), root = '../'.repeat(here.split('/subjects/').pop().split('/').length - 1), nx = next === undefined ? all[at0 + 1] : next, can = () => !!drag && (i === last || !!beats[i].drag)
+  const [, dir, sub] = here.split('/subjects/').pop().match(/^(\d\d-([^/]+))\//) || [], sol = here.match(/\/解題\/([^/]+)\.html$/), bk = all[at0]?.[2], [bp, bt] = bk ? [`subjects/${dir}/教材/${bk}.md`, '主要教材：' + bk.slice(2)] : sol ? [`solutions/${sub}/${sol[1]}.md`, '文字版詳解'] : [`subjects/${dir}/README.md`, `主要教材：從${sub}開始`]
   const mem = { get: k => { try { return localStorage[k] } catch { } }, set: (k, v) => { try { localStorage[k] = v } catch { } } }
   // 每句字幕至少留「字數 ÷ 4.6 ＋ 0.6」秒，留不夠就只把那一句放慢。pace(段, 比例) 是此刻的快慢
   const pace = (b, f) => {
@@ -181,13 +184,13 @@ button{font:inherit;color:inherit;background:#1d2635;border:0;border-radius:12px
 #bar{display:flex;gap:10px;align-items:center;margin-top:10px}#bar u{flex:1}#speed{color:${DIM};min-width:64px;padding:0 8px}#ask a{background:${GOLD};color:${BG};font-weight:650;text-decoration:none;border-radius:12px;padding:9px 20px;line-height:28px}#play{background:${INK};color:${BG};font-weight:650;min-width:104px}
 #voice{color:${DIM}}#voice[aria-pressed=true]{color:${BG};background:${GOLD}}#seg{display:flex;gap:3px;margin-top:2px}#seg button{flex:1;min-width:0;min-height:0;padding:0;height:26px;background:none;border-radius:4px}
 #seg i{display:block;height:6px;border-radius:3px;background:#2a364a;overflow:hidden}#seg button:hover i{background:#44546e}#seg u{display:block;height:100%;width:0;background:${GOLD}}
-footer{color:${DIM};font-size:15px;margin-top:14px}footer p{margin:4px 0}a{color:${BLUE}}
+footer,#aux{color:${DIM};font-size:15px;margin-top:14px}footer p{margin:4px 0}#aux{margin-bottom:0}a{color:${BLUE}}
 @media(max-width:520px){#voice{padding:0 8px!important}#say{font-size:18px;min-height:4.9em}#bar{gap:6px}#bar>button{padding:0 10px}#play{min-width:96px}}
 @media(orientation:landscape) and (max-height:520px){main{width:100%;max-width:none;display:grid;grid-template-columns:min(60vw,calc((100dvh - 16px)*800/560)) 1fr;column-gap:16px;padding:8px 12px;align-content:start}#stage{grid-row:1/6}#say{font-size:18px;min-height:6.6em}#ask{flex-wrap:wrap}#bar{gap:5px}#bar u{display:none}#bar button{flex:1 1 auto;min-width:0!important;padding:0 6px!important;font-size:15px;white-space:nowrap}footer{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){#say.in{animation:none}}
 </style>`)
   document.body.innerHTML = `<main><h1>${title}</h1><div id="stage"><canvas tabindex="0" role="img" aria-label="${title} 動畫，內容見下方字幕"></canvas><button id="start"><b>${title}</b><span>▶ 開始看</span></button></div><div id="seg"></div><div id="say" aria-live="polite"></div><div id="ask"></div>
-<div id="bar"><button id="prev" aria-label="上一段">◀</button><button id="play"></button><button id="fwd" aria-label="下一段">▶</button><u></u><button id="speed" aria-label="播放速度"></button><button id="voice" aria-pressed="false">旁白</button></div><footer>${note}<p><a href="${root}短片.html">全部短片</a></p></footer></main>`
+<div id="bar"><button id="prev" aria-label="上一段">◀</button><button id="play"></button><button id="fwd" aria-label="下一段">▶</button><u></u><button id="speed" aria-label="播放速度"></button><button id="voice" aria-pressed="false">旁白</button></div><footer>${note}</footer><p id="aux">這是輔助動畫。<a href="${BOOK}${bp}">${bt}</a>　<a href="${root}短片.html">全部短片</a></p></main>`
   const $ = s => document.querySelector(s), cv = $('canvas'), say = $('#say'), last = beats.length - 1
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches
   c = cv.getContext('2d')

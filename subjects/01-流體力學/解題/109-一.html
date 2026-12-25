@@ -41,7 +41,7 @@ const beats = [
 ]
 let hold
 film({
-  title: '解題｜109 年第一題：漏水的油桶', beats, poster: [0, .5], next: ['01-流體力學/靜水壓/解題-104一', '解題：104 年第一題，從 A 走到 B'],
+  title: '解題｜109 年第一題：漏水的油桶', beats, poster: [0, .5], next: ['01-流體力學/解題/104-一', '解題：104 年第一題，從 A 走到 B'],
   drag: (x, y) => { if (x > 510) { if (y > 430) ys = +lerp(4, 6.9, clamp((x - 560) / 200)).toFixed(1); return } const wy = clamp((500 - y) / 62, 0, ys), wx = (x - 270) / 62; eye = [wy > ROOF ? clamp(wx, -.3, .3) : clamp(wx, -2.95, 2.95), wy] },
   nudge: (dx, dy) => { const y = clamp(eye[1] - dy / 62, 0, ys); eye = [clamp(eye[0] + dx / 62, y > ROOF ? -.3 : -2.95, y > ROOF ? .3 : 2.95), y] },
   note: `<p>帶走三步：<b>從通大氣的液面出發（錶壓 0）→ 換成各層的單位重 → 一層一層往下加。</b>壓力計的題目也是這樣走。</p><p>水的單位重照題目用 9.8 kN/m³。桶子和直管的寬度原題沒標，是示意。答案經兩個模型各自求解一致，文字版在 <code>solutions/流體力學/109-一.md</code>。</p>`,

@@ -52,7 +52,7 @@ const beats = [
 ]
 let hold
 film({
-  title: '解題｜104 年第一題：從 A 走到 B', beats, poster: [0, .8], next: ['01-流體力學/靜水壓/解題-106一', '解題：106 年第一題，頂住閘門'],
+  title: '解題｜104 年第一題：從 A 走到 B', beats, poster: [0, .8], next: ['01-流體力學/解題/106-一', '解題：106 年第一題，頂住閘門'],
   drag: (x, y) => { if (x > 540) { if (y > 410) topY = Math.round(lerp(30, 54, clamp((x - 570) / 190))); return } const w = [(x - 400) / cam.z + cam.x, (280 - y) / cam.z + cam.y]; let m = 1e9; for (let k = 0; k <= 400; k++) { const q = walk(0, 10, k / 400).at(-1), d = Math.hypot(q[0] - w[0], q[1] - w[1]); if (d < m) { m = d; eye = q } } },
   nudge: (dx, dy) => { let m = 1e9, f = 0; for (let k = 0; k <= 400; k++) { const q = walk(0, 10, k / 400).at(-1), d = Math.hypot(q[0] - eye[0], q[1] - eye[1]); if (d < m) { m = d; f = k / 400 } } eye = walk(0, 10, clamp(f + Math.sign(dx + dy) * .01)).at(-1) },
   note: `<p>帶走三步：<b>先全部換成單位重 → 從 A 一段一段走到 B → 往下加、往上減，中間多繞的會抵掉。</b></p><p>高度照原卷標示，管子的寬度和橫向距離是示意。答案經兩個模型各自求解一致，文字版在 <code>solutions/流體力學/104-一.md</code>。</p>`,

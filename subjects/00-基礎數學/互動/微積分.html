@@ -7,6 +7,7 @@
 <main>
 <h1>微積分，只做兩件事</h1>
 <p class="lead"><b class="h">切小</b>：把一直在變的東西，切到小得可以當成不變。<br><b class="g">加回去</b>：每一小塊算好，再累積成整體。</p>
+<p>這是輔助的互動頁，主要教材是〈<a href="https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/subjects/00-基礎數學/教材/1-微分.md">微分</a>〉、〈<a href="https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/subjects/00-基礎數學/教材/2-積分.md">積分</a>〉、〈<a href="https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/subjects/00-基礎數學/教材/3-微分方程.md">微分方程</a>〉。</p>
 <p>流體力學裡的 $d$、$\partial$、$\int$，全都是這兩件事。你大學學過，只是忘了；這一頁用圖幫你找回來，不背公式。</p>
 <p>每節約 3 分鐘，圖下面的滑桿<b>先拉一拉，再讀字</b>。時間不多，一次看一組就好：</p>
 <ul class="plan"><li><a href="#s1"><b class="h">切小</b>　第 1～4 節：逼近、微分、找最大</a></li><li><a href="#s5"><b class="g">加回去</b>　第 5～7 節：積分、平均、怎麼切</a></li><li><a href="#s8"><b class="p">用到流體</b>　第 8～12 節：偏微分、洩水、流速分布、ln</a></li></ul>
@@ -185,9 +186,9 @@
 <p style="font-size:.8em;opacity:.65">三題的解答狀態：草稿，數字已用程式驗算。</p>
 </section>
 </main>
-<script src="../anim.js"></script>
-<script src="../lens.js"></script>
-<script src="../read.js"></script>
+<script src="../../anim.js"></script>
+<script src="../../lens.js"></script>
+<script src="../../read.js"></script>
 <script>
 book()
 const n1 = x => x.toFixed(1), n2 = x => x.toFixed(2).replace('-', '−'), line = (a, b, k, w = 3, dash) => path([a, b], { stroke: k, w, dash })

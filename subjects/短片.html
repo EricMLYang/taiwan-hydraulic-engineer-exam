@@ -12,11 +12,11 @@ ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(
 li a{text-wrap:balance;display:flex;gap:12px;align-items:center;height:100%;min-height:62px;background:#1a2333;border-radius:14px;padding:10px 14px;color:inherit;text-decoration:none}li a:hover{background:#26344b}a:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
 li b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-content:center;background:#26344b;color:#9aa7b8;font-size:15px}.seen b{background:#2f8f6b;color:#fff}
 </style>
-<body><main><a href="../index.html" style="color:#8fd0fa;display:inline-block;padding:8px 0">← 首頁</a><h1>全部短片</h1><p>一支只講一件事，約一到兩分鐘。照順序看就好。</p><a id="go"></a><div id="list"></div></main>
+<body><main><a href="../index.html" style="color:#8fd0fa;display:inline-block;padding:8px 0">← 首頁</a><h1>全部短片</h1><p>這些是輔助動畫，一支只講一件事，約一到兩分鐘。主要教材在〈<a href="https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/subjects/教材目錄.md" style="color:#8fd0fa">教材目錄</a>〉。</p><a id="go"></a><div id="list"></div></main>
 <script src="anim.js"></script>
 <script>
 const seen = p => { try { return localStorage['seen:' + p] } catch { } }
-const FIRST = { 流體力學: ['01-流體力學/流體力學的本質', '先看整科：一張圖，看完整科流體力學'], 渠道水力學: ['02-渠道水力學/渠道水力學的本質', '先看整科：一道水面，看完整科渠道水力學'], 水文學: ['03-水文學/水文學的本質', '先看整科：一場雨，看完整科水文學'], 大地工程學: ['04-大地工程學/大地工程學的本質', '先看整科：一個坑，看完整科大地工程學'], 水資源工程與規劃: ['05-水資源工程與規劃/水資源工程與規劃的本質', '先看整科：一座水庫，看完整科水資源'], 水利工程: ['06-水利工程/水利工程的本質', '先看整科：一座海邊的城，看完整科水利工程'] }, SOLVE = { 流體力學: [['01-流體力學/靜水壓/解題-109一', '解題：109 年第一題，漏水的油桶'], ['01-流體力學/靜水壓/解題-104一', '解題：104 年第一題，從 A 走到 B'], ['01-流體力學/靜水壓/解題-106一', '解題：106 年第一題，頂住閘門']] }
+const FIRST = { 流體力學: ['01-流體力學/流體力學的本質', '先看整科：一張圖，看完整科流體力學'], 渠道水力學: ['02-渠道水力學/渠道水力學的本質', '先看整科：一道水面，看完整科渠道水力學'], 水文學: ['03-水文學/水文學的本質', '先看整科：一場雨，看完整科水文學'], 大地工程學: ['04-大地工程學/大地工程學的本質', '先看整科：一個坑，看完整科大地工程學'], 水資源工程與規劃: ['05-水資源工程與規劃/水資源工程與規劃的本質', '先看整科：一座水庫，看完整科水資源'], 水利工程: ['06-水利工程/水利工程的本質', '先看整科：一座海邊的城，看完整科水利工程'] }, SOLVE = { 流體力學: [['01-流體力學/解題/109-一', '解題：109 年第一題，漏水的油桶'], ['01-流體力學/解題/104-一', '解題：104 年第一題，從 A 走到 B'], ['01-流體力學/解題/106-一', '解題：106 年第一題，頂住閘門']] }
 const row = (p, t, n) => `<li class="${seen(p) ? 'seen' : ''}"><a href="${p}.html"><b>${seen(p) ? '✓' : n}</b>${t}</a></li>`
 const todo = LIST.flatMap(([, v]) => v).find(([p]) => !seen(p)) || LIST[0][1][0]
 go.href = todo[0] + '.html'; go.textContent = '▶ 接著看：' + todo[1]

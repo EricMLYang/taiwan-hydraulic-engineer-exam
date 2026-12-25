@@ -7,6 +7,7 @@
 <main>
 <h1>力學，只問三句話</h1>
 <p class="lead"><b class="p">誰在推？</b>　<b class="g">往哪推？</b>　<b class="h">推完怎樣？</b></p>
+<p>這是輔助的互動頁，主要教材是〈<a href="https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/subjects/00-基礎數學/教材/4-力學一.md">力學（一）</a>〉、〈<a href="https://github.com/EricMLYang/taiwan-hydraulic-engineer-exam/blob/main/subjects/00-基礎數學/教材/5-力學二.md">力學（二）</a>〉。</p>
 <p>流體力學就是把這三句話拿來問水。水沒有固定形狀，所以要先<b>圈出一塊</b>，再問。</p>
 <p>每節約 3 分鐘，圖下面的滑桿<b>先拉一拉，再讀字</b>。一次看一組就好：</p>
 <ul class="plan"><li><a href="#s1"><b class="p">不動的水</b>　第 1～6 節：重量、分解、壓力、平衡、力矩、合力位置</a></li><li><a href="#s7"><b class="g">會動的水</b>　第 7～12 節：加速度、動量、彎管、能量、摩擦、慣性力</a></li><li><a href="#s13"><b class="h">開始解題</b>　第 13 節：看題目選工具</a></li></ul>
@@ -179,13 +180,13 @@
 <details><summary>看答案</summary><p>每秒來 $1000\times0.02=20$ kg。水平速度從 15 變 0。<br>$F=20\times15=300$ N，往水柱前進的方向推牆。</p></details>
 <p><b>第三題</b>　水面比出口高 5 m，不計損失。噴出來多快？流量 0.1 m³/s 時，這股水有多少功率？</p>
 <details><summary>看答案</summary><p>$v=\sqrt{2\times9.81\times5}=9.90$ m/s。<br>$P=9.81\times0.1\times5=4.9$ kW。</p></details>
-<p>三題對兩題，就可以開始讀流體：<a href="../01-流體力學/流體力學的本質.html">一張圖，看完整科流體力學</a>。數學卡住時回到<a href="微積分.html">微積分，只做兩件事</a>。</p>
+<p>三題對兩題，就可以開始讀流體：<a href="../../01-流體力學/流體力學的本質.html">一張圖，看完整科流體力學</a>。數學卡住時回到<a href="微積分.html">微積分，只做兩件事</a>。</p>
 <p style="font-size:.8em;opacity:.65">三題的解答狀態：草稿，數字已用程式驗算。</p>
 </section>
 </main>
-<script src="../anim.js"></script>
-<script src="../lens.js"></script>
-<script src="../read.js"></script>
+<script src="../../anim.js"></script>
+<script src="../../lens.js"></script>
+<script src="../../read.js"></script>
 <script>
 book()
 const n0 = x => x.toFixed(0).replace('-', '−'), n1 = x => x.toFixed(1).replace('-', '−'), n2 = x => x.toFixed(2).replace('-', '−'), line = (a, b, k, w = 3, dash) => path([a, b], { stroke: k, w, dash }), RAD = Math.PI / 180
