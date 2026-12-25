@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="820" viewBox="0 0 360 410" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>時間變 10 倍，洩降多 4 m</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="410" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">時間變 10 倍，洩降多 4 m</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同一口觀測井，兩個時間</text>
+<line x1="46.0" y1="120.0" x2="338.0" y2="120.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="124.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">4</text>
+<line x1="46.0" y1="150.0" x2="338.0" y2="150.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="154.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">6</text>
+<line x1="46.0" y1="180.0" x2="338.0" y2="180.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="184.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">8</text>
+<line x1="46.0" y1="210.0" x2="338.0" y2="210.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="214.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">10</text>
+<line x1="114.7" y1="240.0" x2="114.7" y2="244.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="114.706" y="258" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">100</text>
+<line x1="286.5" y1="240.0" x2="286.5" y2="244.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="286.471" y="258" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1000</text>
+<line x1="46.0" y1="240.0" x2="338.0" y2="240.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="240.0" x2="46.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="275" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">抽了幾分鐘</text>
+<text x="46" y="84" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">洩降（m）</text>
+<path d="M46.0 126.0L338.0 228.0" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="114.7" cy="150.0" r="6.5" fill="#f4f7fb"/>
+<circle cx="286.5" cy="210.0" r="6.5" fill="#f4f7fb"/>
+<line x1="114.7" y1="150.0" x2="286.5" y2="150.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="286.5" y1="150.0" x2="286.5" y2="194.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<polygon points="286.5,204.0 281.3,194.0 291.7,194.0" fill="#ffd166"/>
+<text x="295.471" y="177" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">多 4 m</text>
+<text x="105.706" y="168" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="end">6 m</text>
+<text x="276.471" y="226" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="end">10 m</text>
+<rect x="12.0" y="290.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="315" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">T</tspan>＝2.303×432÷(4π×4)＝19.8 m²/day</text>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">兩層並聯：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">T</tspan>＝10<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＋20<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan></text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＝5<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan> → 70<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>＝19.8</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＝1.41、<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>＝0.283 m/day</text>
+</svg>

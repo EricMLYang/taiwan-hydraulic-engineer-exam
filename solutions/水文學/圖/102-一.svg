@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="788" viewBox="0 0 360 394" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>每一圈流過的水，都一樣多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="394" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">每一圈流過的水，都一樣多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">越靠近井，圈越小，水就流得越快</text>
+<path d="M40 112A140 34 0 0 0 320 112V196A140 34 0 0 1 40 196Z" fill="#7cc6ff" opacity="0.16"/>
+<path d="M40 112A140 34 0 1 0 320 112A140 34 0 1 0 40 112Z" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 196A140 34 0 1 0 320 196A140 34 0 1 0 40 196Z" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40.0" y1="112.0" x2="40.0" y2="196.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="320.0" y1="112.0" x2="320.0" y2="196.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M106 112A74 18 0 0 0 254 112V196A74 18 0 0 1 106 196Z" fill="#ffd166" opacity="0.24"/>
+<path d="M106 112A74 18 0 1 0 254 112A74 18 0 1 0 106 112Z" fill="none" stroke="#ffd166" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 196A74 18 0 1 0 254 196A74 18 0 1 0 106 196Z" fill="none" stroke="#ffd166" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="106.0" y1="112.0" x2="106.0" y2="196.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="254.0" y1="112.0" x2="254.0" y2="196.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="172.0" y="86.0" width="16.0" height="122.0" rx="3" fill="#10151f" stroke="#f4f7fb" stroke-width="2"/>
+<rect x="175.0" y="150.0" width="10.0" height="56.0" rx="0" fill="#2f8fd0"/>
+<line x1="44.0" y1="156.0" x2="83.0" y2="156.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="92.0,156.0 83.0,160.7 83.0,151.3" fill="#f4f7fb"/>
+<line x1="316.0" y1="156.0" x2="277.0" y2="156.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="268.0,156.0 277.0,151.3 277.0,160.7" fill="#f4f7fb"/>
+<line x1="112.0" y1="170.0" x2="152.0" y2="170.0" stroke="#f4f7fb" stroke-width="4.6" stroke-linecap="round"/>
+<polygon points="164.0,170.0 152.0,176.2 152.0,163.8" fill="#f4f7fb"/>
+<line x1="248.0" y1="170.0" x2="208.0" y2="170.0" stroke="#f4f7fb" stroke-width="4.6" stroke-linecap="round"/>
+<polygon points="196.0,170.0 208.0,163.8 208.0,176.2" fill="#f4f7fb"/>
+<text x="320" y="238" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.0" font-size="11.4">2</tspan><tspan dy="-4.0">​</tspan> 這一圈</text>
+<text x="40" y="238" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.0" font-size="11.4">1</tspan><tspan dy="-4.0">​</tspan> 這一圈</text>
+<rect x="12.0" y="252.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="277" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">一圈的面積＝2π<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan>×厚度 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">b</tspan></text>
+<text x="24" y="299" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan>＝2π<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">rb</tspan>×<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">k</tspan>×(d<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>/d<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan>)</text>
+<text x="24" y="321" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">兩邊積分，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan> 變成 ln(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>)</text>
+<text x="24" y="343" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan>＝2π<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">kb</tspan>(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>－<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>)÷ln(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">r</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>)</text>
+<text x="24" y="365" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">前提：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">k</tspan>、厚度固定，水平流，已穩定</text>
+</svg>

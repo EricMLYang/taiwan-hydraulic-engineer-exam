@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="688" viewBox="0 0 360 344" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>太陽給的能量，分兩條路走</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="344" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">太陽給的能量，分兩條路走</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">一條蒸發水，一條加熱空氣</text>
+<rect x="20.0" y="84.0" width="96.0" height="96.0" rx="4" fill="#ffd166"/>
+<text x="68" y="128" font-size="20" fill="#10151f" font-weight="800" text-anchor="middle">400</text>
+<text x="68" y="150" font-size="14" fill="#10151f" font-weight="400" text-anchor="middle">W/m²</text>
+<path d="M118 84H190C220 84 222 80 250 80H340V140H250C222 140 220 144 190 144H118Z" fill="#2f8fd0"/>
+<path d="M118 144H190C220 144 222 148 250 148H340V184H250C222 184 220 180 190 180H118Z" fill="#c56a4e"/>
+<text x="236" y="117" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">蒸發 250</text>
+<text x="236" y="170" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">加熱空氣 150</text>
+<text x="180" y="208" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">150 是 250 的 0.6 倍，這就是包文比</text>
+<rect x="12.0" y="224.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="249" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">蒸發的能量＝400÷1.6＝250 W/m²</text>
+<text x="24" y="271" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">250÷(1000×2,454,000)×86400 秒</text>
+<text x="24" y="293" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">＝0.0088 m＝每天 8.8 mm</text>
+<text x="24" y="315" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">皿係數＝8.8÷12＝0.73</text>
+</svg>

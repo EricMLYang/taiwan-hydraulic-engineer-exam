@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="832" viewBox="0 0 360 416" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一個懂道理，一個看經驗</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="416" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一個懂道理，一個看經驗</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">都是拿雨量去猜流量</text>
+<rect x="14.0" y="74.0" width="332.0" height="84.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="28" y="96" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="start">單位歷線</text>
+<rect x="28.0" y="108.0" width="70.0" height="38.0" rx="10" fill="#24517f"/>
+<text x="63" y="132.22" font-size="14.5" fill="#f4f7fb" font-weight="600" text-anchor="middle">雨</text>
+<line x1="100.0" y1="127.0" x2="114.0" y2="127.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="122.0,127.0 114.0,131.2 114.0,122.8" fill="#f4f7fb"/>
+<rect x="124.0" y="108.0" width="108.0" height="38.0" rx="10" fill="#7cc6ff"/>
+<text x="178" y="132.22" font-size="14.5" fill="#10151f" font-weight="600" text-anchor="middle">固定的反應</text>
+<line x1="234.0" y1="127.0" x2="250.0" y2="127.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="258.0,127.0 250.0,131.2 250.0,122.8" fill="#f4f7fb"/>
+<rect x="260.0" y="108.0" width="72.0" height="38.0" rx="10" fill="#24517f"/>
+<text x="296" y="132.22" font-size="14.5" fill="#f4f7fb" font-weight="600" text-anchor="middle">流量</text>
+<rect x="14.0" y="168.0" width="332.0" height="116.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="28" y="190" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">類神經網路</text>
+<line x1="100.0" y1="206.0" x2="190.0" y2="212.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="206.0" x2="190.0" y2="236.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="206.0" x2="190.0" y2="260.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="236.0" x2="190.0" y2="212.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="236.0" x2="190.0" y2="236.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="236.0" x2="190.0" y2="260.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="266.0" x2="190.0" y2="212.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="266.0" x2="190.0" y2="236.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100.0" y1="266.0" x2="190.0" y2="260.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="190.0" y1="212.0" x2="272.0" y2="236.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="190.0" y1="236.0" x2="272.0" y2="236.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="190.0" y1="260.0" x2="272.0" y2="236.0" stroke="#3a4d70" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="100.0" cy="206.0" r="8" fill="#7cc6ff"/>
+<circle cx="100.0" cy="236.0" r="8" fill="#7cc6ff"/>
+<circle cx="100.0" cy="266.0" r="8" fill="#7cc6ff"/>
+<circle cx="190.0" cy="212.0" r="8" fill="#ffd166"/>
+<circle cx="190.0" cy="236.0" r="8" fill="#ffd166"/>
+<circle cx="190.0" cy="260.0" r="8" fill="#ffd166"/>
+<circle cx="272.0" cy="236.0" r="10" fill="#8fe3b0"/>
+<text x="84" y="211" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">雨量</text>
+<text x="84" y="241" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">流量</text>
+<text x="84" y="271" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">水位</text>
+<text x="288" y="241" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">流量</text>
+<rect x="12.0" y="296.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="321" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">單位歷線：資料少也能做，但假設線性</text>
+<text x="24" y="343" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">類神經網路：學得到非線性，但要很多資料</text>
+<text x="24" y="365" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">沒看過的大洪水，它容易猜錯</text>
+<text x="24" y="387" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">規劃用前者；資料多的即時預報用後者</text>
+</svg>

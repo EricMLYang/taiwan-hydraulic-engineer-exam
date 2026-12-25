@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="804" viewBox="0 0 360 402" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>下得越久，扣掉的次數越多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="402" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">下得越久，扣掉的次數越多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每小時都先扣掉 5 mm</text>
+<text x="20" y="78" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">第一場 5 小時</text>
+<rect x="20.0" y="105.0" width="18.5" height="52.0" rx="1" fill="#7cc6ff"/>
+<rect x="20.0" y="157.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="40.5" y="105.0" width="18.5" height="52.0" rx="1" fill="#7cc6ff"/>
+<rect x="40.5" y="157.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="61.0" y="105.0" width="18.5" height="52.0" rx="1" fill="#7cc6ff"/>
+<rect x="61.0" y="157.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="81.5" y="105.0" width="18.5" height="52.0" rx="1" fill="#7cc6ff"/>
+<rect x="81.5" y="157.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="102.0" y="105.0" width="18.5" height="52.0" rx="1" fill="#7cc6ff"/>
+<rect x="102.0" y="157.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<line x1="20.0" y1="157.0" x2="120.5" y2="157.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="338" y="132.5" font-size="15" fill="#7cc6ff" font-weight="800" text-anchor="end">逕流 100 mm</text>
+<text x="338" y="168" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">扣 5×5＝25</text>
+<text x="20" y="200" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">第二場 10 小時</text>
+<rect x="20.0" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="20.0" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="40.5" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="40.5" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="61.0" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="61.0" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="81.5" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="81.5" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="102.0" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="102.0" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="122.5" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="122.5" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="143.0" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="143.0" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="163.5" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="163.5" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="184.0" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="184.0" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<rect x="204.5" y="238.6" width="18.5" height="36.4" rx="1" fill="#7cc6ff"/>
+<rect x="204.5" y="275.0" width="18.5" height="13.0" rx="1" fill="#56637d"/>
+<line x1="20.0" y1="275.0" x2="223.0" y2="275.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="338" y="259.5" font-size="15" fill="#7cc6ff" font-weight="800" text-anchor="end">逕流 140 mm</text>
+<text x="338" y="286" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">扣 5×10＝50</text>
+<rect x="12.0" y="304.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="329" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">第一場：(125－100)÷5＝5 mm/hr</text>
+<text x="24" y="351" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">第二場：190－5×10＝140 mm</text>
+<text x="24" y="373" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">×50 公頃＝70,000 m³</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="832" viewBox="0 0 360 416" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一停抽，水位馬上彈回來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="416" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一停抽，水位馬上彈回來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">抽 10 秒，然後停</text>
+<line x1="46.0" y1="90.0" x2="338.0" y2="90.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="94.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="116.0" x2="338.0" y2="116.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="120.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.2</text>
+<line x1="46.0" y1="142.0" x2="338.0" y2="142.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="146.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.4</text>
+<line x1="46.0" y1="168.0" x2="338.0" y2="168.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="172.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.6</text>
+<line x1="46.0" y1="194.0" x2="338.0" y2="194.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="198.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.8</text>
+<line x1="46.0" y1="220.0" x2="338.0" y2="220.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="224.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1</text>
+<line x1="46.0" y1="246.0" x2="46.0" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="65.5" y1="246.0" x2="65.5" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="65.4667" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="143.3" y1="246.0" x2="143.3" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="143.333" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="240.7" y1="246.0" x2="240.7" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="240.667" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="338.0" y1="246.0" x2="338.0" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">15</text>
+<line x1="46.0" y1="246.0" x2="338.0" y2="246.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="246.0" x2="46.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="281" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">秒</text>
+<text x="46" y="84" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">洩降（m）</text>
+<path d="M46.0 90.0L46.1 90.0L46.2 91.3L46.4 95.3L47.0 106.1L47.9 117.4L49.9 130.3L53.8 144.0L59.6 155.5L65.5 162.9L70.3 167.6L75.2 171.4L80.1 174.7L84.9 177.5L89.8 180.0L94.7 182.2L99.5 184.2L104.4 186.0L109.3 187.7L114.1 189.3L119.0 190.8L123.9 192.1L128.7 193.4L133.6 194.6L138.5 195.8L143.3 196.8L148.2 197.9L153.1 198.9L157.9 199.8L162.8 200.7L167.7 201.6L172.5 202.4L177.4 203.2L182.3 204.0L187.1 204.7L192.0 205.4L196.9 206.1L201.7 206.8L206.6 207.5L211.5 208.1L216.3 208.7L221.2 209.3L226.1 209.9L230.9 210.5L235.8 211.0L240.7 211.5" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240.7 211.5L240.7 211.5L240.8 211.4L240.9 210.3L241.3 202.3L242.6 184.4L244.6 171.7L248.5 158.3L254.3 147.4L260.1 140.6L269.9 133.1L279.6 127.9L299.1 121.1L318.5 116.6L338.0 113.3" fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="65.5" cy="162.9" r="5.5" fill="#f4f7fb"/>
+<text x="74.4667" y="156.947" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">1 秒 0.558</text>
+<circle cx="240.7" cy="211.5" r="5.5" fill="#f4f7fb"/>
+<text x="234.667" y="231.542" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">10 秒 0.935</text>
+<circle cx="242.6" cy="184.4" r="5.5" fill="#f4f7fb"/>
+<text x="230.613" y="188.389" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">10.1 秒 0.726</text>
+<circle cx="260.1" cy="140.6" r="5.5" fill="#f4f7fb"/>
+<text x="269.133" y="152.618" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">11 秒 0.392</text>
+<rect x="12.0" y="296.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="321" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">停抽＝原來的井繼續抽</text>
+<text x="24" y="343" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　　　＋同一個位置，開始灌一樣多的水</text>
+<text x="24" y="365" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">兩個洩降相減，就是剩下的洩降</text>
+<text x="24" y="387" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">10.1 秒時 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">u</tspan>＝0.185 太大，不能用近似</text>
+</svg>

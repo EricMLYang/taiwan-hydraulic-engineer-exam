@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩個點連成一條線，中間就讀得出來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩個點連成一條線，中間就讀得出來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">流量＝平均＋<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>×標準差，畫出來是直線</text>
+<line x1="56.0" y1="247.1" x2="338.0" y2="247.1" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="251.588" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">3000</text>
+<line x1="56.0" y1="187.4" x2="338.0" y2="187.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="191.939" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">5000</text>
+<line x1="56.0" y1="127.8" x2="338.0" y2="127.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="132.289" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">7000</text>
+<line x1="56.0" y1="262.0" x2="56.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="56" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="126.5" y1="262.0" x2="126.5" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="126.5" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="197.0" y1="262.0" x2="197.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="197" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="267.5" y1="262.0" x2="267.5" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="267.5" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<line x1="338.0" y1="262.0" x2="338.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="56.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="56.0" y1="262.0" x2="56.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">頻率因子 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan></text>
+<text x="52" y="83" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<path d="M56.0 241.9L338.0 98.1" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="162.9" cy="187.4" r="6" fill="#f4f7fb"/>
+<text x="172.878" y="205.439" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">10 年 5000</text>
+<circle cx="309.1" cy="112.9" r="6" fill="#f4f7fb"/>
+<text x="299.095" y="106.878" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">100 年 7500</text>
+<circle cx="265.8" cy="135.0" r="6" fill="#ffd166"/>
+<text x="275.808" y="152.951" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">50 年 6760</text>
+<text x="66" y="256.035" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">平均 3173</text>
+<rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">36 年的 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>：1.516、2.976、3.590</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">斜率＝標準差＝2500÷2.074＝1205</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">50 年：3173＋2.976×1205＝6760 cms</text>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">5 年內來 2 次以上：0.38%</text>
+</svg>

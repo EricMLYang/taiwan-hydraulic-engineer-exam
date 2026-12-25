@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>站數越多，平均越準</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">站數越多，平均越準</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">誤差＝差異程度÷√站數</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="266.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="220.6" x2="338.0" y2="220.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="225.088" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">4</text>
+<line x1="46.0" y1="179.2" x2="338.0" y2="179.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="183.676" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">8</text>
+<line x1="46.0" y1="137.8" x2="338.0" y2="137.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="142.265" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">12</text>
+<line x1="46.0" y1="96.4" x2="338.0" y2="96.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="100.853" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">16</text>
+<line x1="65.5" y1="262.0" x2="65.5" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="65.4667" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="123.9" y1="262.0" x2="123.9" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="123.867" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<line x1="221.2" y1="262.0" x2="221.2" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="221.2" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">12</text>
+<line x1="299.1" y1="262.0" x2="299.1" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="299.067" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">16</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="262.0" x2="46.0" y2="86.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">雨量站數</text>
+<text x="42" y="77" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">平均的誤差（%）</text>
+<path d="M46.0 96.7L50.9 103.2L55.7 109.0L60.6 114.2L65.5 118.9L70.3 123.1L75.2 127.1L80.1 130.7L84.9 134.0L89.8 137.1L94.7 139.9L99.5 142.6L104.4 145.1L109.3 147.5L114.1 149.7L119.0 151.8L123.9 153.8L128.7 155.7L133.6 157.5L138.5 159.2L143.3 160.8L148.2 162.3L153.1 163.8L157.9 165.2L162.8 166.6L167.7 167.9L172.5 169.1L177.4 170.3L182.3 171.5L187.1 172.6L192.0 173.7L196.9 174.7L201.7 175.7L206.6 176.7L211.5 177.6L216.3 178.5L221.2 179.4L226.1 180.2L230.9 181.0L235.8 181.8L240.7 182.6L245.5 183.4L250.4 184.1L255.3 184.8L260.1 185.5L265.0 186.2L269.9 186.8L274.7 187.5L279.6 188.1L284.5 188.7L289.3 189.3L294.2 189.9L299.1 190.4L303.9 191.0L308.8 191.5L313.7 192.1L318.5 192.6L323.4 193.1L328.3 193.6L333.1 194.1L338.0 194.5" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="46.0" y1="179.2" x2="338.0" y2="179.2" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/>
+<circle cx="123.9" cy="153.8" r="6.5" fill="#f4f7fb"/>
+<circle cx="221.2" cy="179.4" r="6.5" fill="#ffd166"/>
+<text x="132.867" y="145.804" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">現在 7 站：10.5%</text>
+<text x="201.2" y="221.176" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">12 站：7.98%</text>
+<text x="52" y="197.176" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">最多容許 8%</text>
+<rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">平均 124.06，標準差 34.30（除以 6）</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">差異程度＝34.30÷124.06＝27.65%</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">要幾站：(27.65÷8)²＝11.94 → 12</text>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">已有 7 站，再增設 5 站</text>
+</svg>

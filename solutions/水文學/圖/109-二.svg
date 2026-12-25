@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="736" viewBox="0 0 360 368" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>抽的比補的多，水位就一直掉</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="368" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">抽的比補的多，水位就一直掉</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">地下水像存款，不能只領不存</text>
+<path d="M20.0 132.0L236.0 146.0L262.0 176.0L340.0 176.0L340.0 232.0L20.0 232.0Z" fill="#7a6238"/>
+<path d="M262.0 176.0L340.0 176.0L340.0 160.0L250.0 160.0Z" fill="#2f8fd0"/>
+<path d="M20 170C80 172 110 178 138 206C150 178 200 176 262 178V232H20Z" fill="#2f6ba8"/>
+<line x1="20.0" y1="160.0" x2="250.0" y2="164.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="132.0" y="120.0" width="12.0" height="96.0" rx="0" fill="#10151f" stroke="#f4f7fb" stroke-width="2"/>
+<line x1="138.0" y1="118.0" x2="138.0" y2="100.0" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+<polygon points="138.0,88.0 144.2,100.0 131.8,100.0" fill="#f4f7fb"/>
+<text x="150" y="102" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">抽水</text>
+<line x1="40.0" y1="86.0" x2="40.0" y2="113.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="40.0,122.0 35.3,113.0 44.7,113.0" fill="#7cc6ff"/>
+<line x1="70.0" y1="86.0" x2="70.0" y2="113.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="70.0,122.0 65.3,113.0 74.7,113.0" fill="#7cc6ff"/>
+<line x1="100.0" y1="86.0" x2="100.0" y2="113.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="100.0,122.0 95.3,113.0 104.7,113.0" fill="#7cc6ff"/>
+<text x="24" y="82" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">下雨補注</text>
+<text x="26" y="154" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="start">原來的水位</text>
+<line x1="330.0" y1="206.0" x2="288.0" y2="206.0" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="276.0,206.0 288.0,199.8 288.0,212.2" fill="#ff9b85"/>
+<text x="334" y="226" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="end">海水跑進來</text>
+<text x="306" y="152" font-size="14.5" fill="#7cc6ff" font-weight="400" text-anchor="middle">海</text>
+<rect x="12.0" y="248.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="273" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">安全出水量：長期抽，也不會出事的最大量</text>
+<text x="24" y="295" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">出事：水位一直掉、地層下陷、海水入侵</text>
+<text x="24" y="317" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">不等於補注量，要看最先出事的那一項</text>
+<text x="24" y="339" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">補注多寡：雨、土壤、坡度、植物、鋪面</text>
+</svg>

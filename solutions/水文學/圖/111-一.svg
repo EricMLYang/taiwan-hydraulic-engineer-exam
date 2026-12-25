@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="712" viewBox="0 0 360 356" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>空氣越濕，水越難跑進去</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="356" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">空氣越濕，水越難跑進去</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">蒸發看的是「水面」和「空氣」的差</text>
+<text x="20" y="88" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">濕度 20%</text>
+<rect x="20.0" y="98.0" width="98.5" height="34.0" rx="3" fill="#56637d"/>
+<rect x="120.0" y="98.0" width="200.0" height="34.0" rx="3" fill="#7cc6ff"/>
+<text x="70" y="120" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">空氣 0.5</text>
+<text x="220" y="120" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">差 1</text>
+<text x="340" y="88" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">蒸發 7.2 mm／天</text>
+<text x="20" y="176" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">濕度 30%</text>
+<rect x="20.0" y="186.0" width="148.5" height="34.0" rx="3" fill="#56637d"/>
+<rect x="170.0" y="186.0" width="150.0" height="34.0" rx="3" fill="#7cc6ff"/>
+<text x="95" y="208" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">空氣 0.75</text>
+<text x="245" y="208" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">差 0.75</text>
+<text x="340" y="176" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">蒸發 5.4 mm／天</text>
+<text x="20" y="244" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">整條＝水面的 1.5 cmHg（用水溫 15°C 查）</text>
+<rect x="12.0" y="258.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="283" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">空氣的水汽＝濕度×2.5（用氣溫 25°C 查）</text>
+<text x="24" y="305" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">E</tspan>＝0.36×差（吋）×(1＋10/10)</text>
+<text x="24" y="327" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">7.20 → 5.40：少 1.80 mm，少 25%</text>
+</svg>

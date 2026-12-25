@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩條 S 曲線的差，就是 3 小時的雨</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩條 S 曲線的差，就是 3 小時的雨</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">S 曲線：雨一直下不停，流量升到 105 就停住</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="266.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="226.0" x2="338.0" y2="226.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="230.483" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">25</text>
+<line x1="46.0" y1="190.0" x2="338.0" y2="190.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="194.466" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">50</text>
+<line x1="46.0" y1="153.9" x2="338.0" y2="153.9" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="158.449" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">75</text>
+<line x1="46.0" y1="117.9" x2="338.0" y2="117.9" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="122.432" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="46.0" y1="262.0" x2="46.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="104.4" y1="262.0" x2="104.4" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="104.4" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="162.8" y1="262.0" x2="162.8" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="162.8" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="221.2" y1="262.0" x2="221.2" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="221.2" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="279.6" y1="262.0" x2="279.6" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="279.6" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="338.0" y1="262.0" x2="338.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="262.0" x2="46.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間（hr）</text>
+<text x="42" y="83" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<path d="M46.0 262.0L75.2 254.8L104.4 247.6L133.6 211.6L162.8 190.0L192.0 139.5L221.2 132.3L250.4 110.7L279.6 110.7L308.8 110.7L338.0 110.7L338.0 110.7L308.8 132.3L279.6 139.5L250.4 190.0L221.2 211.6L192.0 247.6L162.8 254.8L133.6 262.0L104.4 262.0L75.2 262.0L46.0 262.0Z" fill="#7cc6ff" opacity="0.35"/>
+<path d="M46.0 262.0L75.2 254.8L104.4 247.6L133.6 211.6L162.8 190.0L192.0 139.5L221.2 132.3L250.4 110.7L279.6 110.7L308.8 110.7L338.0 110.7" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.0 262.0L75.2 262.0L104.4 262.0L133.6 262.0L162.8 254.8L192.0 247.6L221.2 211.6L250.4 190.0L279.6 139.5L308.8 132.3L338.0 110.7" fill="none" stroke="#b4bfcd" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="192.0" y1="244.7" x2="192.0" y2="152.4" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<polygon points="192.0,142.4 197.2,152.4 186.8,152.4" fill="#ffd166"/>
+<text x="201" y="175.559" font-size="15.5" fill="#ffd166" font-weight="800" text-anchor="start">差 75</text>
+<text x="151.12" y="129.458" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="end">雨開始</text>
+<text x="335.08" y="172.678" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="end">晚 3 小時</text>
+<rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">題目給 2 小時的歷線，雨卻下 3 小時</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">S 曲線的雨是 0.5 cm/hr，這題是 3</text>
+<text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">所以要乘 3÷0.5＝6 倍</text>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">第 5 小時：75×6＋基流 10＝460 cms</text>
+</svg>

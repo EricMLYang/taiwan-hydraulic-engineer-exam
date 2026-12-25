@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="984" viewBox="0 0 360 492" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>下雨只有一招：把濕空氣抬高</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="492" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">下雨只有一招：把濕空氣抬高</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">抬高就變冷，水汽就變成雨</text>
+<rect x="14.0" y="74.0" width="162.0" height="150.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="97" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">鋒面雨</text>
+<text x="95" y="212" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">冷暖空氣相遇，暖的爬高</text>
+<path d="M24 200H120L30 150Z" fill="#4f7fb8"/>
+<text x="56" y="192" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">冷</text>
+<line x1="150.0" y1="192.0" x2="80.6" y2="151.1" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="72.0,146.0 83.3,146.6 78.0,155.6" fill="#ff9b85"/>
+<text x="142" y="170" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="start">暖</text>
+<circle cx="62.0" cy="122.0" r="9" fill="#c9d6ea"/>
+<circle cx="74.0" cy="117.0" r="12" fill="#c9d6ea"/>
+<circle cx="87.0" cy="122.0" r="9" fill="#c9d6ea"/>
+<line x1="64.0" y1="135.0" x2="60.0" y2="146.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="75.0" y1="135.0" x2="71.0" y2="146.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="86.0" y1="135.0" x2="82.0" y2="146.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="184.0" y="74.0" width="162.0" height="150.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="97" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">颱風雨</text>
+<text x="265" y="212" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">空氣往中心擠，只好上升</text>
+<line x1="200.0" y1="186.0" x2="236.0" y2="186.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="246.0,186.0 236.0,191.2 236.0,180.8" fill="#ff9b85"/>
+<line x1="330.0" y1="186.0" x2="294.0" y2="186.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="284.0,186.0 294.0,180.8 294.0,191.2" fill="#ff9b85"/>
+<line x1="265.0" y1="190.0" x2="265.0" y2="162.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="265.0,152.0 270.2,162.0 259.8,162.0" fill="#ff9b85"/>
+<circle cx="253.0" cy="122.0" r="9" fill="#c9d6ea"/>
+<circle cx="265.0" cy="117.0" r="12" fill="#c9d6ea"/>
+<circle cx="278.0" cy="122.0" r="9" fill="#c9d6ea"/>
+<line x1="255.0" y1="135.0" x2="251.0" y2="146.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="266.0" y1="135.0" x2="262.0" y2="146.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="277.0" y1="135.0" x2="273.0" y2="146.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="14.0" y="234.0" width="162.0" height="150.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="257" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">對流雨</text>
+<text x="95" y="372" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">地面曬熱，熱氣往上升</text>
+<rect x="28.0" y="352.0" width="134.0" height="7.0" rx="0" fill="#7a5f43"/>
+<line x1="62.0" y1="348.0" x2="62.0" y2="326.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="62.0,316.0 67.2,326.0 56.8,326.0" fill="#ff9b85"/>
+<line x1="95.0" y1="348.0" x2="95.0" y2="326.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="95.0,316.0 100.2,326.0 89.8,326.0" fill="#ff9b85"/>
+<line x1="128.0" y1="348.0" x2="128.0" y2="326.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="128.0,316.0 133.2,326.0 122.8,326.0" fill="#ff9b85"/>
+<circle cx="83.0" cy="284.0" r="9" fill="#c9d6ea"/>
+<circle cx="95.0" cy="279.0" r="12" fill="#c9d6ea"/>
+<circle cx="108.0" cy="284.0" r="9" fill="#c9d6ea"/>
+<line x1="85.0" y1="297.0" x2="81.0" y2="308.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="96.0" y1="297.0" x2="92.0" y2="308.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="107.0" y1="297.0" x2="103.0" y2="308.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="184.0" y="234.0" width="162.0" height="150.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="257" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">地形雨</text>
+<text x="265" y="372" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">風撞到山，沿著山坡上升</text>
+<path d="M222 358L283.6 286L334 358Z" fill="#56637d"/>
+<line x1="196.0" y1="350.0" x2="242.5" y2="308.6" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="250.0,302.0 246.0,312.5 239.1,304.8" fill="#ff9b85"/>
+<circle cx="220.0" cy="280.0" r="9" fill="#c9d6ea"/>
+<circle cx="232.0" cy="275.0" r="12" fill="#c9d6ea"/>
+<circle cx="245.0" cy="280.0" r="9" fill="#c9d6ea"/>
+<line x1="222.0" y1="293.0" x2="218.0" y2="304.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="233.0" y1="293.0" x2="229.0" y2="304.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="244.0" y1="293.0" x2="240.0" y2="304.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="12.0" y="394.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="419" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">臺灣：雨多，但集中在 5～10 月，流得快</text>
+<text x="24" y="441" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">造雨：雲已經有了，幫雲滴長大才掉得下來</text>
+<text x="24" y="463" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">冷雲撒碘化銀、乾冰；暖雲撒鹽粒</text>
+</svg>

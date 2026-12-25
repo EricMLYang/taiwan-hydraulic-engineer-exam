@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 360 330" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>放出去的水，路上會蒸發掉一部分</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="330" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">放出去的水，路上會蒸發掉一部分</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">河寬 60 m、長 80 km，水面很大</text>
+<path d="M20 106C120 108 230 124 340 132V168C230 172 120 186 20 188Z" fill="url(#w)"/>
+<path d="M90 109.6q-7 -9 0 -17t0 -15" fill="none" stroke="#b4bfcd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 113.6q-7 -9 0 -17t0 -15" fill="none" stroke="#b4bfcd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 117.6q-7 -9 0 -17t0 -15" fill="none" stroke="#b4bfcd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 121.6q-7 -9 0 -17t0 -15" fill="none" stroke="#b4bfcd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290 125.6q-7 -9 0 -17t0 -15" fill="none" stroke="#b4bfcd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="142" font-size="15.5" fill="#f4f7fb" font-weight="800" text-anchor="start">放 70,160</text>
+<text x="26" y="162" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">m³／天</text>
+<text x="334" y="155" font-size="15.5" fill="#ffd166" font-weight="800" text-anchor="end">到 50,000</text>
+<text x="190" y="212" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">蒸發掉 20,160 m³／天</text>
+<rect x="12.0" y="232.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="257" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">河面每天蒸發：0.7×6＝4.2 mm</text>
+<text x="24" y="279" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">×河面 60×80,000 m²＝20,160 m³</text>
+<text x="24" y="301" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">要放：50,000＋20,160＝70,160 m³／天</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="728" viewBox="0 0 360 364" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水越流越薄，所以出現水深的平方</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="364" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水越流越薄，所以出現水深的平方</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每個斷面流過的水都一樣多</text>
+<rect x="14.0" y="114.0" width="86.0" height="104.0" rx="0" fill="url(#w)"/>
+<rect x="260.0" y="153.0" width="86.0" height="65.0" rx="0" fill="url(#w)"/>
+<rect x="100.0" y="90.0" width="160.0" height="128.0" rx="0" fill="#7a6238"/>
+<path d="M100.0 218.0L100.0 114.0L104.0 114.8L108.0 115.6L112.0 116.4L116.0 117.2L120.0 118.0L124.0 118.9L128.0 119.7L132.0 120.5L136.0 121.4L140.0 122.2L144.0 123.1L148.0 124.0L152.0 124.9L156.0 125.8L160.0 126.7L164.0 127.6L168.0 128.5L172.0 129.4L176.0 130.3L180.0 131.3L184.0 132.2L188.0 133.2L192.0 134.2L196.0 135.2L200.0 136.2L204.0 137.2L208.0 138.2L212.0 139.2L216.0 140.3L220.0 141.4L224.0 142.4L228.0 143.5L232.0 144.7L236.0 145.8L240.0 146.9L244.0 148.1L248.0 149.3L252.0 150.5L256.0 151.7L260.0 153.0L260.0 218.0Z" fill="#3a6f97" opacity="0.85"/>
+<path d="M100.0 114.0L104.0 114.8L108.0 115.6L112.0 116.4L116.0 117.2L120.0 118.0L124.0 118.9L128.0 119.7L132.0 120.5L136.0 121.4L140.0 122.2L144.0 123.1L148.0 124.0L152.0 124.9L156.0 125.8L160.0 126.7L164.0 127.6L168.0 128.5L172.0 129.4L176.0 130.3L180.0 131.3L184.0 132.2L188.0 133.2L192.0 134.2L196.0 135.2L200.0 136.2L204.0 137.2L208.0 138.2L212.0 139.2L216.0 140.3L220.0 141.4L224.0 142.4L228.0 143.5L232.0 144.7L236.0 145.8L240.0 146.9L244.0 148.1L248.0 149.3L252.0 150.5L256.0 151.7L260.0 153.0" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="14.0" y="218.0" width="332.0" height="9.0" rx="0" fill="#56637d"/>
+<line x1="118.0" y1="167.8" x2="142.0" y2="167.8" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="152.0,167.8 142.0,173.0 142.0,162.6" fill="#f4f7fb"/>
+<line x1="216.0" y1="179.1" x2="240.0" y2="179.1" stroke="#f4f7fb" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="250.0,179.1 240.0,184.3 240.0,173.9" fill="#f4f7fb"/>
+<text x="57" y="106" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">8 m</text>
+<text x="303" y="145" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">5 m</text>
+<text x="180" y="84" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">土堤寬 50 m</text>
+<rect x="12.0" y="244.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="269" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>×水深 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>×水面斜率</text>
+<text x="24" y="291" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>×斜率一路加起來，就是 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan>/2</text>
+<text x="24" y="313" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>＝10⁻⁵×(8²－5²)÷(2×50)</text>
+<text x="24" y="335" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">＝3.9×10⁻⁶ m³/s（每公尺長）</text>
+</svg>

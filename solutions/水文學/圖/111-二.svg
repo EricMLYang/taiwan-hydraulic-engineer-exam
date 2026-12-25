@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="764" viewBox="0 0 360 382" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>建地變多，流出去的水變 4 倍多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="382" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">建地變多，流出去的水變 4 倍多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同一場 150 mm 的雨</text>
+<text x="20" y="82" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">開發前</text>
+<text x="340" y="82" font-size="15" fill="#ffd166" font-weight="800" text-anchor="end">CN 47</text>
+<rect x="20.0" y="90.0" width="30.0" height="24.0" rx="2" fill="#56637d"/>
+<rect x="52.0" y="90.0" width="94.0" height="24.0" rx="2" fill="#a8843c"/>
+<text x="100" y="107" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">農業</text>
+<rect x="148.0" y="90.0" width="190.0" height="24.0" rx="2" fill="#2c8a5e"/>
+<text x="244" y="107" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">林牧</text>
+<rect x="20.0" y="122.0" width="320.0" height="30.0" rx="3" fill="#33415c"/>
+<rect x="20.0" y="122.0" width="48.4" height="30.0" rx="3" fill="#7cc6ff"/>
+<text x="76.3627" y="142" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="start">流出 22.7 mm</text>
+<text x="20" y="190" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">開發後</text>
+<text x="340" y="190" font-size="15" fill="#ffd166" font-weight="800" text-anchor="end">CN 81</text>
+<rect x="20.0" y="198.0" width="222.0" height="24.0" rx="2" fill="#56637d"/>
+<text x="132" y="215" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">建地</text>
+<rect x="244.0" y="198.0" width="62.0" height="24.0" rx="2" fill="#a8843c"/>
+<text x="276" y="215" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">農業</text>
+<rect x="308.0" y="198.0" width="30.0" height="24.0" rx="2" fill="#2c8a5e"/>
+<rect x="20.0" y="230.0" width="320.0" height="30.0" rx="3" fill="#33415c"/>
+<rect x="20.0" y="230.0" width="205.8" height="30.0" rx="3" fill="#7cc6ff"/>
+<text x="122.891" y="250" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">流出 96.5 mm</text>
+<rect x="12.0" y="284.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="309" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">S</tspan>：286 → 60 mm，土壤能吸的變少</text>
+<text x="24" y="331" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">多流出 96.5－22.7＝73.8 mm</text>
+<text x="24" y="353" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">×2 公頃＝多 1,476 m³</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>雨要下到最遠的水也趕到，洪峰最大</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">雨要下到最遠的水也趕到，洪峰最大</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">三場雨：越強的雨，通常下得越短</text>
+<line x1="34.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="34.0" y1="262.0" x2="34.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間</text>
+<text x="30" y="83" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">出口流量</text>
+<line x1="150.9" y1="262.0" x2="150.9" y2="96.4" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="150.923" y="280" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">集流時間</text>
+<path d="M34.0 262.0L92.5 165.9L150.9 165.9L209.4 262.0" fill="none" stroke="#8fe3b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34.0 262.0L150.9 143.7L209.4 143.7L326.3 262.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34.0 262.0L150.9 114.2L267.8 262.0" fill="none" stroke="#ffd166" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="156.769" y="116.174" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">剛好＝集流時間</text>
+<text x="215.231" y="143.739" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">下太久：雨強變小</text>
+<text x="89.5385" y="160" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="end">下太短</text>
+<rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈠ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan>：整場雨的「平均損失率」</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈡ 只適合小集水區</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　 降雨延時＝集流時間，洪峰最大</text>
+<text x="24" y="403" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈢ 定常：同樣的雨，哪天下反應都一樣</text>
+</svg>

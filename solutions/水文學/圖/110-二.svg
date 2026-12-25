@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>出流最高點，一定在入流的下坡上</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">出流最高點，一定在入流的下坡上</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">藍：入流 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">I</tspan>　黃：出流 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">O</tspan></text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="266.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="216.3" x2="338.0" y2="216.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="220.786" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="46.0" y1="170.6" x2="338.0" y2="170.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="175.071" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="46.0" y1="124.9" x2="338.0" y2="124.9" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="129.357" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">300</text>
+<line x1="46.0" y1="262.0" x2="46.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="119.0" y1="262.0" x2="119.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="119" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="192.0" y1="262.0" x2="192.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="192" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="265.0" y1="262.0" x2="265.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="265" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="338.0" y1="262.0" x2="338.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="262.0" x2="46.0" y2="86.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間（hr）</text>
+<text x="42" y="77" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<path d="M46.0 260.9L82.5 207.1L119.0 152.3L155.5 97.4L192.0 134.0L228.5 170.6L265.0 207.1L301.5 243.7L338.0 262.0" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.0 261.5L82.5 224.1L119.0 186.6L155.5 149.1L192.0 132.2L228.5 142.2L265.0 168.3L301.5 209.4L338.0 262.0" fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190.2" cy="132.6" r="6.5" fill="#f4f7fb"/>
+<text x="199.3" y="124.857" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">兩線相交</text>
+<text x="145.5" y="101.429" font-size="14.5" fill="#7cc6ff" font-weight="800" text-anchor="end">360</text>
+<text x="243.1" y="144.229" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="start">284</text>
+<rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">入流大於出流：蓄水變多，出流跟著變大</text>
+<text x="24" y="359" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">相交：蓄水最多，出流最大</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">相交前入流要先降下來，所以在下坡</text>
+<text x="24" y="403" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈢ 修正尤拉：第 1 小時約 86 cms</text>
+</svg>

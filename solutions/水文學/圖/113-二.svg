@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="868" viewBox="0 0 360 434" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>由粗到細，最後看滿一整年</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="434" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">由粗到細，最後看滿一整年</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">先看資料，再到現場，再鑽下去</text>
+<rect x="20.0" y="74.0" width="106.0" height="30.0" rx="7" fill="#24517f"/>
+<text x="73" y="95" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">蒐集資料</text>
+<text x="138" y="95" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">地形、地質、舊井紀錄</text>
+<line x1="73.0" y1="104.0" x2="73.0" y2="110.0" stroke="#b4bfcd" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="20.0" y="110.0" width="106.0" height="30.0" rx="7" fill="#24517f"/>
+<text x="73" y="131" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">現場踏勘</text>
+<text x="138" y="131" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">量水井、找湧泉</text>
+<line x1="73.0" y1="140.0" x2="73.0" y2="146.0" stroke="#b4bfcd" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="20.0" y="146.0" width="106.0" height="30.0" rx="7" fill="#24517f"/>
+<text x="73" y="167" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">鑽探試驗</text>
+<text x="138" y="167" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">地層、抽水試驗、水質</text>
+<line x1="73.0" y1="176.0" x2="73.0" y2="182.0" stroke="#b4bfcd" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="20.0" y="182.0" width="106.0" height="30.0" rx="7" fill="#24517f"/>
+<text x="73" y="203" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">長期觀測</text>
+<text x="138" y="203" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">水位、抽水量</text>
+<line x1="73.0" y1="212.0" x2="73.0" y2="218.0" stroke="#b4bfcd" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="20.0" y="218.0" width="106.0" height="30.0" rx="7" fill="#ffd166"/>
+<text x="73" y="239" font-size="15" fill="#10151f" font-weight="700" text-anchor="middle">管理建議</text>
+<text x="138" y="239" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">能抽多少、哪裡要保護</text>
+<path d="M20.0 305.8L23.2 305.4L26.4 304.9L29.6 304.4L32.8 303.8L36.0 303.2L39.2 302.5L42.4 301.7L45.6 300.9L48.8 300.1L52.0 299.2L55.2 298.3L58.4 297.3L61.6 296.4L64.8 295.4L68.0 294.3L71.2 293.3L74.4 292.2L77.6 291.2L80.8 290.1L84.0 289.0L87.2 288.0L90.4 286.9L93.6 285.9L96.8 284.8L100.0 283.8L103.2 282.9L106.4 281.9L109.6 281.0L112.8 280.1L116.0 279.2L119.2 278.4L122.4 277.7L125.6 277.0L128.8 276.3L132.0 275.7L135.2 275.2L138.4 274.7L141.6 274.2L144.8 273.9L148.0 273.6L151.2 273.3L154.4 273.1L157.6 273.0L160.8 273.0L164.0 273.0L167.2 273.1L170.4 273.3L173.6 273.5L176.8 273.8L180.0 274.2L183.2 274.6L186.4 275.1L189.6 275.6L192.8 276.2L196.0 276.8L199.2 277.5L202.4 278.3L205.6 279.1L208.8 279.9L212.0 280.8L215.2 281.7L218.4 282.7L221.6 283.6L224.8 284.6L228.0 285.7L231.2 286.7L234.4 287.8L237.6 288.8L240.8 289.9L244.0 291.0L247.2 292.0L250.4 293.1L253.6 294.1L256.8 295.2L260.0 296.2L263.2 297.1L266.4 298.1L269.6 299.0L272.8 299.9L276.0 300.8L279.2 301.6L282.4 302.3L285.6 303.0L288.8 303.7L292.0 304.3L295.2 304.8L298.4 305.3L301.6 305.8L304.8 306.1L308.0 306.4L311.2 306.7L314.4 306.9L317.6 307.0L320.8 307.0L324.0 307.0L327.2 306.9L330.4 306.7L333.6 306.5L336.8 306.2L340.0 305.8" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180" y="264" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">豐水期</text>
+<text x="52" y="268" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">枯水期</text>
+<text x="338" y="322" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">地下水位，一個完整水文年</text>
+<rect x="12.0" y="336.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">查什麼：雨量、地層、水位、抽水、水質</text>
+<text x="24" y="383" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">何時查：豐、枯水期都要，至少滿一年</text>
+<text x="24" y="405" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">階段：蒐集 → 踏勘 → 鑽探 → 觀測 → 建議</text>
+</svg>

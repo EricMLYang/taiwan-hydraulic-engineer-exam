@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="928" viewBox="0 0 360 464" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>河段裡的水，分成兩塊來看</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="464" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">河段裡的水，分成兩塊來看</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">漲水時，上游比下游高，多出一塊三角形</text>
+<path d="M40 82L310 128V168H40Z" fill="#2f8fd0"/>
+<path d="M40 82L310 128H40Z" fill="#ffd166" opacity="0.85"/>
+<line x1="30.0" y1="168.0" x2="322.0" y2="168.0" stroke="#7a5f43" stroke-width="6" stroke-linecap="round"/>
+<text x="110" y="116" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">楔形 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">KX</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">(</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">I</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">－</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">O</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">)</tspan></text>
+<text x="176" y="154" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">稜柱 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">KO</tspan></text>
+<line x1="8.0" y1="130.0" x2="26.0" y2="130.0" stroke="#7cc6ff" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="36.0,130.0 26.0,135.2 26.0,124.8" fill="#7cc6ff"/>
+<line x1="314.0" y1="146.0" x2="336.0" y2="146.0" stroke="#7cc6ff" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="346.0,146.0 336.0,151.2 336.0,140.8" fill="#7cc6ff"/>
+<text x="20" y="120" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">I</tspan></text>
+<text x="334" y="138" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">O</tspan></text>
+<line x1="46.0" y1="318.0" x2="338.0" y2="318.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="322.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="275.3" x2="338.0" y2="275.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="279.752" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="46.0" y1="232.5" x2="338.0" y2="232.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="237.004" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="46.0" y1="318.0" x2="46.0" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">15</text>
+<line x1="94.7" y1="318.0" x2="94.7" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="94.6667" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">16</text>
+<line x1="143.3" y1="318.0" x2="143.3" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="143.333" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">17</text>
+<line x1="192.0" y1="318.0" x2="192.0" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="192" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">18</text>
+<line x1="240.7" y1="318.0" x2="240.7" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="240.667" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">19</text>
+<line x1="289.3" y1="318.0" x2="289.3" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="289.333" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">20</text>
+<line x1="338.0" y1="318.0" x2="338.0" y2="322.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="336" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">21</text>
+<line x1="46.0" y1="318.0" x2="338.0" y2="318.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="318.0" x2="46.0" y2="206.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="353" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">八月幾日</text>
+<text x="42" y="197" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<path d="M46.0 294.9L94.7 283.8L143.3 266.3L192.0 233.4L240.7 216.7L289.3 241.1L338.0 275.3" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.0 294.9L94.7 294.4L143.3 288.5L192.0 276.4L240.7 255.1L289.3 238.0L338.0 241.1" fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240.7" cy="216.7" r="5.5" fill="#7cc6ff"/>
+<circle cx="289.3" cy="238.0" r="5.5" fill="#ffd166"/>
+<text x="231.667" y="218.687" font-size="14.5" fill="#7cc6ff" font-weight="800" text-anchor="end">237</text>
+<text x="297.333" y="230.976" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="start">187.2</text>
+<rect x="12.0" y="366.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="391" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">蓄水＝稜柱＋楔形，代進「進－出＝增加」</text>
+<text x="24" y="413" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">O</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>＝.048<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">I</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>＋.429<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">I</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＋.524<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">O</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan></text>
+<text x="24" y="435" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">洪峰晚 1 天，矮 49.8 cms</text>
+</svg>

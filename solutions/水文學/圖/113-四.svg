@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="708" viewBox="0 0 360 354" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>窄又不透水的地方，水頭掉得多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="354" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">窄又不透水的地方，水頭掉得多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">總水頭差＝每一小段的阻力加起來</text>
+<path d="M40.0 214.0L40.0 184.0L320.0 142.0L320.0 214.0Z" fill="#a8843c"/>
+<path d="M40.0 184.0L320.0 142.0L320.0 122.0L40.0 164.0Z" fill="#56637d"/>
+<rect x="40.0" y="214.0" width="280.0" height="9.0" rx="0" fill="#56637d"/>
+<line x1="310.0" y1="180.0" x2="263.0" y2="180.0" stroke="#7cc6ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="250.0,180.0 263.0,173.2 263.0,186.8" fill="#7cc6ff"/>
+<line x1="210.0" y1="192.0" x2="163.0" y2="192.0" stroke="#7cc6ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="150.0,192.0 163.0,185.2 163.0,198.8" fill="#7cc6ff"/>
+<text x="46" y="206" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="start">厚 30 m</text>
+<text x="314" y="206" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="end">厚 70 m</text>
+<text x="56" y="112" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">⑴ 水頭 10 m</text>
+<text x="306" y="96" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">⑵ 水頭 20 m</text>
+<line x1="48.0" y1="118.0" x2="48.0" y2="186.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="312.0" y1="102.0" x2="312.0" y2="144.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="56" y="132" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>＝10</text>
+<text x="306" y="116" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>＝20</text>
+<text x="180" y="242" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">2000 m　水從 ⑵ 流向 ⑴</text>
+<rect x="12.0" y="256.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="281" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">每一段：d<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>×d<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">x</tspan>/(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">K</tspan>×厚度)</text>
+<text x="24" y="303" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">加起來：10＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>×20 ln(7/6)＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>×3.083</text>
+<text x="24" y="325" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>＝3.24 m³/day（每公尺寬）</text>
+</svg>

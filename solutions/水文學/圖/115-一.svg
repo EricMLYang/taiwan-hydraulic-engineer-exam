@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="744" viewBox="0 0 360 372" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>每一年都重新抽一次籤</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="372" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">每一年都重新抽一次籤</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每年 5% 會溢堤，95% 沒事</text>
+<text x="20" y="92" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">㈠ 第三年才溢堤</text>
+<rect x="20.0" y="102.0" width="56.0" height="46.0" rx="6" fill="#2f6ba8"/>
+<text x="48" y="131" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.95</text>
+<rect x="82.0" y="102.0" width="56.0" height="46.0" rx="6" fill="#2f6ba8"/>
+<text x="110" y="131" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.95</text>
+<rect x="144.0" y="102.0" width="56.0" height="46.0" rx="6" fill="#ff9b85"/>
+<text x="172" y="131" font-size="16" fill="#10151f" font-weight="800" text-anchor="middle">0.05</text>
+<text x="216" y="122" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">前兩年要沒事，</text>
+<text x="216" y="141" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">第三年才中</text>
+<text x="20" y="184" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">㈡ 10 年都沒溢堤</text>
+<rect x="20.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="34" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="52.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="66" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="84.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="98" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="116.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="130" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="148.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="162" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="180.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="194" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="212.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="226" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="244.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="258" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="276.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="290" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="308.0" y="194.0" width="28.0" height="40.0" rx="5" fill="#2f6ba8"/>
+<text x="322" y="219" font-size="13" fill="#f4f7fb" font-weight="700" text-anchor="middle">.95</text>
+<rect x="12.0" y="252.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="277" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 0.95×0.95×0.05＝0.0451</text>
+<text x="24" y="299" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 0.95¹⁰＝0.599</text>
+<text x="24" y="321" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">也就是 10 年內有四成機會溢堤一次以上</text>
+<text x="24" y="343" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">「20 年一遇」不是 20 年內保證沒事</text>
+</svg>

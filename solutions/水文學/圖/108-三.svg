@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="764" viewBox="0 0 360 382" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>先把不同的地，平均成一個 CN</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="382" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">先把不同的地，平均成一個 CN</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">CN 越大，水越吸不進去</text>
+<rect x="20.0" y="78.0" width="126.0" height="56.0" rx="3" fill="#56637d"/>
+<text x="84" y="102" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">建地</text>
+<text x="84" y="123" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">CN 98</text>
+<rect x="148.0" y="78.0" width="126.0" height="56.0" rx="3" fill="#2c8a5e"/>
+<text x="212" y="102" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">草地</text>
+<text x="212" y="123" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">CN 50</text>
+<rect x="276.0" y="78.0" width="62.0" height="56.0" rx="3" fill="#a8843c"/>
+<text x="308" y="102" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">農地</text>
+<text x="308" y="123" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">CN 69</text>
+<text x="180" y="160" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">0.4×98＋0.4×50＋0.2×69＝73</text>
+<text x="20" y="194" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">下 10 cm 的雨，去了哪裡</text>
+<rect x="20.0" y="206.0" width="58.1" height="42.0" rx="3" fill="#56637d"/>
+<text x="50.064" y="232" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">1.88</text>
+<rect x="80.1" y="206.0" width="137.4" height="42.0" rx="3" fill="#a8843c"/>
+<text x="149.824" y="232" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">被土吸掉 4.36</text>
+<rect x="219.5" y="206.0" width="118.5" height="42.0" rx="3" fill="#7cc6ff"/>
+<text x="279.76" y="232" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">逕流 3.77</text>
+<text x="20" y="268" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">↑ 一開始就被攔住的</text>
+<rect x="12.0" y="284.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="309" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">S</tspan>＝2540/73－25.4＝9.39 cm</text>
+<text x="24" y="331" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">一開始先扣 0.2<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">S</tspan>＝1.88 cm</text>
+<text x="24" y="353" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">e</tspan><tspan dy="-3.9">​</tspan>＝8.121²÷17.516＝3.77 cm</text>
+</svg>

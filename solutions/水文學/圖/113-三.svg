@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="820" viewBox="0 0 360 410" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>第二場晚 3 小時，整條往右挪 3 格</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="410" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">第二場晚 3 小時，整條往右挪 3 格</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">第一場 0～2 時，停 1 小時，第二場 3～5 時</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="266.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="206.1" x2="338.0" y2="206.1" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="210.579" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">50</text>
+<line x1="46.0" y1="150.2" x2="338.0" y2="150.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="154.658" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="46.0" y1="94.2" x2="338.0" y2="94.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="98.7368" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">150</text>
+<line x1="54.6" y1="262.0" x2="54.6" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="54.5882" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="123.3" y1="262.0" x2="123.3" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="123.294" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="192.0" y1="262.0" x2="192.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="192" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="260.7" y1="262.0" x2="260.7" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="260.706" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">12</text>
+<line x1="329.4" y1="262.0" x2="329.4" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="329.412" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">16</text>
+<line x1="46.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="262.0" x2="46.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間（hr）</text>
+<text x="42" y="83" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<rect x="47.5" y="261.4" width="14.1" height="0.6" rx="0" fill="#56637d"/>
+<rect x="64.7" y="260.9" width="14.1" height="1.1" rx="0" fill="#56637d"/>
+<rect x="64.7" y="234.0" width="14.1" height="26.8" rx="0" fill="#7cc6ff"/>
+<rect x="81.9" y="260.3" width="14.1" height="1.7" rx="0" fill="#56637d"/>
+<rect x="81.9" y="220.1" width="14.1" height="40.3" rx="0" fill="#7cc6ff"/>
+<rect x="99.1" y="259.8" width="14.1" height="2.2" rx="0" fill="#56637d"/>
+<rect x="99.1" y="199.4" width="14.1" height="60.4" rx="0" fill="#7cc6ff"/>
+<rect x="116.3" y="259.2" width="14.1" height="2.8" rx="0" fill="#56637d"/>
+<rect x="116.3" y="165.3" width="14.1" height="93.9" rx="0" fill="#7cc6ff"/>
+<rect x="116.3" y="151.8" width="14.1" height="13.4" rx="0" fill="#ffd166"/>
+<rect x="133.4" y="258.6" width="14.1" height="3.4" rx="0" fill="#56637d"/>
+<rect x="133.4" y="144.6" width="14.1" height="114.1" rx="0" fill="#7cc6ff"/>
+<rect x="133.4" y="124.4" width="14.1" height="20.1" rx="0" fill="#ffd166"/>
+<rect x="150.6" y="258.1" width="14.1" height="3.9" rx="0" fill="#56637d"/>
+<rect x="150.6" y="137.3" width="14.1" height="120.8" rx="0" fill="#7cc6ff"/>
+<rect x="150.6" y="107.1" width="14.1" height="30.2" rx="0" fill="#ffd166"/>
+<rect x="167.8" y="257.5" width="14.1" height="4.5" rx="0" fill="#56637d"/>
+<rect x="167.8" y="190.4" width="14.1" height="67.1" rx="0" fill="#7cc6ff"/>
+<rect x="167.8" y="143.4" width="14.1" height="47.0" rx="0" fill="#ffd166"/>
+<rect x="185.0" y="257.0" width="14.1" height="5.0" rx="0" fill="#56637d"/>
+<rect x="185.0" y="196.6" width="14.1" height="60.4" rx="0" fill="#7cc6ff"/>
+<rect x="185.0" y="139.5" width="14.1" height="57.0" rx="0" fill="#ffd166"/>
+<rect x="202.1" y="258.1" width="14.1" height="3.9" rx="0" fill="#56637d"/>
+<rect x="202.1" y="201.0" width="14.1" height="57.0" rx="0" fill="#7cc6ff"/>
+<rect x="202.1" y="140.7" width="14.1" height="60.4" rx="0" fill="#ffd166"/>
+<rect x="219.3" y="258.6" width="14.1" height="3.4" rx="0" fill="#56637d"/>
+<rect x="219.3" y="241.9" width="14.1" height="16.8" rx="0" fill="#7cc6ff"/>
+<rect x="219.3" y="208.3" width="14.1" height="33.6" rx="0" fill="#ffd166"/>
+<rect x="236.5" y="259.2" width="14.1" height="2.8" rx="0" fill="#56637d"/>
+<rect x="236.5" y="245.8" width="14.1" height="13.4" rx="0" fill="#7cc6ff"/>
+<rect x="236.5" y="215.6" width="14.1" height="30.2" rx="0" fill="#ffd166"/>
+<rect x="253.7" y="259.8" width="14.1" height="2.2" rx="0" fill="#56637d"/>
+<rect x="253.7" y="253.1" width="14.1" height="6.7" rx="0" fill="#7cc6ff"/>
+<rect x="253.7" y="224.5" width="14.1" height="28.5" rx="0" fill="#ffd166"/>
+<rect x="270.8" y="260.3" width="14.1" height="1.7" rx="0" fill="#56637d"/>
+<rect x="270.8" y="251.9" width="14.1" height="8.4" rx="0" fill="#ffd166"/>
+<rect x="288.0" y="260.9" width="14.1" height="1.1" rx="0" fill="#56637d"/>
+<rect x="288.0" y="254.2" width="14.1" height="6.7" rx="0" fill="#ffd166"/>
+<rect x="305.2" y="261.4" width="14.1" height="0.6" rx="0" fill="#56637d"/>
+<rect x="305.2" y="258.1" width="14.1" height="3.4" rx="0" fill="#ffd166"/>
+<text x="157.647" y="100.099" font-size="15.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">138.5</text>
+<text x="338" y="112" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="end">第一場 2 cm</text>
+<text x="338" y="133" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">第二場 1 cm</text>
+<text x="338" y="154" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="end">基流</text>
+<rect x="12.0" y="312.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">先用 S 曲線，把 3 小時換成 2 小時</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">扣 0.2 cm/hr 後：1.0×2＝2、0.5×2＝1</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">第 6 小時：108＋27＋3.5＝138.5 cms</text>
+</svg>
