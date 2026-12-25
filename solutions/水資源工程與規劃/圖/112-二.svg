@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>累積曲線法：找最大的缺口</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">累積曲線法：找最大的缺口</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">9 年資料接兩輪，這裡放大第 6～14 年</text>
+<line x1="44.0" y1="332.8" x2="340.0" y2="332.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="337.25" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">50</text>
+<line x1="44.0" y1="296.5" x2="340.0" y2="296.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="301" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">60</text>
+<line x1="44.0" y1="260.2" x2="340.0" y2="260.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="264.75" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">70</text>
+<line x1="44.0" y1="224.0" x2="340.0" y2="224.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="228.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">80</text>
+<line x1="44.0" y1="187.8" x2="340.0" y2="187.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="192.25" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">90</text>
+<line x1="44.0" y1="151.5" x2="340.0" y2="151.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="156" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="44.0" y1="115.2" x2="340.0" y2="115.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="119.75" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">110</text>
+<line x1="44.0" y1="340.0" x2="44.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="44" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="81.0" y1="340.0" x2="81.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="81" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<line x1="118.0" y1="340.0" x2="118.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="118" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="155.0" y1="340.0" x2="155.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="155" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<line x1="192.0" y1="340.0" x2="192.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="192" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="229.0" y1="340.0" x2="229.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="229" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">11</text>
+<line x1="266.0" y1="340.0" x2="266.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="266" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">12</text>
+<line x1="303.0" y1="340.0" x2="303.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="303" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">13</text>
+<line x1="340.0" y1="340.0" x2="340.0" y2="344.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="340" y="358" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">14</text>
+<line x1="44.0" y1="340.0" x2="340.0" y2="340.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="44.0" y1="340.0" x2="44.0" y2="108.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="340" y="375" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">第幾年</text>
+<text x="40" y="99" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">累積水量（單位）</text>
+<line x1="155.0" y1="340.0" x2="155.0" y2="124.0" stroke="#4a5b7c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="149" y="136" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">第一輪結束</text>
+<text x="161" y="136" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">同樣資料再接一次</text>
+<path d="M44.0 325.5L229.0 216.8L303.0 173.2L266.0 205.9L229.0 245.8L192.0 260.2L155.0 271.1L118.0 285.6L81.0 307.4Z" fill="#ff9b85" opacity="0.28"/>
+<path d="M44.0 325.5L81.0 307.4L118.0 285.6L155.0 271.1L192.0 260.2L229.0 245.8L266.0 205.9L303.0 173.2L340.0 108.0" fill="none" stroke="#7cc6ff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44.0 325.5L340.0 151.5" fill="none" stroke="#ffd166" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="44.0" cy="325.5" r="5" fill="#ffd166"/>
+<line x1="229.0" y1="242.8" x2="229.0" y2="225.8" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="229.0,218.8 232.6,225.8 225.4,225.8" fill="#ff9b85"/>
+<text x="239" y="261.75" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="start">最大缺口 8</text>
+<text x="82.85" y="256.625" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="middle">用水：每年 6</text>
+<text x="314.1" y="129.75" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="end">來水</text>
+<text x="53" y="339.5" font-size="13" fill="#ffd166" font-weight="400" text-anchor="start">水庫滿</text>
+<rect x="12.0" y="382.0" width="336.0" height="38.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="406" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">虛線比實線高多少＝水庫要拿出多少水</text>
+</svg>

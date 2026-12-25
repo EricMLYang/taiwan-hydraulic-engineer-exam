@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 360 330" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>囚砂率：水停越久，砂沉越多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="330" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">囚砂率：水停越久，砂沉越多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同一條河，流進大水庫和小水庫</text>
+<rect x="18.0" y="96.0" width="190.0" height="92.0" rx="0" fill="url(#w)"/>
+<line x1="18.0" y1="96.0" x2="208.0" y2="96.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M18.0 96.0L18.0 188.0L208.0 188.0L208.0 96.0" fill="none" stroke="#b4bfcd" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18.0 188.0L208.0 188.0L208.0 175.4L122.5 157.4L18.0 173.6Z" fill="#7a5f43"/>
+<text x="113" y="84" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">大水庫</text>
+<text x="113" y="212" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="middle">水停得久，砂幾乎都沉下來</text>
+<rect x="236.0" y="96.0" width="106.0" height="92.0" rx="0" fill="url(#w)"/>
+<line x1="236.0" y1="96.0" x2="342.0" y2="96.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M236.0 96.0L236.0 188.0L342.0 188.0L342.0 96.0" fill="none" stroke="#b4bfcd" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236.0 188.0L342.0 188.0L342.0 182.4L294.3 174.4L236.0 181.6Z" fill="#7a5f43"/>
+<text x="289" y="84" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">小水庫</text>
+<text x="289" y="212" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="middle">很快流走</text>
+<circle cx="65.9" cy="136.3" r="1.8" fill="#e2c08d"/>
+<circle cx="89.1" cy="139.4" r="1.8" fill="#e2c08d"/>
+<circle cx="134.1" cy="111.4" r="1.8" fill="#e2c08d"/>
+<circle cx="26.3" cy="151.5" r="1.8" fill="#e2c08d"/>
+<circle cx="69.6" cy="120.2" r="1.8" fill="#e2c08d"/>
+<circle cx="199.2" cy="132.5" r="1.8" fill="#e2c08d"/>
+<circle cx="171.2" cy="132.8" r="1.8" fill="#e2c08d"/>
+<circle cx="136.5" cy="115.8" r="1.8" fill="#e2c08d"/>
+<circle cx="135.7" cy="153.1" r="1.8" fill="#e2c08d"/>
+<circle cx="116.1" cy="146.5" r="1.8" fill="#e2c08d"/>
+<circle cx="142.2" cy="111.3" r="1.8" fill="#e2c08d"/>
+<circle cx="157.4" cy="138.7" r="1.8" fill="#e2c08d"/>
+<circle cx="77.0" cy="109.6" r="1.8" fill="#e2c08d"/>
+<circle cx="176.3" cy="132.6" r="1.8" fill="#e2c08d"/>
+<circle cx="150.5" cy="153.7" r="1.8" fill="#e2c08d"/>
+<circle cx="149.7" cy="155.9" r="1.8" fill="#e2c08d"/>
+<circle cx="93.5" cy="149.6" r="1.8" fill="#e2c08d"/>
+<circle cx="102.3" cy="156.7" r="1.8" fill="#e2c08d"/>
+<circle cx="178.7" cy="113.1" r="1.8" fill="#e2c08d"/>
+<circle cx="47.9" cy="119.3" r="1.8" fill="#e2c08d"/>
+<circle cx="193.9" cy="130.7" r="1.8" fill="#e2c08d"/>
+<circle cx="134.3" cy="123.7" r="1.8" fill="#e2c08d"/>
+<circle cx="113.3" cy="128.1" r="1.8" fill="#e2c08d"/>
+<circle cx="85.8" cy="138.4" r="1.8" fill="#e2c08d"/>
+<circle cx="126.8" cy="155.0" r="1.8" fill="#e2c08d"/>
+<circle cx="144.0" cy="156.3" r="1.8" fill="#e2c08d"/>
+<circle cx="321.8" cy="173.4" r="1.8" fill="#e2c08d"/>
+<circle cx="304.8" cy="115.4" r="1.8" fill="#e2c08d"/>
+<circle cx="322.2" cy="171.5" r="1.8" fill="#e2c08d"/>
+<circle cx="326.2" cy="143.8" r="1.8" fill="#e2c08d"/>
+<circle cx="308.7" cy="118.8" r="1.8" fill="#e2c08d"/>
+<circle cx="319.5" cy="144.1" r="1.8" fill="#e2c08d"/>
+<circle cx="269.2" cy="108.4" r="1.8" fill="#e2c08d"/>
+<circle cx="321.6" cy="173.3" r="1.8" fill="#e2c08d"/>
+<circle cx="251.1" cy="160.0" r="1.8" fill="#e2c08d"/>
+<circle cx="280.8" cy="114.6" r="1.8" fill="#e2c08d"/>
+<circle cx="270.0" cy="157.8" r="1.8" fill="#e2c08d"/>
+<circle cx="323.3" cy="107.1" r="1.8" fill="#e2c08d"/>
+<circle cx="299.5" cy="107.1" r="1.8" fill="#e2c08d"/>
+<circle cx="309.1" cy="127.2" r="1.8" fill="#e2c08d"/>
+<circle cx="324.0" cy="172.6" r="1.8" fill="#e2c08d"/>
+<circle cx="289.5" cy="173.9" r="1.8" fill="#e2c08d"/>
+<line x1="206.0" y1="120.0" x2="224.0" y2="120.0" stroke="#e2c08d" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="232.0,120.0 224.0,124.2 224.0,115.8" fill="#e2c08d"/>
+<rect x="12.0" y="228.0" width="336.0" height="88.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="251" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">C</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">/</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">I</tspan> = 容量 ÷ 一年流進來的水</text>
+<text x="24" y="272" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">= 水平均停留幾年</text>
+<text x="24" y="293" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">淤積 → 容量變小 → 囚砂率也變小</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>電進來，一路漏掉，剩下的才推動水</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">電進來，一路漏掉，剩下的才推動水</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">109 年第四題：每一層都打折</text>
+<rect x="30.0" y="78.0" width="300.0" height="40.0" rx="5" fill="#ffd166"/>
+<text x="42" y="104" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="start">電線送來的電</text>
+<text x="320" y="104" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="end">20.24 kW</text>
+<text x="42" y="140" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="start">↓ 馬達漏 5%</text>
+<rect x="30.0" y="150.0" width="284.9" height="40.0" rx="5" fill="#e7b655"/>
+<text x="42" y="176" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="start">馬達轉軸</text>
+<text x="304.881" y="176" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="end">19.22 kW</text>
+<text x="42" y="212" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="start">↓ 軸承摩擦漏 20%</text>
+<rect x="30.0" y="222.0" width="228.0" height="40.0" rx="5" fill="#6fb3e0"/>
+<text x="42" y="248" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="start">葉輪給水的</text>
+<text x="247.964" y="248" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="end">15.38 kW</text>
+<text x="42" y="284" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="start">↓ 水在裡面撞擊、摩擦漏 10%</text>
+<rect x="30.0" y="294.0" width="205.1" height="40.0" rx="5" fill="#7cc6ff"/>
+<text x="42" y="320" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="start">水真正得到的</text>
+<text x="225.138" y="320" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="end">13.84 kW</text>
+<rect x="12.0" y="372.0" width="336.0" height="46.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="391" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">往下走用乘的（打折）</text>
+<text x="180" y="410" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">知道下面、要求上面，就用除的</text>
+</svg>

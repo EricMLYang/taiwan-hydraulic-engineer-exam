@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 360 330" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一樣深，坡越平，水流越慢</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="330" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一樣深，坡越平，水流越慢</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水位都是 7 m，差別只在水面的坡</text>
+<path d="M16.0 92.0L230.0 118.0L230.0 162.0L16.0 136.0Z" fill="url(#w)"/>
+<line x1="16.0" y1="92.0" x2="230.0" y2="118.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="16.0" y1="136.0" x2="230.0" y2="162.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
+<line x1="60.0" y1="122.0" x2="122.1" y2="129.5" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="130.0,130.5 121.6,133.7 122.6,125.4" fill="#f4f7fb"/>
+<text x="240" y="106" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">水面坡降</text>
+<text x="240" y="124" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">0.85 m/km</text>
+<text x="240" y="148" font-size="15.5" fill="#ffd166" font-weight="700" text-anchor="start">2500 cms</text>
+<path d="M16.0 202.0L230.0 219.0L230.0 263.0L16.0 246.0Z" fill="url(#w)"/>
+<line x1="16.0" y1="202.0" x2="230.0" y2="219.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="16.0" y1="246.0" x2="230.0" y2="263.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
+<line x1="60.0" y1="232.0" x2="109.0" y2="235.9" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="117.0,236.5 108.7,240.0 109.4,231.7" fill="#f4f7fb"/>
+<text x="240" y="216" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">水面坡降</text>
+<text x="240" y="234" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">0.56 m/km</text>
+<text x="240" y="258" font-size="15.5" fill="#8fe3b0" font-weight="700" text-anchor="start">約 2029 cms</text>
+<rect x="12.0" y="280.0" width="336.0" height="38.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="304" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan> 和 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">√</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">S</tspan> 成正比：坡變 0.66 倍，流量變 0.81 倍</text>
+</svg>

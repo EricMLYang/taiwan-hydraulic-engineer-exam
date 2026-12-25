@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>根區像海綿：該補多少、實際補了多少</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">根區像海綿：該補多少、實際補了多少</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">土深 40 cm、面積 2000 m²</text>
+<rect x="26.0" y="176.0" width="150.0" height="120.0" rx="0" fill="#1f5f94"/>
+<text x="101" y="241" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">原本的水 15%</text>
+<rect x="26.0" y="136.0" width="150.0" height="40.0" rx="0" fill="#7cc6ff"/>
+<text x="101" y="161" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">這次留下 60 m³</text>
+<rect x="26.0" y="96.0" width="150.0" height="40.0" rx="0" fill="#182234" stroke="#ff9b85" stroke-width="1.5"/>
+<text x="101" y="121" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">還缺 60 m³</text>
+<text x="101" y="88" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="middle">田間容水量 25%</text>
+<line x1="188.0" y1="136.0" x2="188.0" y2="103.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="188.0,97.0 191.1,103.0 184.9,103.0" fill="#b4bfcd"/>
+<line x1="188.0" y1="136.0" x2="188.0" y2="169.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="188.0,175.0 184.9,169.0 191.1,169.0" fill="#b4bfcd"/>
+<text x="198" y="132" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">該補 10%</text>
+<text x="198" y="152" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">= 120 m³</text>
+<line x1="258.0" y1="240.0" x2="258.0" y2="274.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="258.0,284.0 252.8,274.0 263.2,274.0" fill="#7cc6ff"/>
+<text x="258" y="232" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">送來 108 m³</text>
+<text x="258" y="306" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="middle">48 m³ 漏到根區以下</text>
+<rect x="12.0" y="324.0" width="336.0" height="84.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="350" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">施灌效率 = 留下 ÷ 送來 = 60 ÷ 108 = 55.6%</text>
+<text x="24" y="374" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">蓄水效率 = 留下 ÷ 該補 = 60 ÷ 120 = 50%</text>
+<text x="24" y="397" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">分子一樣，差在「和誰比」</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水庫的存摺：每旬加來水、扣 5%</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水庫的存摺：每旬加來水、扣 5%</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">滿庫 3300 萬 m³，超過就從溢洪道流出去</text>
+<line x1="52.0" y1="320.0" x2="344.0" y2="320.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="324.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="52.0" y1="257.2" x2="344.0" y2="257.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="261.722" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1000</text>
+<line x1="52.0" y1="194.4" x2="344.0" y2="194.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="198.944" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">2000</text>
+<line x1="52.0" y1="131.7" x2="344.0" y2="131.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="136.167" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">3000</text>
+<line x1="52.0" y1="320.0" x2="344.0" y2="320.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="52.0" y1="320.0" x2="52.0" y2="94.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="355" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">旬末</text>
+<text x="48" y="85" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">萬 m³</text>
+<line x1="52.0" y1="112.8" x2="344.0" y2="112.8" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="60" y="104.833" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="start">溢洪道頂 3300</text>
+<path d="M52.0 320.0L52.0 298.8L81.2 283.6L110.4 263.7L139.6 239.4L168.8 232.6L198.0 220.7L227.2 193.1L256.4 177.8L285.6 163.2L314.8 143.9L344.0 109.3L344.0 320.0Z" fill="#7cc6ff" opacity="0.28"/>
+<path d="M52.0 298.8L81.2 283.6L110.4 263.7L139.6 239.4L168.8 232.6L198.0 220.7L227.2 193.1L256.4 177.8L285.6 163.2L314.8 143.9L344.0 109.3" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52.0" cy="298.8" r="4" fill="#7cc6ff"/>
+<circle cx="81.2" cy="283.6" r="4" fill="#7cc6ff"/>
+<circle cx="110.4" cy="263.7" r="4" fill="#7cc6ff"/>
+<circle cx="139.6" cy="239.4" r="4" fill="#7cc6ff"/>
+<circle cx="168.8" cy="232.6" r="4" fill="#7cc6ff"/>
+<circle cx="198.0" cy="220.7" r="4" fill="#7cc6ff"/>
+<circle cx="227.2" cy="193.1" r="4" fill="#7cc6ff"/>
+<circle cx="256.4" cy="177.8" r="4" fill="#7cc6ff"/>
+<circle cx="285.6" cy="163.2" r="4" fill="#7cc6ff"/>
+<circle cx="314.8" cy="143.9" r="4" fill="#7cc6ff"/>
+<circle cx="344.0" cy="109.3" r="6" fill="#ff9b85"/>
+<text x="52" y="338" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5/1</text>
+<text x="139.6" y="338" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5 月底</text>
+<text x="227.2" y="338" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6 月底</text>
+<text x="314.8" y="338" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7 月底</text>
+<text x="336.7" y="207.318" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="end">8 月上旬</text>
+<text x="336.7" y="226.318" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="end">滿出來</text>
+<text x="64" y="314.812" font-size="13" fill="#f4f7fb" font-weight="400" text-anchor="start">337.5</text>
+<rect x="12.0" y="368.0" width="336.0" height="40.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="393" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">旬末 = 旬初 × 0.95 + 這一旬的來水</text>
+</svg>

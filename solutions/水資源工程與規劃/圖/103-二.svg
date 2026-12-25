@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>2 個灌區：前半年缺水，下半年剩很多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">2 個灌區：前半年缺水，下半年剩很多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">藍柱＝河裡的水，黃線＝2 個灌區要的水</text>
+<line x1="44.0" y1="330.0" x2="344.0" y2="330.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="334.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="44.0" y1="291.3" x2="344.0" y2="291.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="295.833" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">50</text>
+<line x1="44.0" y1="252.7" x2="344.0" y2="252.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="257.167" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="44.0" y1="214.0" x2="344.0" y2="214.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="218.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">150</text>
+<line x1="44.0" y1="175.3" x2="344.0" y2="175.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="179.833" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="44.0" y1="136.7" x2="344.0" y2="136.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="141.167" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">250</text>
+<line x1="44.0" y1="98.0" x2="344.0" y2="98.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="102.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">300</text>
+<line x1="44.0" y1="330.0" x2="344.0" y2="330.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="44.0" y1="330.0" x2="44.0" y2="98.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="365" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">月份</text>
+<text x="40" y="89" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">百萬 m³</text>
+<rect x="47.0" y="278.2" width="19.0" height="51.8" rx="2" fill="#2f8fd0"/>
+<rect x="47.0" y="272.3" width="19.0" height="5.9" rx="0" fill="#ff9b85" opacity="0.55"/>
+<line x1="45.0" y1="272.3" x2="68.0" y2="272.3" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="56.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<rect x="72.0" y="292.6" width="19.0" height="37.4" rx="2" fill="#2f8fd0"/>
+<rect x="72.0" y="270.5" width="19.0" height="22.1" rx="0" fill="#ff9b85" opacity="0.55"/>
+<line x1="70.0" y1="270.5" x2="93.0" y2="270.5" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="81.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<rect x="97.0" y="298.9" width="19.0" height="31.1" rx="2" fill="#2f8fd0"/>
+<rect x="97.0" y="267.5" width="19.0" height="31.4" rx="0" fill="#ff9b85" opacity="0.55"/>
+<line x1="95.0" y1="267.5" x2="118.0" y2="267.5" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="106.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<rect x="122.0" y="310.0" width="19.0" height="20.0" rx="2" fill="#2f8fd0"/>
+<rect x="122.0" y="264.1" width="19.0" height="45.9" rx="0" fill="#ff9b85" opacity="0.55"/>
+<line x1="120.0" y1="264.1" x2="143.0" y2="264.1" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="131.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<rect x="147.0" y="321.7" width="19.0" height="8.3" rx="2" fill="#2f8fd0"/>
+<rect x="147.0" y="267.2" width="19.0" height="54.5" rx="0" fill="#ff9b85" opacity="0.55"/>
+<line x1="145.0" y1="267.2" x2="168.0" y2="267.2" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="156.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<rect x="172.0" y="312.0" width="19.0" height="18.0" rx="2" fill="#2f8fd0"/>
+<rect x="172.0" y="266.6" width="19.0" height="45.4" rx="0" fill="#ff9b85" opacity="0.55"/>
+<line x1="170.0" y1="266.6" x2="193.0" y2="266.6" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="181.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<rect x="197.0" y="122.9" width="19.0" height="207.1" rx="2" fill="#2f8fd0"/>
+<line x1="195.0" y1="285.0" x2="218.0" y2="285.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="206.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<rect x="222.0" y="106.3" width="19.0" height="223.7" rx="2" fill="#2f8fd0"/>
+<line x1="220.0" y1="284.2" x2="243.0" y2="284.2" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="231.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<rect x="247.0" y="169.6" width="19.0" height="160.4" rx="2" fill="#2f8fd0"/>
+<line x1="245.0" y1="284.2" x2="268.0" y2="284.2" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="256.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<rect x="272.0" y="247.2" width="19.0" height="82.8" rx="2" fill="#2f8fd0"/>
+<line x1="270.0" y1="281.4" x2="293.0" y2="281.4" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="281.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<rect x="297.0" y="269.8" width="19.0" height="60.2" rx="2" fill="#2f8fd0"/>
+<line x1="295.0" y1="282.5" x2="318.0" y2="282.5" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="306.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">11</text>
+<rect x="322.0" y="267.8" width="19.0" height="62.2" rx="2" fill="#2f8fd0"/>
+<line x1="320.0" y1="270.8" x2="343.0" y2="270.8" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<text x="331.5" y="348" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">12</text>
+<text x="119" y="214" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">紅色＝不夠的水</text>
+<text x="119" y="234" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="middle">加起來 265.3</text>
+<rect x="12.0" y="378.0" width="336.0" height="40.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="403" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">水庫要大到能存下「連續缺的水」全部</text>
+</svg>
