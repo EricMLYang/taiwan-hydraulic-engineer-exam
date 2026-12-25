@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 360 360" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一樣大的洞，哪個碰到的邊最短？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="360" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一樣大的洞，哪個碰到的邊最短？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">三個斷面都是 0.19 m²</text>
+<rect x="44.3" y="150.7" width="35.4" height="75.3" rx="0" fill="url(#w)"/>
+<line x1="44.3" y1="150.7" x2="79.7" y2="150.7" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M44.3 136.7L44.3 226.0L79.7 226.0L79.7 136.7" fill="none" stroke="#b4bfcd" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62" y="252" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">太窄</text>
+<text x="62" y="273" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">濕周 1.58 m</text>
+<rect x="133.5" y="189.5" width="73.0" height="36.5" rx="0" fill="url(#w)"/>
+<line x1="133.5" y1="189.5" x2="206.5" y2="189.5" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M133.5 175.5L133.5 226.0L206.5 226.0L206.5 175.5" fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="252" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">剛好</text>
+<text x="170" y="273" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="middle">濕周 1.24 m</text>
+<rect x="222.1" y="204.5" width="123.9" height="21.5" rx="0" fill="url(#w)"/>
+<line x1="222.1" y1="204.5" x2="346.0" y2="204.5" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M222.1 190.5L222.1 226.0L345.9 226.0L345.9 190.5" fill="none" stroke="#b4bfcd" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="284" y="252" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">太寬</text>
+<text x="284" y="273" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">濕周 1.41 m</text>
+<rect x="12.0" y="290.0" width="336.0" height="58.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="314" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">矩形最省：寬 ＝ 水深的 2 倍（半個正方形）</text>
+<text x="180" y="337" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">碰到的邊越短，摩擦越小，流得越順</text>
+</svg>

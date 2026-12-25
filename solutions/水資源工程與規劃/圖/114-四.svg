@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="784" viewBox="0 0 360 392" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>土渠的流速：要夾在中間</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="392" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">土渠的流速：要夾在中間</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">太慢會淤，太快會沖</text>
+<path d="M8.0 123.6L32.4 123.6L98.8 190.0L261.2 190.0L327.6 123.6L352.0 123.6L352.0 212.0L8.0 212.0Z" fill="#7a5f43" opacity="0.75"/>
+<path d="M52.4 143.6L98.8 190.0L261.2 190.0L307.6 143.6Z" fill="url(#w)"/>
+<line x1="52.4" y1="143.6" x2="307.6" y2="143.6" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="180.0" y1="180.0" x2="107.8" y2="180.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="101.8,180.0 107.8,176.9 107.8,183.1" fill="#f4f7fb"/>
+<line x1="180.0" y1="180.0" x2="252.2" y2="180.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="258.2,180.0 252.2,183.1 252.2,176.9" fill="#f4f7fb"/>
+<text x="180" y="172" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">底寬 2.8 m</text>
+<text x="60.4" y="117.6" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="start">水面寬 4.4 m</text>
+<line x1="271.2" y1="166.8" x2="271.2" y2="151.6" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="271.2,145.6 274.3,151.6 268.1,151.6" fill="#f4f7fb"/>
+<line x1="271.2" y1="166.8" x2="271.2" y2="182.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="271.2,188.0 268.1,182.0 274.3,182.0" fill="#f4f7fb"/>
+<text x="265.2" y="159.6" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="end">0.8 m</text>
+<text x="313.6" y="182" font-size="14" fill="#ffd166" font-weight="400" text-anchor="start">1：1</text>
+<rect x="22.0" y="262.0" width="84.7" height="30.0" rx="3" fill="#7a5f43"/>
+<text x="65.0909" y="282" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">容易淤</text>
+<rect x="108.2" y="262.0" width="127.8" height="30.0" rx="3" fill="#3f9a6b"/>
+<text x="172.818" y="282" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">安全</text>
+<rect x="237.5" y="262.0" width="99.0" height="30.0" rx="3" fill="#b34a3a"/>
+<text x="287.727" y="282" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">會沖刷</text>
+<path d="M268.5 258.0L261.5 246.0L275.5 246.0Z" fill="#ffd166"/>
+<text x="268.48" y="238" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">這條渠 1.72</text>
+<text x="237.455" y="310" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">1.5（不沖流速）</text>
+<text x="22" y="310" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">0</text>
+<rect x="12.0" y="332.0" width="336.0" height="46.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="360" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">1.72 大於 1.5 → 會沖刷，坡要放平或做襯砌</text>
+</svg>

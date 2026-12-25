@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="848" viewBox="0 0 360 424" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>抽水機要出的力：抬高＋摩擦</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="424" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">抽水機要出的力：抬高＋摩擦</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">110 年第四題：總揚程 76.56 m</text>
+<rect x="196.0" y="96.0" width="120.0" height="250.0" rx="3" fill="#2a3650" stroke="#3a4d70" stroke-width="1.5"/>
+<rect x="208.0" y="150.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="244.0" y="150.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="280.0" y="150.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="208.0" y="186.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="244.0" y="186.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="280.0" y="186.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="208.0" y="222.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="244.0" y="222.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="280.0" y="222.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="208.0" y="258.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="244.0" y="258.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="280.0" y="258.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="208.0" y="294.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="244.0" y="294.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="280.0" y="294.0" width="22.0" height="18.0" rx="2" fill="#4a5b7c"/>
+<rect x="200.0" y="104.0" width="112.0" height="20.0" rx="0" fill="url(#w)"/>
+<line x1="200.0" y1="104.0" x2="312.0" y2="104.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M196.0 92.0L196.0 126.0L316.0 126.0L316.0 92.0" fill="none" stroke="#b4bfcd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="86" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">游泳池（屋頂）</text>
+<rect x="20.0" y="322.0" width="96.0" height="24.0" rx="0" fill="url(#w)"/>
+<line x1="20.0" y1="322.0" x2="116.0" y2="322.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M16.0 314.0L16.0 346.0L120.0 346.0L120.0 314.0" fill="none" stroke="#b4bfcd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="68" y="308" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">地面蓄水池</text>
+<path d="M112 334H168V86H206V104" fill="none" stroke="#9fb2cf" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="146.0" cy="334.0" r="14" fill="#182234" stroke="#ffd166" stroke-width="2.4"/>
+<text x="146" y="339" font-size="13.5" fill="#ffd166" font-weight="700" text-anchor="middle">泵</text>
+<line x1="140.0" y1="211.0" x2="140.0" y2="112.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="140.0,106.0 143.1,112.0 136.9,112.0" fill="#ffd166"/>
+<line x1="140.0" y1="211.0" x2="140.0" y2="310.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="140.0,316.0 136.9,310.0 143.1,310.0" fill="#ffd166"/>
+<text x="132" y="200" font-size="14" fill="#ffd166" font-weight="700" text-anchor="end">抬高</text>
+<text x="132" y="220" font-size="15" fill="#ffd166" font-weight="700" text-anchor="end">60 m</text>
+<rect x="22.0" y="362.0" width="247.6" height="22.0" rx="3" fill="#ffd166"/>
+<text x="145.824" y="378" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">抬高 60 m</text>
+<rect x="269.6" y="362.0" width="62.2" height="22.0" rx="3" fill="#ff9b85"/>
+<rect x="331.8" y="362.0" width="6.2" height="22.0" rx="2" fill="#d0b3ff"/>
+<text x="298.541" y="378" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">15.06</text>
+<text x="338" y="406" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="end">管壁摩擦 15.06 m，其他損失再加一成 1.51 m</text>
+</svg>

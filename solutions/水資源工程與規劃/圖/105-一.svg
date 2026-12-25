@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="884" viewBox="0 0 360 442" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>再生水：用過的水，洗乾淨再用一次</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="442" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">再生水：用過的水，洗乾淨再用一次</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">差別在「水有沒有進過下水道」</text>
+<text x="16" y="86" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">系統再生水：從公共（或園區）下水道取水</text>
+<rect x="14.0" y="98.0" width="74.0" height="54.0" rx="10" fill="#1b3350" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="51" y="120.24" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">家庭</text>
+<text x="51" y="139.84" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">污水</text>
+<rect x="100.0" y="98.0" width="74.0" height="54.0" rx="10" fill="#1b3350" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="137" y="120.24" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">下水道</text>
+<text x="137" y="139.84" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">收集</text>
+<rect x="186.0" y="98.0" width="74.0" height="54.0" rx="10" fill="#1b3350" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="223" y="120.24" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">污水廠</text>
+<text x="223" y="139.84" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">處理</text>
+<rect x="272.0" y="98.0" width="74.0" height="54.0" rx="10" fill="#1b3350" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="309" y="120.24" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">再生水廠</text>
+<text x="309" y="139.84" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">再處理</text>
+<line x1="89.0" y1="125.0" x2="92.0" y2="125.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="99.0,125.0 92.0,128.6 92.0,121.4" fill="#7cc6ff"/>
+<line x1="175.0" y1="125.0" x2="178.0" y2="125.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="185.0,125.0 178.0,128.6 178.0,121.4" fill="#7cc6ff"/>
+<line x1="261.0" y1="125.0" x2="264.0" y2="125.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="271.0,125.0 264.0,128.6 264.0,121.4" fill="#7cc6ff"/>
+<line x1="309.0" y1="154.0" x2="309.0" y2="178.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="309.0,186.0 304.8,178.0 313.2,178.0" fill="#7cc6ff"/>
+<rect x="214.0" y="188.0" width="132.0" height="46.0" rx="10" fill="#23304a" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="280" y="216.04" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">工廠製程、冷卻</text>
+<text x="16" y="190" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">不能直接喝</text>
+<text x="16" y="211" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="start">也不能給食品、藥品業</text>
+<text x="16" y="268" font-size="13.5" fill="#8fe3b0" font-weight="700" text-anchor="start">非系統再生水：廢水沒進下水道，自己處理自己用</text>
+<rect x="14.0" y="280.0" width="332.0" height="88.0" rx="12" fill="none" stroke="#8fe3b0" stroke-width="1.5"/>
+<rect x="28.0" y="300.0" width="86.0" height="48.0" rx="10" fill="#1d3a35" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="71" y="329.04" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">工廠用水</text>
+<rect x="138.0" y="300.0" width="86.0" height="48.0" rx="10" fill="#1d3a35" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="181" y="329.04" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">廢水處理</text>
+<rect x="246.0" y="300.0" width="88.0" height="48.0" rx="10" fill="#1d3a35" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="290" y="329.04" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">沖廁、澆灌</text>
+<line x1="115.0" y1="324.0" x2="129.0" y2="324.0" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="136.0,324.0 129.0,327.6 129.0,320.4" fill="#8fe3b0"/>
+<line x1="225.0" y1="324.0" x2="237.0" y2="324.0" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="244.0,324.0 237.0,327.6 237.0,320.4" fill="#8fe3b0"/>
+<rect x="12.0" y="382.0" width="336.0" height="48.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="402" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">好處：每天都有污水，不靠下雨</text>
+<text x="180" y="422" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">難處：成本高、要另外鋪管、民眾有疑慮</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="816" viewBox="0 0 360 408" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>40 公尺的水頭，花到哪裡去了？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="408" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">40 公尺的水頭，花到哪裡去了？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">107 年第一題：排砂道＋管閥</text>
+<rect x="14.0" y="92.0" width="84.0" height="170.0" rx="0" fill="url(#w)"/>
+<line x1="14.0" y1="92.0" x2="98.0" y2="92.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M34 81h12l-6 9z" fill="none" stroke="#7cc6ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="98.0" y="74.0" width="16.0" height="152.0" rx="0" fill="#56637d"/>
+<rect x="98.0" y="262.0" width="16.0" height="20.0" rx="0" fill="#56637d"/>
+<rect x="114.0" y="226.0" width="178.0" height="36.0" rx="0" fill="#2f8fd0"/>
+<line x1="114.0" y1="226.0" x2="292.0" y2="226.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<line x1="114.0" y1="262.0" x2="292.0" y2="262.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<path d="M286.0 216.0L312.0 226.0L312.0 262.0L286.0 272.0Z" fill="#33415e" stroke="#ffd166" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="299" y="208" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">管閥</text>
+<line x1="316.0" y1="244.0" x2="336.0" y2="244.0" stroke="#7cc6ff" stroke-width="6" stroke-linecap="round"/>
+<polygon points="350.0,244.0 336.0,251.3 336.0,236.7" fill="#7cc6ff"/>
+<path d="M14.0 262.0L98.0 262.0L98.0 282.0L14.0 282.0Z" fill="#7a5f43"/>
+<line x1="126.0" y1="168.0" x2="126.0" y2="100.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="126.0,94.0 129.1,100.0 122.9,100.0" fill="#ffd166"/>
+<line x1="126.0" y1="168.0" x2="126.0" y2="236.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="126.0,242.0 122.9,236.0 129.1,236.0" fill="#ffd166"/>
+<line x1="98.0" y1="92.0" x2="136.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="136" y="140" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">水頭 40 m</text>
+<line x1="204.0" y1="284.0" x2="124.0" y2="284.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="118.0,284.0 124.0,280.9 124.0,287.1" fill="#f4f7fb"/>
+<line x1="204.0" y1="284.0" x2="284.0" y2="284.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="290.0,284.0 284.0,287.1 284.0,280.9" fill="#f4f7fb"/>
+<text x="204" y="302" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">長 50 m、直徑 1.5 m</text>
+<rect x="22.0" y="320.0" width="72.4" height="26.0" rx="3" fill="#ff9b85"/>
+<text x="58.182" y="338" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">摩擦 9.2</text>
+<rect x="94.4" y="320.0" width="243.6" height="26.0" rx="3" fill="#7cc6ff"/>
+<text x="216.34" y="338" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">管閥把水噴出去 30.8</text>
+<text x="180" y="372" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">兩項都和流速的平方成正比</text>
+<text x="180" y="394" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">所以能合成一條式子，解出流速</text>
+</svg>

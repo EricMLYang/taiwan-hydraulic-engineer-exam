@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="792" viewBox="0 0 360 396" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水價階梯：用越多，每度越貴</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="396" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水價階梯：用越多，每度越貴</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">示意圖，不是實際費率</text>
+<line x1="46.0" y1="262.0" x2="46.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="95.7" y1="262.0" x2="95.7" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="95.6667" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="195.0" y1="262.0" x2="195.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="195" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">30</text>
+<line x1="294.3" y1="262.0" x2="294.3" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="294.333" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">50</text>
+<line x1="46.0" y1="262.0" x2="344.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="262.0" x2="46.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="344" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">每月用水（度）</text>
+<text x="42" y="81" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">每度單價</text>
+<rect x="46.0" y="200.6" width="47.7" height="61.4" rx="0" fill="#3f9a6b"/>
+<text x="70.8333" y="192.571" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">基本</text>
+<rect x="95.7" y="173.5" width="97.3" height="88.5" rx="0" fill="#3f86b8"/>
+<text x="145.333" y="165.543" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">一般</text>
+<rect x="195.0" y="144.1" width="97.3" height="117.9" rx="0" fill="#caa24a"/>
+<text x="244.667" y="136.057" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">較多</text>
+<rect x="294.3" y="114.6" width="47.7" height="147.4" rx="0" fill="#c25a45"/>
+<text x="319.167" y="106.571" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">大戶</text>
+<rect x="12.0" y="312.0" width="336.0" height="74.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="336" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">第一段便宜：大家都用得起（公平）</text>
+<text x="24" y="360" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">後段變貴：逼大戶省水（效率）</text>
+<text x="24" y="380" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">總收入要蓋得過成本（永續）</text>
+</svg>

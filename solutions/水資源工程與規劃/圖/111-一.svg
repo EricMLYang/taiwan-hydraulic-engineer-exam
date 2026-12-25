@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 360 500" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三種溢洪道：水怎麼離開水庫？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="500" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三種溢洪道：水怎麼離開水庫？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">名字就是水走的路</text>
+<rect x="12.0" y="96.0" width="58.0" height="100.0" rx="0" fill="url(#w)"/>
+<line x1="12.0" y1="96.0" x2="70.0" y2="96.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M70 196V114Q74 100 90 104Q112 116 124 162Q132 190 160 196Z" fill="#56637d"/>
+<path d="M12 96H68Q92 88 112 116Q124 144 132 170Q142 188 180 188" fill="none" stroke="#8fd0ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="110" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">溢流式</text>
+<text x="196" y="134" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">水直接翻過壩頂</text>
+<text x="196" y="155" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">流量大、最可靠</text>
+<rect x="12.0" y="238.0" width="60.0" height="96.0" rx="0" fill="url(#w)"/>
+<line x1="12.0" y1="238.0" x2="72.0" y2="238.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="112.0" y="238.0" width="68.0" height="96.0" rx="0" fill="url(#w)"/>
+<line x1="112.0" y1="238.0" x2="180.0" y2="238.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="12.0" y="334.0" width="168.0" height="10.0" rx="0" fill="#7a5f43"/>
+<path d="M58 238Q78 242 80 268V320Q80 332 94 332H180" fill="none" stroke="#56637d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 238Q108 242 106 268V308Q106 314 112 314H180" fill="none" stroke="#56637d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 235Q90 242 93 278V312Q94 323 106 323H176" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124 235Q96 242 93 278" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="248" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">豎井式</text>
+<text x="196" y="272" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">像浴缸排水孔往下掉</text>
+<text x="196" y="293" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">滿管後，流量很難再增加</text>
+<rect x="12.0" y="376.0" width="62.0" height="82.0" rx="0" fill="url(#w)"/>
+<line x1="12.0" y1="376.0" x2="74.0" y2="376.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M74 458V386H112V458Z" fill="#56637d"/>
+<path d="M58 402V370Q60 354 92 354Q122 354 124 380V450H164" fill="none" stroke="#93a2bd" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 402V370Q60 354 92 354Q122 354 124 380V450H164" fill="none" stroke="#5fb2ea" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="382" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start">虹吸式</text>
+<text x="196" y="406" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">彎管吸滿水就自動大量放</text>
+<text x="196" y="427" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">水位穩；怕堵、怕震動</text>
+<rect x="12.0" y="466.0" width="336.0" height="28.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="485" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">選型看：壩型、地形、洪水大小</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 360 400" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>圓形閘門：合力 ＝ 中心的水壓 × 面積</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="400" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">圓形閘門：合力 ＝ 中心的水壓 × 面積</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">越深壓力越大，但合力只看中心那一點</text>
+<rect x="20.0" y="84.0" width="196.0" height="232.0" rx="0" fill="url(#w)"/>
+<line x1="20.0" y1="84.0" x2="216.0" y2="84.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M54 73h12l-6 9z" fill="none" stroke="#7cc6ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="79" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="start">236.5 m</text>
+<rect x="216.0" y="72.0" width="34.0" height="150.0" rx="0" fill="#56637d"/>
+<rect x="216.0" y="300.0" width="34.0" height="34.0" rx="0" fill="#56637d"/>
+<rect x="216.0" y="222.0" width="34.0" height="78.0" rx="0" fill="#0d1420"/>
+<line x1="218.0" y1="222.0" x2="218.0" y2="300.0" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M20.0 316.0L216.0 316.0L216.0 334.0L20.0 334.0Z" fill="#7a5f43"/>
+<line x1="150.0" y1="229.0" x2="205.0" y2="229.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="212.0,229.0 205.0,232.6 205.0,225.4" fill="#f4f7fb"/>
+<line x1="147.0" y1="242.0" x2="205.0" y2="242.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="212.0,242.0 205.0,245.6 205.0,238.4" fill="#f4f7fb"/>
+<line x1="144.0" y1="255.0" x2="205.0" y2="255.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="212.0,255.0 205.0,258.6 205.0,251.4" fill="#f4f7fb"/>
+<line x1="141.0" y1="268.0" x2="205.0" y2="268.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="212.0,268.0 205.0,271.6 205.0,264.4" fill="#f4f7fb"/>
+<line x1="138.0" y1="281.0" x2="205.0" y2="281.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="212.0,281.0 205.0,284.6 205.0,277.4" fill="#f4f7fb"/>
+<line x1="135.0" y1="294.0" x2="205.0" y2="294.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="212.0,294.0 205.0,297.6 205.0,290.4" fill="#f4f7fb"/>
+<circle cx="218.0" cy="261.0" r="4" fill="#ff9b85"/>
+<text x="262" y="226" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">頂 216.1</text>
+<text x="262" y="266" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">中心 215.5</text>
+<text x="262" y="304" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">底 214.9</text>
+<line x1="40.0" y1="173.5" x2="40.0" y2="94.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="40.0,88.0 43.1,94.0 36.9,94.0" fill="#ffd166"/>
+<line x1="40.0" y1="173.5" x2="40.0" y2="253.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="40.0,259.0 36.9,253.0 43.1,253.0" fill="#ffd166"/>
+<line x1="40.0" y1="261.0" x2="140.0" y2="261.0" stroke="#ff9b85" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="50" y="176" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">中心水深 21 m</text>
+<text x="306" y="126" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">直徑 1.2 m</text>
+<circle cx="306.0" cy="166.0" r="24" fill="none" stroke="#ffd166" stroke-width="3"/>
+<circle cx="306.0" cy="166.0" r="3" fill="#ff9b85"/>
+<rect x="12.0" y="346.0" width="336.0" height="42.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="372" font-size="15" fill="#f4f7fb" font-weight="400" text-anchor="middle">9.81 × 21 × 1.131 ＝ 233 kN</text>
+</svg>
