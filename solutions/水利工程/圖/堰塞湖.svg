@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="968" viewBox="0 0 360 484" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>堰塞湖：山崩堵住河，水越積越高</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="484" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">堰塞湖：山崩堵住河，水越積越高</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">縱剖面</text>
+<path d="M0.0 178.0L360.0 268.0L360.0 292.0L0.0 292.0Z" fill="#7a5f43"/>
+<path d="M0.0 142.0L152.0 142.0L152.0 216.0L0.0 178.0Z" fill="url(#w)"/>
+<line x1="0.0" y1="142.0" x2="152.0" y2="142.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M100.0 206.0L142.0 134.0L166.0 134.0L232.0 238.0Z" fill="#8a6a48"/>
+<text x="172" y="198" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">崩落土石</text>
+<text x="44" y="166" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">堰塞湖</text>
+<path d="M138 132Q170 118 196 168" fill="none" stroke="#7cc6ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="190.0" y1="158.0" x2="193.1" y2="164.2" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="198.0,174.0 188.0,166.7 198.2,161.6" fill="#7cc6ff"/>
+<text x="204" y="140" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">1 溢流沖刷</text>
+<path d="M118 196Q160 214 216 236" fill="none" stroke="#9fc4e0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="208.0" y1="233.0" x2="214.5" y2="235.3" stroke="#9fc4e0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="222.0,238.0 213.1,239.2 215.9,231.4" fill="#9fc4e0"/>
+<text x="232" y="226" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">2 滲水掏空</text>
+<path d="M318.0 257.0L318.0 240.2L330.0 228.2L342.0 240.2L342.0 257.0Z" fill="#e9e4d8"/>
+<line x1="40.0" y1="414.0" x2="340.0" y2="414.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40.0" y1="414.0" x2="40.0" y2="326.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="340" y="449" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間</text>
+<text x="36" y="317" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">下游流量</text>
+<path d="M40.0 402.8L170.0 404.4L184.0 334.0L200.0 361.2L230.0 386.8L280.0 398.0L340.0 401.2" fill="none" stroke="#ff9b85" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="340.4" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">潰決：一波含砂洪水</text>
+<text x="180" y="470" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">時間很短，所以監測和疏散最重要</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="972" viewBox="0 0 360 486" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>大集水區：切成小塊，各算各的再接起來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="486" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">大集水區：切成小塊，再接起來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每一塊的雨不同，到出口的時間也不同</text>
+<rect x="12.0" y="70.0" width="108.0" height="96.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="66" y="92" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">子區 1</text>
+<path d="M26.0 154.0L30.0 137.2L34.0 125.6L38.0 118.0L42.0 113.3L46.0 111.0L50.0 110.3L54.0 110.8L58.0 112.3L62.0 114.2L66.0 116.6L70.0 119.2L74.0 121.8L78.0 124.5L82.0 127.1L86.0 129.6L90.0 132.0L94.0 134.2L98.0 136.3L102.0 138.1L106.0 139.9" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="66.0" y1="168.0" x2="66.0" y2="182.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="66.0,190.0 61.8,182.0 70.2,182.0" fill="#f4f7fb"/>
+<rect x="126.0" y="70.0" width="108.0" height="96.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="92" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">子區 2</text>
+<path d="M140.0 154.0L144.0 144.3L148.0 137.6L152.0 133.1L156.0 130.5L160.0 129.1L164.0 128.7L168.0 129.0L172.0 129.8L176.0 131.0L180.0 132.4L184.0 133.8L188.0 135.4L192.0 136.9L196.0 138.4L200.0 139.9L204.0 141.3L208.0 142.5L212.0 143.7L216.0 144.8L220.0 145.8" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180.0" y1="168.0" x2="180.0" y2="182.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="180.0,190.0 175.8,182.0 184.2,182.0" fill="#f4f7fb"/>
+<rect x="240.0" y="70.0" width="108.0" height="96.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="294" y="92" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">子區 3</text>
+<path d="M254.0 154.0L258.0 140.8L262.0 131.6L266.0 125.6L270.0 121.9L274.0 120.0L278.0 119.5L282.0 119.9L286.0 121.0L290.0 122.6L294.0 124.5L298.0 126.5L302.0 128.6L306.0 130.7L310.0 132.8L314.0 134.8L318.0 136.6L322.0 138.4L326.0 140.0L330.0 141.5L334.0 142.8" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="294.0" y1="168.0" x2="294.0" y2="182.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="294.0,190.0 289.8,182.0 298.2,182.0" fill="#f4f7fb"/>
+<rect x="12.0" y="194.0" width="336.0" height="40.0" rx="8" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="180" y="219" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">河道演算：洪峰變矮、變晚</text>
+<line x1="180.0" y1="236.0" x2="180.0" y2="248.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="180.0,256.0 175.8,248.0 184.2,248.0" fill="#f4f7fb"/>
+<rect x="12.0" y="260.0" width="336.0" height="40.0" rx="8" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="180" y="285" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">匯流點：同一時刻的流量相加</text>
+<line x1="180.0" y1="302.0" x2="180.0" y2="314.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="180.0,322.0 175.8,314.0 184.2,314.0" fill="#f4f7fb"/>
+<rect x="12.0" y="326.0" width="336.0" height="148.0" rx="10" fill="#182234" stroke="#ffd166" stroke-width="1.5"/>
+<text x="24" y="352" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="start">出口歷線</text>
+<path d="M40.0 458.0L54.0 425.8L68.0 403.5L82.0 388.8L96.0 379.8L110.0 375.3L124.0 374.0L138.0 375.0L152.0 377.7L166.0 381.6L180.0 386.1L194.0 391.1L208.0 396.2L222.0 401.3L236.0 406.3L250.0 411.1L264.0 415.7L278.0 419.9L292.0 423.9L306.0 427.5L320.0 430.8" fill="none" stroke="#ffd166" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40.0" y1="458.0" x2="332.0" y2="458.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="124.0" y1="374.0" x2="220.0" y2="374.0" stroke="#f4f7fb" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="226" y="379" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">設計洪峰</text>
+</svg>

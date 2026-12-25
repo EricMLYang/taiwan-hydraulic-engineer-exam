@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="848" viewBox="0 0 360 424" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>堤內的水怎麼出去？先看外面高還是低</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="424" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">堤內的水，先看外面高還是低</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">堤防擋住外水，也擋住內水</text>
+<rect x="12.0" y="70.0" width="336.0" height="160.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="95" font-size="15" fill="#8fe3b0" font-weight="800" text-anchor="start">河水低：開閘門，自己流出去</text>
+<rect x="16.0" y="208.0" width="328.0" height="8.0" rx="0" fill="#7a5f43"/>
+<rect x="16.0" y="164.0" width="130.0" height="44.0" rx="0" fill="url(#w)"/>
+<line x1="16.0" y1="164.0" x2="146.0" y2="164.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="214.0" y="186.0" width="130.0" height="22.0" rx="0" fill="url(#w)"/>
+<line x1="214.0" y1="186.0" x2="344.0" y2="186.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M130.0 208.0L164.0 116.0L196.0 116.0L230.0 208.0Z" fill="#56637d"/>
+<rect x="134.0" y="192.0" width="92.0" height="12.0" rx="0" fill="url(#w)"/>
+<text x="60" y="196" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">堤內</text>
+<text x="300" y="202" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">河川</text>
+<line x1="150.0" y1="198.0" x2="204.0" y2="198.0" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="214.0,198.0 204.0,203.2 204.0,192.8" fill="#ffd166"/>
+<line x1="222.0" y1="172.0" x2="246.0" y2="156.0" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+<rect x="12.0" y="242.0" width="336.0" height="160.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="267" font-size="15" fill="#ff9b85" font-weight="800" text-anchor="start">河水高：關閘門，用抽水機</text>
+<rect x="16.0" y="380.0" width="328.0" height="8.0" rx="0" fill="#7a5f43"/>
+<rect x="16.0" y="344.0" width="130.0" height="36.0" rx="0" fill="url(#w)"/>
+<line x1="16.0" y1="344.0" x2="146.0" y2="344.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="214.0" y="302.0" width="130.0" height="78.0" rx="0" fill="url(#w)"/>
+<line x1="214.0" y1="302.0" x2="344.0" y2="302.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M130.0 380.0L164.0 288.0L196.0 288.0L230.0 380.0Z" fill="#56637d"/>
+<rect x="134.0" y="364.0" width="92.0" height="12.0" rx="0" fill="#10151f"/>
+<text x="60" y="368" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">堤內</text>
+<text x="300" y="374" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">河川</text>
+<line x1="228.0" y1="354.0" x2="228.0" y2="380.0" stroke="#ff9b85" stroke-width="6" stroke-linecap="round"/>
+<path d="M112 364V280H246V298" fill="none" stroke="#f4f7fb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112.0" cy="332.0" r="13" fill="#ffd166"/>
+<text x="112" y="337" font-size="13" fill="#10151f" font-weight="800" text-anchor="middle">泵</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 360 470" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>混凝土重力壩：靠自己的重量站穩</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="470" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">混凝土重力壩：靠自己的重量站穩</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">壩體受力圖</text>
+<rect x="0.0" y="300.0" width="360.0" height="60.0" rx="0" fill="#7a5f43"/>
+<rect x="0.0" y="112.0" width="150.0" height="188.0" rx="0" fill="url(#w)"/>
+<line x1="0.0" y1="112.0" x2="150.0" y2="112.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="0.0" y="262.0" width="150.0" height="38.0" rx="0" fill="#d9b36c"/>
+<rect x="250.0" y="268.0" width="110.0" height="32.0" rx="0" fill="url(#w)"/>
+<path d="M150.0 300.0L150.0 90.0L180.0 90.0L264.0 300.0Z" fill="#8f96a8"/>
+<line x1="135.2" y1="140.0" x2="138.0" y2="140.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="147.0,140.0 138.0,144.7 138.0,135.3" fill="#ff9b85"/>
+<line x1="122.6" y1="170.0" x2="138.0" y2="170.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="147.0,170.0 138.0,174.7 138.0,165.3" fill="#ff9b85"/>
+<line x1="110.0" y1="200.0" x2="138.0" y2="200.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="147.0,200.0 138.0,204.7 138.0,195.3" fill="#ff9b85"/>
+<line x1="97.4" y1="230.0" x2="138.0" y2="230.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="147.0,230.0 138.0,234.7 138.0,225.3" fill="#ff9b85"/>
+<line x1="85.7" y1="258.0" x2="138.0" y2="258.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="147.0,258.0 138.0,262.7 138.0,253.3" fill="#ff9b85"/>
+<line x1="106.0" y1="284.0" x2="137.0" y2="284.0" stroke="#7a4b12" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="147.0,284.0 137.0,289.2 137.0,278.8" fill="#7a4b12"/>
+<text x="52" y="286" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">泥砂壓力</text>
+<text x="48" y="196" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">水壓</text>
+<line x1="174.0" y1="196.0" x2="174.0" y2="243.0" stroke="#f4f7fb" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="174.0,256.0 167.2,243.0 180.8,243.0" fill="#f4f7fb"/>
+<text x="185" y="240" font-size="15" fill="#10151f" font-weight="800" text-anchor="start">自重</text>
+<line x1="156.0" y1="350.0" x2="156.0" y2="316.0" stroke="#d0b3ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="156.0,308.0 160.2,316.0 151.8,316.0" fill="#d0b3ff"/>
+<line x1="180.0" y1="350.0" x2="180.0" y2="323.0" stroke="#d0b3ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="180.0,315.0 184.2,323.0 175.8,323.0" fill="#d0b3ff"/>
+<line x1="204.0" y1="350.0" x2="204.0" y2="330.0" stroke="#d0b3ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="204.0,322.0 208.2,330.0 199.8,330.0" fill="#d0b3ff"/>
+<line x1="228.0" y1="350.0" x2="228.0" y2="337.0" stroke="#d0b3ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="228.0,329.0 232.2,337.0 223.8,337.0" fill="#d0b3ff"/>
+<line x1="252.0" y1="350.0" x2="252.0" y2="344.0" stroke="#d0b3ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="252.0,336.0 256.2,344.0 247.8,344.0" fill="#d0b3ff"/>
+<text x="206" y="378" font-size="14" fill="#d0b3ff" font-weight="700" text-anchor="middle">揚壓力（把壩往上抬）</text>
+<line x1="296.0" y1="286.0" x2="270.0" y2="286.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="262.0,286.0 270.0,281.8 270.0,290.2" fill="#7cc6ff"/>
+<text x="328" y="290" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">尾水</text>
+<line x1="252.0" y1="138.0" x2="226.0" y2="138.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="216.0,138.0 226.0,132.8 226.0,143.2" fill="#8fe3b0"/>
+<line x1="218.0" y1="138.0" x2="244.0" y2="138.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="254.0,138.0 244.0,143.2 244.0,132.8" fill="#8fe3b0"/>
+<text x="262" y="143" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="start">地震力</text>
+<line x1="118.0" y1="122.0" x2="139.0" y2="122.0" stroke="#9fc4e0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="147.0,122.0 139.0,126.2 139.0,117.8" fill="#9fc4e0"/>
+<text x="112" y="104" font-size="14" fill="#9fc4e0" font-weight="700" text-anchor="end">波浪</text>
+<rect x="12.0" y="392.0" width="336.0" height="66.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="418" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="start">想推倒它：水壓、泥砂、地震、揚壓力</text>
+<text x="24" y="444" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="start">讓它站穩：自重、底面摩擦、尾水</text>
+</svg>

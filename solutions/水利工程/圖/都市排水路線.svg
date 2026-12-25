@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 360 450" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一滴雨水，怎麼從屋頂走到河裡</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="450" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一滴雨水，怎麼從屋頂走到河裡</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每一站都可能塞住</text>
+<rect x="0.0" y="168.0" width="360.0" height="120.0" rx="0" fill="#7a5f43"/>
+<path d="M14.0 168.0L14.0 104.0L42.0 84.0L70.0 104.0L70.0 168.0Z" fill="#e9e4d8"/>
+<line x1="74.0" y1="100.0" x2="74.0" y2="166.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<rect x="76.0" y="162.0" width="86.0" height="6.0" rx="0" fill="#6b7280"/>
+<rect x="100.0" y="168.0" width="16.0" height="20.0" rx="0" fill="url(#w)" stroke="#56637d" stroke-width="2"/>
+<line x1="108.0" y1="188.0" x2="108.0" y2="214.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="96.0" y1="214.0" x2="232.0" y2="230.0" stroke="#56637d" stroke-width="16" stroke-linecap="round"/>
+<line x1="98.0" y1="214.0" x2="232.0" y2="230.0" stroke="#7cc6ff" stroke-width="8" stroke-linecap="round"/>
+<rect x="214.0" y="204.0" width="40.0" height="46.0" rx="0" fill="url(#w)" stroke="#56637d" stroke-width="3"/>
+<rect x="222.0" y="132.0" width="26.0" height="36.0" rx="2" fill="#e9e4d8"/>
+<path d="M236 204V146H300V160" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.0 168.0L280.0 120.0L296.0 120.0L312.0 168.0Z" fill="#56637d"/>
+<rect x="306.0" y="152.0" width="54.0" height="60.0" rx="0" fill="url(#w)"/>
+<line x1="309.0" y1="152.0" x2="360.0" y2="152.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="42.0" cy="130.0" r="11" fill="#ffd166"/>
+<text x="42" y="135" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<circle cx="132.0" cy="150.0" r="11" fill="#ffd166"/>
+<text x="132" y="155" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<circle cx="108.0" cy="240.0" r="11" fill="#ffd166"/>
+<text x="108" y="245" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<circle cx="190.0" cy="254.0" r="11" fill="#ffd166"/>
+<text x="190" y="259" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">4</text>
+<circle cx="235.0" cy="152.0" r="11" fill="#ffd166"/>
+<text x="235" y="157" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">5</text>
+<circle cx="338.0" cy="184.0" r="11" fill="#ffd166"/>
+<text x="338" y="189" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">6</text>
+<rect x="12.0" y="300.0" width="336.0" height="138.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="325" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">1 屋頂落水管　2 街溝、側溝</text>
+<text x="24" y="350" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">3 進水口、陰井：攔垃圾和泥砂</text>
+<text x="24" y="375" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">4 雨水下水道：支線接幹線</text>
+<text x="24" y="400" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">5 滯洪池、抽水站：河水高時用抽的</text>
+<text x="24" y="425" font-size="14" fill="#ffd166" font-weight="400" text-anchor="start">6 河川或海</text>
+</svg>

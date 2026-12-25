@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="792" viewBox="0 0 360 396" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>韌性：會受傷，但很快站起來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="396" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">韌性：會受傷，但很快站起來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">城市的運作能力，隨時間的變化</text>
+<line x1="38.0" y1="274.0" x2="340.0" y2="274.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="38.0" y1="274.0" x2="38.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="340" y="309" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間</text>
+<text x="34" y="81" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">運作能力</text>
+<path d="M38.0 106.7L98.4 106.7L118.5 243.9L189.0 243.9L279.6 187.0L340.0 170.3" fill="none" stroke="#ff9b85" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38.0 106.7L98.4 106.7L113.5 170.3L128.6 170.3L168.9 126.8L199.1 106.7L340.0 96.7" fill="none" stroke="#8fe3b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="98.4" y1="274.0" x2="98.4" y2="106.7" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="98.4" y="96.7273" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">淹水</text>
+<text x="209.133" y="126.8" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="start">韌性城市：很快恢復</text>
+<text x="205.107" y="258.945" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">沒有韌性：恢復很慢</text>
+<rect x="12.0" y="316.0" width="336.0" height="68.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="180" y="342" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">不是保證不淹，而是淹了還能運作</text>
+<text x="180" y="369" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">事後恢復，還要比原來更好</text>
+</svg>

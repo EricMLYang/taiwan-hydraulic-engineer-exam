@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>河流轉彎：水被甩到外側</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">河流轉彎：水被甩到外側</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">面向下游看的剖面，水面傾斜畫得比實際大</text>
+<path d="M0.0 120.0L26.0 120.0L58.0 186.0L140.0 212.0L262.0 262.0L300.0 252.0L326.0 120.0L360.0 120.0L360.0 300.0L0.0 300.0Z" fill="#7a5f43"/>
+<path d="M41.0 152.0L318.0 128.0L300.0 250.0L262.0 260.0L140.0 210.0L58.0 184.0Z" fill="url(#w)"/>
+<line x1="41.0" y1="152.0" x2="320.0" y2="128.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M58.0 184.0L140.0 210.0L140.0 214.0L100.0 204.0L58.0 190.0Z" fill="#d9b36c"/>
+<path d="M96 166C160 156 220 150 262 152C292 158 286 216 262 232C220 226 160 206 112 190" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="122.0" y1="193.0" x2="113.5" y2="190.2" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<polygon points="104.0,187.0 115.1,185.2 111.8,195.1" fill="#ffd166"/>
+<line x1="214.0" y1="152.0" x2="230.0" y2="150.8" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<polygon points="240.0,150.0 230.4,156.0 229.6,145.6" fill="#ffd166"/>
+<text x="26" y="104" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">內側（凸岸）</text>
+<text x="334" y="104" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">外側（凹岸）</text>
+<text x="74" y="240" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">慢、淺</text>
+<text x="74" y="262" font-size="14" fill="#d9b36c" font-weight="700" text-anchor="middle">堆砂</text>
+<text x="292" y="284" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">快、深、被刷</text>
+<text x="186" y="192" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">二次流</text>
+<rect x="12.0" y="312.0" width="336.0" height="106.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="338" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">表面的水往外甩，底部的水往內鑽</text>
+<text x="24" y="363" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">合起來像螺旋，把外側的土搬到內側</text>
+<text x="24" y="396" font-size="15.5" fill="#ffd166" font-weight="700" text-anchor="start">兩岸水面差 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ΔH</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">=</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">U</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-4.3" font-size="12.2">2</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.3" font-style="italic">B</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">/(</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">gR</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">)</tspan></text>
+</svg>

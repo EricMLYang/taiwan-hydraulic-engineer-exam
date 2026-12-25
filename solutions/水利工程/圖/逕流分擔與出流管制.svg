@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="904" viewBox="0 0 360 452" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>同樣是存水，負責的人不同</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="452" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">同樣是存水，負責的人不同</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">目的都是：別讓洪水全部擠進河裡</text>
+<rect x="12.0" y="70.0" width="336.0" height="166.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="96" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">出流管制：開發者自己存</text>
+<rect x="24.0" y="196.0" width="208.0" height="12.0" rx="0" fill="#7a5f43"/>
+<path d="M34.0 196.0L34.0 175.0L49.0 160.0L64.0 175.0L64.0 196.0Z" fill="#e9e4d8"/>
+<path d="M70.0 196.0L70.0 175.0L85.0 160.0L100.0 175.0L100.0 196.0Z" fill="#e9e4d8"/>
+<rect x="126.0" y="196.0" width="84.0" height="26.0" rx="0" fill="url(#w)" stroke="#56637d" stroke-width="3"/>
+<text x="168" y="190" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">滯洪池</text>
+<line x1="212.0" y1="209.0" x2="265.0" y2="209.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="276.0,209.0 265.0,214.7 265.0,203.3" fill="#7cc6ff"/>
+<rect x="280.0" y="188.0" width="58.0" height="34.0" rx="0" fill="url(#w)"/>
+<text x="309" y="211" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">水路</text>
+<text x="286" y="130" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">放出去的洪峰</text>
+<text x="286" y="151" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">不超過開發前</text>
+<line x1="256.0" y1="158.0" x2="247.9" y2="192.2" stroke="#ffd166" stroke-width="2" stroke-linecap="round"/>
+<polygon points="246.0,200.0 243.8,191.3 251.9,193.2" fill="#ffd166"/>
+<rect x="12.0" y="248.0" width="336.0" height="192.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="274" font-size="15" fill="#8fe3b0" font-weight="800" text-anchor="start">逕流分擔：政府統籌，大家一起分</text>
+<rect x="24.0" y="290.0" width="312.0" height="30.0" rx="4" fill="url(#w)"/>
+<text x="180" y="311" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">整個流域的洪水</text>
+<line x1="76.0" y1="324.0" x2="76.0" y2="335.0" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="76.0,344.0 71.3,335.0 80.7,335.0" fill="#8fe3b0"/>
+<rect x="24.0" y="350.0" width="104.0" height="40.0" rx="6" fill="#24503a" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="76" y="375" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">水道、排水</text>
+<line x1="164.0" y1="324.0" x2="164.0" y2="335.0" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="164.0,344.0 159.3,335.0 168.7,335.0" fill="#8fe3b0"/>
+<rect x="132.0" y="350.0" width="64.0" height="40.0" rx="6" fill="#24503a" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="164" y="375" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">公園</text>
+<line x1="232.0" y1="324.0" x2="232.0" y2="335.0" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="232.0,344.0 227.3,335.0 236.7,335.0" fill="#8fe3b0"/>
+<rect x="200.0" y="350.0" width="64.0" height="40.0" rx="6" fill="#24503a" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="232" y="375" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">學校</text>
+<line x1="302.0" y1="324.0" x2="302.0" y2="335.0" stroke="#8fe3b0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="302.0,344.0 297.3,335.0 306.7,335.0" fill="#8fe3b0"/>
+<rect x="268.0" y="350.0" width="68.0" height="40.0" rx="6" fill="#24503a" stroke="#8fe3b0" stroke-width="1.5"/>
+<text x="302" y="375" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">農地</text>
+<text x="180" y="420" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">每塊地各留一點，河道就不會滿</text>
+</svg>

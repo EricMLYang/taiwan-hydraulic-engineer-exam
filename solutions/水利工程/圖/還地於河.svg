@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>以自然為本：給河多一點空間</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">以自然為本：給河多一點空間</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同樣的洪水，水位差很多</text>
+<rect x="12.0" y="70.0" width="336.0" height="156.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="95" font-size="15" fill="#ff9b85" font-weight="800" text-anchor="start">只有堤防：水被夾住，越擠越高</text>
+<rect x="16.0" y="206.0" width="328.0" height="10.0" rx="0" fill="#7a5f43"/>
+<rect x="128.0" y="144.0" width="104.0" height="62.0" rx="0" fill="url(#w)"/>
+<line x1="128.0" y1="144.0" x2="232.0" y2="144.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M96.0 206.0L120.0 128.0L134.0 128.0L148.0 206.0Z" fill="#56637d"/>
+<path d="M212.0 206.0L226.0 128.0L240.0 128.0L264.0 206.0Z" fill="#56637d"/>
+<path d="M40.0 206.0L40.0 186.4L54.0 172.4L68.0 186.4L68.0 206.0Z" fill="#e9e4d8"/>
+<path d="M290.0 206.0L290.0 186.4L304.0 172.4L318.0 186.4L318.0 206.0Z" fill="#e9e4d8"/>
+<rect x="12.0" y="236.0" width="336.0" height="156.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="261" font-size="15" fill="#8fe3b0" font-weight="800" text-anchor="start">堤防後退：水有地方去，水位低</text>
+<rect x="16.0" y="372.0" width="328.0" height="10.0" rx="0" fill="#7a5f43"/>
+<rect x="56.0" y="344.0" width="248.0" height="28.0" rx="0" fill="url(#w)"/>
+<line x1="56.0" y1="344.0" x2="304.0" y2="344.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M34.0 372.0L50.0 320.0L62.0 320.0L82.0 372.0Z" fill="#56637d"/>
+<path d="M278.0 372.0L298.0 320.0L310.0 320.0L326.0 372.0Z" fill="#56637d"/>
+<line x1="96.0" y1="372.0" x2="96.0" y2="330.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="96.0" cy="328.0" r="6" fill="#8fe3b0"/>
+<line x1="112.0" y1="372.0" x2="112.0" y2="330.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="112.0" cy="328.0" r="6" fill="#8fe3b0"/>
+<line x1="128.0" y1="372.0" x2="128.0" y2="330.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="128.0" cy="328.0" r="6" fill="#8fe3b0"/>
+<line x1="232.0" y1="372.0" x2="232.0" y2="330.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="232.0" cy="328.0" r="6" fill="#8fe3b0"/>
+<line x1="248.0" y1="372.0" x2="248.0" y2="330.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="248.0" cy="328.0" r="6" fill="#8fe3b0"/>
+<line x1="264.0" y1="372.0" x2="264.0" y2="330.0" stroke="#8fe3b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="264.0" cy="328.0" r="6" fill="#8fe3b0"/>
+<text x="180" y="363" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">濕地、高灘地</text>
+<rect x="12.0" y="398.0" width="336.0" height="24.0" rx="0" fill="none"/>
+<text x="180" y="418" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">平時是濕地和公園，洪水來時變成蓄水空間</text>
+</svg>
