@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>被壓過的黏土，沉不到四分之一</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">被壓過的黏土，沉不到四分之一</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同樣加 100 kPa</text>
+<line x1="46.0" y1="84.0" x2="336.0" y2="84.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="88.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="126.0" x2="336.0" y2="126.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="130.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">10</text>
+<line x1="46.0" y1="168.0" x2="336.0" y2="168.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="172.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">20</text>
+<line x1="46.0" y1="210.0" x2="336.0" y2="210.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="214.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">30</text>
+<line x1="46.0" y1="252.0" x2="336.0" y2="252.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="256.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">40</text>
+<line x1="62.8" y1="252.0" x2="62.8" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="62.8072" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">96.4</text>
+<line x1="170.4" y1="252.0" x2="170.4" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="170.386" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">130</text>
+<line x1="312.2" y1="252.0" x2="312.2" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="312.176" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">192.8</text>
+<line x1="46.0" y1="252.0" x2="336.0" y2="252.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="252.0" x2="46.0" y2="84.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="336" y="287" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">有效應力（kPa，對數）</text>
+<text x="42" y="75" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">沉陷（cm）</text>
+<path d="M62.8 84.0L318.8 231.4" fill="none" stroke="#ff9b85" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.8 84.0L312.2 112.7L318.8 116.5" fill="none" stroke="#8fe3b0" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318.8" cy="231.4" r="6" fill="#ff9b85"/>
+<circle cx="318.8" cy="116.5" r="6" fill="#8fe3b0"/>
+<line x1="312.2" y1="252.0" x2="312.2" y2="84.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="256.158" y="222.6" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="end">沒被壓過：35.1 cm</text>
+<text x="303.105" y="136.5" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="end">被壓過：7.8 cm</text>
+<rect x="12.0" y="300.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="325" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">黏土中間：現在 96.4，之後 196.4 kPa</text>
+<text x="24" y="347" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 一路走陡的：0.351 m</text>
+<text x="24" y="369" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈡ 以前受過 2×96.4＝192.8 kPa</text>
+<text x="24" y="391" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　先平 6.8 cm，再陡 0.9 cm＝7.8 cm</text>
+</svg>

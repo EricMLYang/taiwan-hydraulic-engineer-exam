@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>現在的鬆緊，落在最鬆和最緊之間</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">現在的鬆緊，落在最鬆和最緊之間</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">三堆的土粒一樣多，差別只在孔隙</text>
+<rect x="34.0" y="158.0" width="84.0" height="92.0" rx="0" fill="#8a6f45"/>
+<rect x="34.0" y="86.2" width="84.0" height="71.8" rx="0" fill="#2f8fd0"/>
+<text x="76" y="209" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">土粒 1</text>
+<text x="76" y="127.12" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.78</text>
+<text x="76" y="272" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="middle">最鬆</text>
+<rect x="138.0" y="158.0" width="84.0" height="92.0" rx="0" fill="#8a6f45"/>
+<rect x="138.0" y="98.8" width="84.0" height="59.2" rx="0" fill="#2f8fd0"/>
+<text x="180" y="209" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">土粒 1</text>
+<text x="180" y="133.422" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.643</text>
+<text x="180" y="272" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">現在</text>
+<rect x="135.0" y="95.8" width="90.0" height="157.2" rx="4" fill="none" stroke="#ffd166" stroke-width="2.4"/>
+<rect x="242.0" y="158.0" width="84.0" height="92.0" rx="0" fill="#8a6f45"/>
+<rect x="242.0" y="115.7" width="84.0" height="42.3" rx="0" fill="#2f8fd0"/>
+<text x="284" y="209" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">土粒 1</text>
+<text x="284" y="141.84" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.46</text>
+<text x="284" y="272" font-size="14.5" fill="#b4bfcd" font-weight="700" text-anchor="middle">最緊</text>
+<rect x="12.0" y="290.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="315" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">總重÷總體積＝19.72 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">e</tspan>＝0.643</text>
+<text x="24" y="337" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">含水量＝0.643÷2.66＝24.2%</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">離最鬆：0.78－0.643＝0.137</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">相對密度＝0.137÷0.32＝42.7%</text>
+<text x="24" y="403" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">水的單位重若取 10，會變成 22.6%</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 360 432" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>壓得越緊越強，而且成比例</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="432" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">壓得越緊越強，而且成比例</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">試驗壓 160，現場 10 m 深只壓 96.5</text>
+<line x1="52.0" y1="242.0" x2="336.0" y2="242.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="246.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="52.0" y1="165.5" x2="336.0" y2="165.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="170.039" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">66.4</text>
+<line x1="52.0" y1="115.3" x2="336.0" y2="115.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="119.833" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">110</text>
+<line x1="52.0" y1="242.0" x2="52.0" y2="246.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="52" y="260" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="199.3" y1="242.0" x2="199.3" y2="246.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="199.344" y="260" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">96.5</text>
+<line x1="296.3" y1="242.0" x2="296.3" y2="246.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="296.301" y="260" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">160</text>
+<line x1="52.0" y1="242.0" x2="336.0" y2="242.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="52.0" y1="242.0" x2="52.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="336" y="277" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">壓密時的有效應力（kPa）</text>
+<text x="48" y="81" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">不排水強度（kPa）</text>
+<path d="M52.0 242.0L332.9 96.3" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="296.3" y1="242.0" x2="296.3" y2="115.3" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="296.3" cy="115.3" r="6.5" fill="#f4f7fb"/>
+<text x="285.301" y="107.333" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="end">試驗</text>
+<line x1="199.3" y1="242.0" x2="199.3" y2="165.5" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="199.3" cy="165.5" r="6.5" fill="#ffd166"/>
+<text x="188.344" y="157.539" font-size="15" fill="#ffd166" font-weight="800" text-anchor="end">現場</text>
+<rect x="12.0" y="290.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="315" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">破壞時差 220，最大是最小的 3 倍</text>
+<text x="24" y="337" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　→ 最小＝110，水壓＝160－110＝50</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">強度比＝(220÷2)÷160＝0.6875</text>
+<text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">現場＝17.5×10－9.81×8＝96.5 kPa</text>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">強度＝0.6875×96.5＝66.4 kPa</text>
+</svg>

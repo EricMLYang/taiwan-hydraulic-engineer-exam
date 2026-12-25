@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>半徑除以圓心，就是摩擦角的 sin</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">半徑除以圓心，就是摩擦角的 sin</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">排水試驗：水壓是 0，量到的就是有效應力</text>
+<line x1="28.0" y1="196.0" x2="334.0" y2="196.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M304.0 196.0L303.8 191.2L303.3 186.4L302.5 181.7L301.3 177.0L299.8 172.4L298.0 167.9L295.9 163.6L293.5 159.4L290.8 155.4L287.9 151.6L284.6 148.1L281.2 144.7L277.5 141.6L273.6 138.8L269.5 136.2L265.2 134.0L260.8 132.0L256.3 130.4L251.7 129.0L247.0 128.0L242.2 127.4L237.4 127.0L232.6 127.0L227.8 127.4L223.0 128.0L218.3 129.0L213.7 130.4L209.2 132.0L204.8 134.0L200.5 136.2L196.4 138.8L192.5 141.6L188.8 144.7L185.4 148.1L182.1 151.6L179.2 155.4L176.5 159.4L174.1 163.6L172.0 167.9L170.2 172.4L168.7 177.0L167.5 181.7L166.7 186.4L166.2 191.2L166.0 196.0Z" fill="#7cc6ff" opacity="0.2"/>
+<path d="M304.0 196.0L303.8 191.2L303.3 186.4L302.5 181.7L301.3 177.0L299.8 172.4L298.0 167.9L295.9 163.6L293.5 159.4L290.8 155.4L287.9 151.6L284.6 148.1L281.2 144.7L277.5 141.6L273.6 138.8L269.5 136.2L265.2 134.0L260.8 132.0L256.3 130.4L251.7 129.0L247.0 128.0L242.2 127.4L237.4 127.0L232.6 127.0L227.8 127.4L223.0 128.0L218.3 129.0L213.7 130.4L209.2 132.0L204.8 134.0L200.5 136.2L196.4 138.8L192.5 141.6L188.8 144.7L185.4 148.1L182.1 151.6L179.2 155.4L176.5 159.4L174.1 163.6L172.0 167.9L170.2 172.4L168.7 177.0L167.5 181.7L166.7 186.4L166.2 191.2L166.0 196.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="28.0" y1="196.0" x2="298.0" y2="100.5" stroke="#ffd166" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="235.0" y1="196.0" x2="212.0" y2="130.9" stroke="#b4bfcd" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="212.0" cy="130.9" r="6" fill="#ffd166"/>
+<circle cx="166.0" cy="196.0" r="5" fill="#f4f7fb"/>
+<circle cx="304.0" cy="196.0" r="5" fill="#f4f7fb"/>
+<circle cx="235.0" cy="196.0" r="3.5" fill="#b4bfcd"/>
+<text x="166" y="217" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">276</text>
+<text x="235" y="217" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">414</text>
+<text x="304" y="217" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">552</text>
+<text x="80" y="191" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">19.5°</text>
+<text x="204" y="118.95" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">破壞</text>
+<text x="231.5" y="164" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">138</text>
+<rect x="50.0" y="236.0" width="54.0" height="92.0" rx="0" fill="#8a6f45" stroke="#f4f7fb" stroke-width="2"/>
+<line x1="50.0" y1="322.0" x2="104.0" y2="245.7" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="77.0" y1="224.0" x2="77.0" y2="227.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="77.0,235.0 72.8,227.0 81.2,227.0" fill="#ffd166"/>
+<text x="128" y="262" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">破壞面</text>
+<text x="128" y="284" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">和水平夾 54.7°</text>
+<text x="128" y="310" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">上面壓 552，四周壓 276 kPa</text>
+<rect x="12.0" y="342.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="367" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">sin <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>＝138÷414＝1/3 → 19.5°</text>
+<text x="24" y="389" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">破壞面＝45°＋19.5°÷2＝54.7°</text>
+<text x="24" y="411" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">正常壓密黏土 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">c</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>＝0，線過原點</text>
+</svg>

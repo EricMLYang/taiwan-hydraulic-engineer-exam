@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="852" viewBox="0 0 360 426" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>土沉得比樁多，就把樁往下拖</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="426" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">土沉得比樁多，就把樁往下拖</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">平常是土撐樁，這時變成土拉樁</text>
+<rect x="14.0" y="84.0" width="186.0" height="112.0" rx="0" fill="#5d5470"/>
+<rect x="14.0" y="196.0" width="186.0" height="74.0" rx="0" fill="#6d5838"/>
+<rect x="98.0" y="72.0" width="18.0" height="170.0" rx="0" fill="#f4f7fb"/>
+<line x1="84.0" y1="94.0" x2="84.0" y2="107.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="84.0,116.0 79.3,107.0 88.7,107.0" fill="#ff9b85"/>
+<line x1="130.0" y1="94.0" x2="130.0" y2="107.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="130.0,116.0 125.3,107.0 134.7,107.0" fill="#ff9b85"/>
+<line x1="84.0" y1="122.0" x2="84.0" y2="135.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="84.0,144.0 79.3,135.0 88.7,135.0" fill="#ff9b85"/>
+<line x1="130.0" y1="122.0" x2="130.0" y2="135.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="130.0,144.0 125.3,135.0 134.7,135.0" fill="#ff9b85"/>
+<line x1="84.0" y1="150.0" x2="84.0" y2="163.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="84.0,172.0 79.3,163.0 88.7,163.0" fill="#ff9b85"/>
+<line x1="130.0" y1="150.0" x2="130.0" y2="163.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="130.0,172.0 125.3,163.0 134.7,163.0" fill="#ff9b85"/>
+<line x1="84.0" y1="222.0" x2="84.0" y2="213.0" stroke="#8fe3b0" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="84.0,204.0 88.7,213.0 79.3,213.0" fill="#8fe3b0"/>
+<line x1="130.0" y1="222.0" x2="130.0" y2="213.0" stroke="#8fe3b0" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="130.0,204.0 134.7,213.0 125.3,213.0" fill="#8fe3b0"/>
+<line x1="84.0" y1="244.0" x2="84.0" y2="235.0" stroke="#8fe3b0" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="84.0,226.0 88.7,235.0 79.3,235.0" fill="#8fe3b0"/>
+<line x1="130.0" y1="244.0" x2="130.0" y2="235.0" stroke="#8fe3b0" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="130.0,226.0 134.7,235.0 125.3,235.0" fill="#8fe3b0"/>
+<line x1="107.0" y1="264.0" x2="107.0" y2="255.0" stroke="#8fe3b0" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="107.0,245.0 112.2,255.0 101.8,255.0" fill="#8fe3b0"/>
+<text x="20" y="106" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">軟土</text>
+<text x="20" y="124" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">在沉</text>
+<text x="20" y="262" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">硬層</text>
+<line x1="14.0" y1="188.0" x2="346.0" y2="188.0" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="20" y="182" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="start">中性面</text>
+<line x1="228.0" y1="84.0" x2="228.0" y2="248.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M228.0 84.0L256.0 84.0L312.0 188.0L270.0 242.0L228.0 242.0Z" fill="#7cc6ff" opacity="0.35"/>
+<path d="M256.0 84.0L312.0 188.0L270.0 242.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="228" y="76" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">樁身受的力 →</text>
+<text x="312" y="212" font-size="14.5" fill="#7cc6ff" font-weight="800" text-anchor="start">最大</text>
+<rect x="12.0" y="284.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="309" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈠ 土後來又沉下去的時候：</text>
+<text x="24" y="331" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　新填土、抽地下水、還在壓密、液化後</text>
+<text x="24" y="353" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 每平方公尺 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">f</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">n</tspan><tspan dy="-3.9">​</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">βσ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">v</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9">'</tspan></text>
+<text x="24" y="375" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　從樁頂加總到中性面，再乘樁周長</text>
+<text x="24" y="397" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">它是多出來的載重，不能當承載力</text>
+</svg>

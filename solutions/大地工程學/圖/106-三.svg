@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 360 520" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三個圓，一條線同時碰到</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="520" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三個圓，一條線同時碰到</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">先扣掉水壓，再畫圓</text>
+<rect x="112.0" y="92.0" width="136.0" height="122.0" rx="0" fill="url(#w)" stroke="#f4f7fb" stroke-width="2"/>
+<rect x="104.0" y="84.0" width="152.0" height="9.0" rx="2" fill="#56637d" stroke="#f4f7fb" stroke-width="1.2"/>
+<rect x="104.0" y="214.0" width="152.0" height="12.0" rx="2" fill="#56637d" stroke="#f4f7fb" stroke-width="1.2"/>
+<rect x="176.0" y="66.0" width="8.0" height="44.0" rx="0" fill="#f4f7fb"/>
+<rect x="154.0" y="108.0" width="52.0" height="8.0" rx="1" fill="#56637d" stroke="#f4f7fb" stroke-width="1"/>
+<rect x="156.0" y="116.0" width="48.0" height="6.0" rx="0" fill="#b4bfcd"/>
+<rect x="156.0" y="122.0" width="48.0" height="66.0" rx="0" fill="#8a6f45" stroke="#ffd166" stroke-width="2"/>
+<rect x="156.0" y="188.0" width="48.0" height="6.0" rx="0" fill="#b4bfcd"/>
+<rect x="154.0" y="194.0" width="52.0" height="20.0" rx="1" fill="#56637d" stroke="#f4f7fb" stroke-width="1"/>
+<path d="M180 200V220H278" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="112" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="end">圍壓的水</text>
+<line x1="100.0" y1="108.0" x2="128.0" y2="122.0" stroke="#b4bfcd" stroke-width="1.3" stroke-linecap="round"/>
+<text x="98" y="150" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">橡皮膜</text>
+<line x1="100.0" y1="146.0" x2="155.0" y2="150.0" stroke="#b4bfcd" stroke-width="1.3" stroke-linecap="round"/>
+<text x="98" y="190" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">透水石</text>
+<line x1="100.0" y1="186.0" x2="155.0" y2="190.0" stroke="#b4bfcd" stroke-width="1.3" stroke-linecap="round"/>
+<text x="262" y="80" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">活塞加軸力</text>
+<line x1="260.0" y1="76.0" x2="186.0" y2="76.0" stroke="#b4bfcd" stroke-width="1.3" stroke-linecap="round"/>
+<text x="262" y="150" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">試體</text>
+<line x1="258.0" y1="146.0" x2="200.0" y2="150.0" stroke="#b4bfcd" stroke-width="1.3" stroke-linecap="round"/>
+<text x="282" y="216" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">排水、</text>
+<text x="282" y="234" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">量水壓</text>
+<line x1="26.0" y1="366.0" x2="336.0" y2="366.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M133.4 366.0L133.3 363.3L133.1 360.5L132.6 357.8L131.9 355.1L131.1 352.5L130.0 350.0L128.8 347.5L127.5 345.1L125.9 342.9L124.2 340.7L122.4 338.7L120.4 336.7L118.3 335.0L116.1 333.4L113.8 331.9L111.3 330.6L108.8 329.5L106.2 328.6L103.6 327.8L100.9 327.2L98.2 326.9L95.4 326.7L92.7 326.7L90.0 326.9L87.2 327.2L84.5 327.8L81.9 328.6L79.3 329.5L76.8 330.6L74.4 331.9L72.1 333.4L69.8 335.0L67.7 336.7L65.8 338.7L63.9 340.7L62.2 342.9L60.7 345.1L59.3 347.5L58.1 350.0L57.1 352.5L56.2 355.1L55.6 357.8L55.1 360.5L54.8 363.3L54.7 366.0Z" fill="#7cc6ff" opacity="0.12"/>
+<path d="M133.4 366.0L133.3 363.3L133.1 360.5L132.6 357.8L131.9 355.1L131.1 352.5L130.0 350.0L128.8 347.5L127.5 345.1L125.9 342.9L124.2 340.7L122.4 338.7L120.4 336.7L118.3 335.0L116.1 333.4L113.8 331.9L111.3 330.6L108.8 329.5L106.2 328.6L103.6 327.8L100.9 327.2L98.2 326.9L95.4 326.7L92.7 326.7L90.0 326.9L87.2 327.2L84.5 327.8L81.9 328.6L79.3 329.5L76.8 330.6L74.4 331.9L72.1 333.4L69.8 335.0L67.7 336.7L65.8 338.7L63.9 340.7L62.2 342.9L60.7 345.1L59.3 347.5L58.1 350.0L57.1 352.5L56.2 355.1L55.6 357.8L55.1 360.5L54.8 363.3L54.7 366.0" fill="none" stroke="#7cc6ff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M225.7 366.0L225.5 361.1L225.0 356.3L224.2 351.5L223.0 346.7L221.5 342.1L219.7 337.6L217.5 333.2L215.1 329.0L212.3 324.9L209.3 321.1L206.1 317.4L202.6 314.0L198.8 310.9L194.9 308.0L190.7 305.5L186.4 303.2L182.0 301.2L177.4 299.5L172.7 298.2L167.9 297.1L163.1 296.5L158.2 296.1L153.3 296.1L148.5 296.5L143.6 297.1L138.9 298.2L134.2 299.5L129.6 301.2L125.1 303.2L120.8 305.5L116.7 308.0L112.7 310.9L109.0 314.0L105.5 317.4L102.2 321.1L99.2 324.9L96.5 329.0L94.1 333.2L91.9 337.6L90.1 342.1L88.6 346.7L87.4 351.5L86.5 356.3L86.0 361.1L85.9 366.0Z" fill="#7cc6ff" opacity="0.12"/>
+<path d="M225.7 366.0L225.5 361.1L225.0 356.3L224.2 351.5L223.0 346.7L221.5 342.1L219.7 337.6L217.5 333.2L215.1 329.0L212.3 324.9L209.3 321.1L206.1 317.4L202.6 314.0L198.8 310.9L194.9 308.0L190.7 305.5L186.4 303.2L182.0 301.2L177.4 299.5L172.7 298.2L167.9 297.1L163.1 296.5L158.2 296.1L153.3 296.1L148.5 296.5L143.6 297.1L138.9 298.2L134.2 299.5L129.6 301.2L125.1 303.2L120.8 305.5L116.7 308.0L112.7 310.9L109.0 314.0L105.5 317.4L102.2 321.1L99.2 324.9L96.5 329.0L94.1 333.2L91.9 337.6L90.1 342.1L88.6 346.7L87.4 351.5L86.5 356.3L86.0 361.1L85.9 366.0" fill="none" stroke="#7cc6ff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M326.2 366.0L325.9 358.8L325.2 351.6L323.9 344.5L322.2 337.5L319.9 330.7L317.2 324.0L314.1 317.5L310.5 311.2L306.4 305.3L302.0 299.6L297.2 294.2L292.0 289.2L286.4 284.6L280.6 280.3L274.5 276.5L268.1 273.1L261.5 270.2L254.8 267.7L247.8 265.7L240.8 264.2L233.6 263.2L226.4 262.7L219.2 262.7L212.0 263.2L204.9 264.2L197.8 265.7L190.9 267.7L184.1 270.2L177.5 273.1L171.2 276.5L165.0 280.3L159.2 284.6L153.7 289.2L148.5 294.2L143.7 299.6L139.2 305.3L135.2 311.2L131.6 317.5L128.4 324.0L125.7 330.7L123.5 337.5L121.8 344.5L120.5 351.6L119.7 358.8L119.5 366.0Z" fill="#7cc6ff" opacity="0.12"/>
+<path d="M326.2 366.0L325.9 358.8L325.2 351.6L323.9 344.5L322.2 337.5L319.9 330.7L317.2 324.0L314.1 317.5L310.5 311.2L306.4 305.3L302.0 299.6L297.2 294.2L292.0 289.2L286.4 284.6L280.6 280.3L274.5 276.5L268.1 273.1L261.5 270.2L254.8 267.7L247.8 265.7L240.8 264.2L233.6 263.2L226.4 262.7L219.2 262.7L212.0 263.2L204.9 264.2L197.8 265.7L190.9 267.7L184.1 270.2L177.5 273.1L171.2 276.5L165.0 280.3L159.2 284.6L153.7 289.2L148.5 294.2L143.7 299.6L139.2 305.3L135.2 311.2L131.6 317.5L128.4 324.0L125.7 330.7L123.5 337.5L121.8 344.5L120.5 351.6L119.7 358.8L119.5 366.0" fill="none" stroke="#7cc6ff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="26.0" y1="359.6" x2="231.0" y2="242.2" stroke="#ffd166" stroke-width="2.8" stroke-linecap="round"/>
+<text x="185.026" y="248.164" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">29.8°</text>
+<text x="54.7037" y="386" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">70</text>
+<text x="85.8677" y="386" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">146</text>
+<text x="119.492" y="386" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">228</text>
+<rect x="12.0" y="400.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="425" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">扣水壓後的圍壓：70、146、228 kPa</text>
+<text x="24" y="447" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">再加軸差：262、487、732 kPa</text>
+<text x="24" y="469" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">線的斜度：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>＝29.8°</text>
+<text x="24" y="491" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">線碰到縱軸：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">c</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>＝15.6 kPa</text>
+</svg>

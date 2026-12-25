@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="904" viewBox="0 0 360 452" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>岩石很硬，但會從縫滑下來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="452" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">岩石很硬，但會從縫滑下來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">縫幾乎沒有黏著力，水又從縫裡進來</text>
+<rect x="14.0" y="72.0" width="62.0" height="56.0" rx="4" fill="#4a5468"/>
+<text x="45" y="146" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">節理</text>
+<rect x="81.5" y="72.0" width="62.0" height="56.0" rx="4" fill="#4a5468"/>
+<text x="112.5" y="146" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">斷層</text>
+<rect x="149.0" y="72.0" width="62.0" height="56.0" rx="4" fill="#4a5468"/>
+<text x="180" y="146" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">剪裂帶</text>
+<rect x="216.5" y="72.0" width="62.0" height="56.0" rx="4" fill="#4a5468"/>
+<text x="247.5" y="146" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">葉理</text>
+<rect x="284.0" y="72.0" width="62.0" height="56.0" rx="4" fill="#4a5468"/>
+<text x="315" y="146" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">不整合</text>
+<line x1="24.0" y1="74.0" x2="30.0" y2="126.0" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="42.0" y1="74.0" x2="48.0" y2="126.0" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="60.0" y1="74.0" x2="66.0" y2="126.0" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="83.5" y="86.0" width="27.0" height="12.0" rx="0" fill="#8a6f45"/>
+<rect x="114.0" y="98.0" width="27.0" height="12.0" rx="0" fill="#8a6f45"/>
+<line x1="116.0" y1="74.0" x2="108.0" y2="126.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<path d="M166.0 72.0L188.0 72.0L196.0 128.0L172.0 128.0Z" fill="#8b7a52"/>
+<line x1="170.0" y1="78.0" x2="186.0" y2="81.0" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="170.9" y1="84.4" x2="186.9" y2="87.4" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="171.8" y1="90.8" x2="187.8" y2="93.8" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="172.7" y1="97.2" x2="188.7" y2="100.2" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="173.6" y1="103.6" x2="189.6" y2="106.6" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="174.5" y1="110.0" x2="190.5" y2="113.0" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="175.4" y1="116.4" x2="191.4" y2="119.4" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="176.3" y1="122.8" x2="192.3" y2="125.8" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M218.5 80q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.5 87q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.5 94q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.5 101q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.5 108q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.5 115q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218.5 122q14 -6 29 0t29 0" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="284.0" y="72.0" width="62.0" height="26.0" rx="0" fill="#8a6f45"/>
+<path d="M284 99q10 -6 20 0t20 0t22 0" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="290.0" y1="126.0" x2="304.0" y2="103.0" stroke="#8d9ab3" stroke-width="2" stroke-linecap="round"/>
+<line x1="306.0" y1="126.0" x2="318.0" y2="103.0" stroke="#8d9ab3" stroke-width="2" stroke-linecap="round"/>
+<line x1="322.0" y1="126.0" x2="332.0" y2="103.0" stroke="#8d9ab3" stroke-width="2" stroke-linecap="round"/>
+<line x1="338.0" y1="126.0" x2="346.0" y2="103.0" stroke="#8d9ab3" stroke-width="2" stroke-linecap="round"/>
+<path d="M14.0 262.0L40.0 262.0L130.0 168.0L346.0 168.0L346.0 276.0L14.0 276.0Z" fill="#4a5468"/>
+<path d="M58.0 243.0L130.0 168.0L204.0 168.0Z" fill="#8a6f45"/>
+<line x1="58.0" y1="243.0" x2="204.0" y2="168.0" stroke="#ff9b85" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="134.0" y1="182.0" x2="134.0" y2="216.0" stroke="#f4f7fb" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="134.0,226.0 128.8,216.0 139.2,216.0" fill="#f4f7fb"/>
+<text x="147" y="188" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">重</text>
+<line x1="158.0" y1="226.0" x2="150.6" y2="211.9" stroke="#7cc6ff" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="146.0,203.0 155.2,209.5 146.0,214.3" fill="#7cc6ff"/>
+<text x="166" y="238" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">水壓往上托</text>
+<text x="262" y="206" font-size="14.5" fill="#ff9b85" font-weight="800" text-anchor="middle">弱面</text>
+<line x1="240.0" y1="202.0" x2="196.0" y2="176.0" stroke="#ff9b85" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 4"/>
+<rect x="12.0" y="288.0" width="336.0" height="152.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="313" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 上面五種任寫，每個配一句怎麼來</text>
+<text x="24" y="335" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 縫的強度低，又連得很長</text>
+<text x="24" y="357" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　水從縫進來：往上托、又泡軟</text>
+<text x="24" y="379" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　風化從縫開始，一年比一年弱</text>
+<text x="24" y="401" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　坡腳被挖或沖掉，縫就露出來</text>
+<text x="24" y="423" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">弱面比坡緩、比摩擦角陡，就會滑</text>
+</svg>

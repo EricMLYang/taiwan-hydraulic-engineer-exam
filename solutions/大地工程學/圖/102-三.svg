@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="788" viewBox="0 0 360 394" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>坡腳一挖，整片岩層就沒東西擋</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="394" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">坡腳一挖，整片岩層就沒東西擋</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">層面和坡面往同一邊斜，就是順向坡</text>
+<rect x="14.0" y="72.0" width="162.0" height="166.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="95" font-size="15" fill="#8fe3b0" font-weight="700" text-anchor="middle">原本</text>
+<rect x="184.0" y="72.0" width="162.0" height="166.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="95" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">挖了坡腳</text>
+<path d="M22.0 222.0L22.0 212.0L54.0 206.0L126.0 112.0L168.0 112.0L168.0 222.0Z" fill="#4a5468"/>
+<path d="M192.0 222.0L192.0 214.0L246.0 214.0L246.0 177.0L296.0 112.0L338.0 112.0L338.0 222.0Z" fill="#4a5468"/>
+<line x1="58.0" y1="214.0" x2="168.0" y2="145.8" stroke="#8d9ab3" stroke-width="2" stroke-linecap="round"/>
+<line x1="76.0" y1="222.0" x2="168.0" y2="165.0" stroke="#8d9ab3" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.0" y1="222.0" x2="168.0" y2="171.2" stroke="#8d9ab3" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M246.0 205.0L246.0 177.0L296.0 112.0L322.0 112.0L322.0 157.9Z" fill="#8a6f45"/>
+<line x1="246.0" y1="205.0" x2="338.0" y2="148.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<line x1="322.0" y1="112.0" x2="322.0" y2="157.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="322.0" y="132.0" width="5.0" height="24.0" rx="0" fill="#7cc6ff"/>
+<line x1="286.0" y1="158.0" x2="255.3" y2="177.2" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="246.0,183.0 252.3,172.3 258.4,182.0" fill="#ffd166"/>
+<text x="214" y="176" font-size="14" fill="#ffd166" font-weight="800" text-anchor="middle">滑下來</text>
+<text x="46" y="196" font-size="14" fill="#8fe3b0" font-weight="800" text-anchor="middle">擋著</text>
+<rect x="12.0" y="252.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="277" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">最危險：豪雨、挖坡腳、地震、地錨老化</text>
+<text x="24" y="299" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">坡頂的裂縫積水，會從後面推一把</text>
+<text x="24" y="321" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">先查：地質圖、量層面方向、鑽探、監測</text>
+<text x="24" y="343" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">對策：避開、不切坡腳、排水、減重</text>
+<text x="24" y="365" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　真的要做，再加地錨、抗滑樁</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="824" viewBox="0 0 360 412" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>砂裡的樁，全看有效應力</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="412" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">砂裡的樁，全看有效應力</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">有效應力變了，摩擦力就跟著變</text>
+<rect x="14.0" y="72.0" width="106.0" height="206.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="67" y="95" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">臨界深度</text>
+<text x="67" y="247" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">約 15 倍樁徑後</text>
+<text x="67" y="266" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">不再增加</text>
+<rect x="127.0" y="72.0" width="106.0" height="206.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="180" y="95" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle">液化</text>
+<text x="180" y="247" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水壓頂開顆粒</text>
+<text x="180" y="266" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">土沒有強度</text>
+<rect x="240.0" y="72.0" width="106.0" height="206.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="293" y="95" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">負摩擦力</text>
+<text x="293" y="247" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">震完土往下沉</text>
+<text x="293" y="266" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">拖著樁走</text>
+<line x1="34.0" y1="126.0" x2="34.0" y2="222.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="34.0" y1="126.0" x2="108.0" y2="126.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M34.0 126.0L86.0 172.0L86.0 222.0" fill="none" stroke="#ffd166" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="34.0" y1="172.0" x2="108.0" y2="172.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="40" y="216" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">深</text>
+<text x="108" y="120" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">摩擦力</text>
+<rect x="135.0" y="108.0" width="90.0" height="116.0" rx="4" fill="#2f8fd0" opacity="0.35"/>
+<circle cx="146.4" cy="122.3" r="6.4" fill="#b99a5f"/>
+<circle cx="168.2" cy="122.6" r="6.4" fill="#b99a5f"/>
+<circle cx="190.8" cy="119.4" r="6.4" fill="#b99a5f"/>
+<circle cx="208.1" cy="124.0" r="6.4" fill="#b99a5f"/>
+<circle cx="146.6" cy="142.4" r="6.4" fill="#b99a5f"/>
+<circle cx="172.0" cy="143.8" r="6.4" fill="#b99a5f"/>
+<circle cx="192.0" cy="143.9" r="6.4" fill="#b99a5f"/>
+<circle cx="211.8" cy="141.9" r="6.4" fill="#b99a5f"/>
+<circle cx="148.8" cy="168.2" r="6.4" fill="#b99a5f"/>
+<circle cx="169.1" cy="167.4" r="6.4" fill="#b99a5f"/>
+<circle cx="191.0" cy="163.4" r="6.4" fill="#b99a5f"/>
+<circle cx="212.5" cy="166.5" r="6.4" fill="#b99a5f"/>
+<circle cx="146.8" cy="185.2" r="6.4" fill="#b99a5f"/>
+<circle cx="171.2" cy="187.8" r="6.4" fill="#b99a5f"/>
+<circle cx="191.3" cy="190.3" r="6.4" fill="#b99a5f"/>
+<circle cx="212.3" cy="190.5" r="6.4" fill="#b99a5f"/>
+<circle cx="147.4" cy="211.8" r="6.4" fill="#b99a5f"/>
+<circle cx="168.7" cy="212.6" r="6.4" fill="#b99a5f"/>
+<circle cx="192.3" cy="207.6" r="6.4" fill="#b99a5f"/>
+<circle cx="208.8" cy="208.3" r="6.4" fill="#b99a5f"/>
+<rect x="248.0" y="112.0" width="90.0" height="24.0" rx="0" fill="#6d5838"/>
+<rect x="248.0" y="136.0" width="90.0" height="52.0" rx="0" fill="#2f8fd0" opacity="0.45"/>
+<rect x="248.0" y="188.0" width="90.0" height="36.0" rx="0" fill="#4a5468"/>
+<rect x="287.0" y="106.0" width="12.0" height="96.0" rx="0" fill="#f4f7fb"/>
+<line x1="276.0" y1="113.0" x2="276.0" y2="123.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="276.0,131.0 271.8,123.0 280.2,123.0" fill="#ff9b85"/>
+<line x1="310.0" y1="113.0" x2="310.0" y2="123.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="310.0,131.0 305.8,123.0 314.2,123.0" fill="#ff9b85"/>
+<line x1="276.0" y1="141.0" x2="276.0" y2="151.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="276.0,159.0 271.8,151.0 280.2,151.0" fill="#ff9b85"/>
+<line x1="310.0" y1="141.0" x2="310.0" y2="151.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="310.0,159.0 305.8,151.0 314.2,151.0" fill="#ff9b85"/>
+<line x1="276.0" y1="167.0" x2="276.0" y2="177.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="276.0,185.0 271.8,177.0 280.2,177.0" fill="#ff9b85"/>
+<line x1="310.0" y1="167.0" x2="310.0" y2="177.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="310.0,185.0 305.8,177.0 314.2,177.0" fill="#ff9b85"/>
+<rect x="12.0" y="292.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="317" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈠ 太深時砂會壓碎、土拱擋住壓力</text>
+<text x="24" y="339" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈡ 震動想縮、水來不及跑：有效應力 → 0</text>
+<text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈢ 震完水排掉，砂和上面的土一起沉</text>
+<text x="24" y="383" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　樁端踩在硬層不動，土就往下拖樁</text>
+</svg>

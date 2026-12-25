@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="820" viewBox="0 0 360 410" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>雨水滲得下去，地下水才補得回來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="410" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">雨水滲得下去，地下水才補得回來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">重疊的那一塊，要查得最細</text>
+<rect x="24.0" y="76.0" width="312.0" height="158.0" rx="8" fill="none" stroke="#b4bfcd" stroke-width="2.2"/>
+<text x="36" y="98" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">區域調查：基地加上旁邊</text>
+<path d="M196 112C250 100 318 122 316 166S250 226 214 212S160 128 196 112Z" fill="#7cc6ff" opacity="0.4"/>
+<rect x="70.0" y="118.0" width="170.0" height="90.0" rx="0" fill="none" stroke="#f4f7fb" stroke-width="2.6"/>
+<path d="M240 118V208H209C176 190 166 140 184 118Z" fill="#ffd166" opacity="0.85"/>
+<text x="122" y="168" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">開發基地</text>
+<text x="212" y="160" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">細部</text>
+<text x="212" y="179" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">調查</text>
+<text x="280" y="170" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">敏感區</text>
+<rect x="12.0" y="246.0" width="336.0" height="152.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="271" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">區域查：地形、水系、地層、構造、地下水</text>
+<text x="24" y="293" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">細部查：現在怎麼用、房子怎麼擺、</text>
+<text x="24" y="315" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　挖哪裡、填什麼土</text>
+<text x="24" y="337" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">回答：補的水會不會變少、變髒</text>
+<text x="24" y="359" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">透水面積：非都市變更不能少於 60%</text>
+<text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">最後由技師簽證，附進開發案送審</text>
+</svg>

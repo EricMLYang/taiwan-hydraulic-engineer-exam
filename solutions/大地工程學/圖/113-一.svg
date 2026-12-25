@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="888" viewBox="0 0 360 444" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>六個答案，都藏在這一塊土裡</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="444" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">六個答案，都藏在這一塊土裡</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">把土粒當作 1 份，其他都跟它比</text>
+<text x="128" y="80" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">體積</text>
+<text x="252" y="80" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">質量</text>
+<rect x="138.0" y="88.0" width="104.0" height="31.3" rx="0" fill="#2a3650" stroke="#10151f" stroke-width="2"/>
+<text x="190" y="108.629" font-size="14.5" fill="#b4bfcd" font-weight="600" text-anchor="middle">空氣</text>
+<text x="128" y="108.629" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="end">0.27</text>
+<text x="252" y="108.629" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">0</text>
+<rect x="138.0" y="119.3" width="104.0" height="27.0" rx="0" fill="#2f8fd0" stroke="#10151f" stroke-width="2"/>
+<text x="190" y="137.745" font-size="14.5" fill="#f4f7fb" font-weight="600" text-anchor="middle">水</text>
+<text x="128" y="137.745" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="end">0.233</text>
+<text x="252" y="137.745" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">0.233</text>
+<rect x="138.0" y="146.2" width="104.0" height="115.8" rx="0" fill="#8a6f45" stroke="#10151f" stroke-width="2"/>
+<text x="190" y="209.116" font-size="14.5" fill="#f4f7fb" font-weight="600" text-anchor="middle">土粒</text>
+<text x="128" y="209.116" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="end">1</text>
+<text x="252" y="209.116" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">2.71</text>
+<path d="M84 90H78V146H84" fill="none" stroke="#b4bfcd" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="112" font-size="14" fill="#ffd166" font-weight="700" text-anchor="end">孔隙</text>
+<text x="70" y="131" font-size="14" fill="#ffd166" font-weight="700" text-anchor="end">0.503</text>
+<rect x="12.0" y="280.0" width="336.0" height="152.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="305" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">濕密度＝2350÷1.2＝1958 kg/m³</text>
+<text x="24" y="327" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">乾密度＝1958÷1.086＝1803 kg/m³</text>
+<text x="24" y="349" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">孔隙比＝2710÷1803－1＝0.503</text>
+<text x="24" y="371" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">孔隙率＝0.503÷1.503＝33.5%</text>
+<text x="24" y="393" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">飽和度＝0.2331÷0.5028＝46.4%</text>
+<text x="24" y="415" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">水＝0.233×土粒 0.7985 m³＝0.186 m³</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="836" viewBox="0 0 360 418" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>裂縫裡半公尺的水，就讓它滑下來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="418" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">裂縫裡半公尺的水，就讓它滑下來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水從後面推，也從底下托</text>
+<path d="M70.0 246.0L202.0 114.0L202.0 92.0L346.0 92.0L346.0 262.0L14.0 262.0L14.0 246.0Z" fill="#4a5468"/>
+<path d="M70.0 246.0L158.9 92.0L202.0 92.0L202.0 114.0Z" fill="#8a6f45" stroke="#f4f7fb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="202.0" y="103.0" width="5.0" height="11.0" rx="0" fill="#7cc6ff"/>
+<line x1="202.0" y1="92.0" x2="202.0" y2="114.0" stroke="#7cc6ff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="70.0" y1="246.0" x2="202.0" y2="114.0" stroke="#ff9b85" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="168.0" y1="120.0" x2="168.0" y2="166.0" stroke="#f4f7fb" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="168.0,176.0 162.8,166.0 173.2,166.0" fill="#f4f7fb"/>
+<text x="172" y="112" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">重量</text>
+<line x1="232.0" y1="108.5" x2="219.0" y2="108.5" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="210.0,108.5 219.0,103.8 219.0,113.2" fill="#7cc6ff"/>
+<text x="238" y="113.5" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">水推 1.2</text>
+<line x1="150.0" y1="206.0" x2="136.4" y2="192.4" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="130.0,186.0 139.7,189.1 133.1,195.7" fill="#7cc6ff"/>
+<text x="156" y="220" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">水托 20.8</text>
+<text x="286" y="150" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="middle">弱面 45°</text>
+<line x1="256.0" y1="146.0" x2="182.0" y2="150.0" stroke="#ff9b85" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="82" y="150" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="end">坡面 60°</text>
+<rect x="12.0" y="276.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="301" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">岩塊重 246.4，往下滑 174.2＋0.9＝175.1</text>
+<text x="24" y="323" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">壓住＝174.2－20.8－0.9＝152.5</text>
+<text x="24" y="345" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">抗滑＝10×8.485＋152.5×0.577＝172.9</text>
+<text x="24" y="367" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">安全係數＝172.9÷175.1＝0.99，會滑</text>
+<text x="24" y="389" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">沒有水的話：1.06　（力的單位 kN/m）</text>
+</svg>

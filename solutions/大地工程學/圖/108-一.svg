@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="884" viewBox="0 0 360 442" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>只量到一個點，整個圓都畫得出來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="442" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">只量到一個點，整個圓都畫得出來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">圓一定碰到破壞線，碰到的就是量到的點</text>
+<line x1="30.0" y1="184.0" x2="330.0" y2="184.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M275.3 184.0L275.1 178.3L274.5 172.6L273.5 167.0L272.1 161.5L270.4 156.0L268.2 150.7L265.7 145.6L262.9 140.7L259.7 135.9L256.2 131.5L252.4 127.2L248.3 123.2L243.9 119.6L239.3 116.2L234.4 113.2L229.4 110.5L224.2 108.2L218.8 106.3L213.3 104.7L207.8 103.5L202.1 102.7L196.4 102.3L190.7 102.3L185.0 102.7L179.4 103.5L173.8 104.7L168.3 106.3L162.9 108.2L157.7 110.5L152.7 113.2L147.8 116.2L143.2 119.6L138.9 123.2L134.8 127.2L130.9 131.5L127.4 135.9L124.2 140.7L121.4 145.6L118.9 150.7L116.7 156.0L115.0 161.5L113.6 167.0L112.6 172.6L112.0 178.3L111.8 184.0Z" fill="#7cc6ff" opacity="0.2"/>
+<path d="M275.3 184.0L275.1 178.3L274.5 172.6L273.5 167.0L272.1 161.5L270.4 156.0L268.2 150.7L265.7 145.6L262.9 140.7L259.7 135.9L256.2 131.5L252.4 127.2L248.3 123.2L243.9 119.6L239.3 116.2L234.4 113.2L229.4 110.5L224.2 108.2L218.8 106.3L213.3 104.7L207.8 103.5L202.1 102.7L196.4 102.3L190.7 102.3L185.0 102.7L179.4 103.5L173.8 104.7L168.3 106.3L162.9 108.2L157.7 110.5L152.7 113.2L147.8 116.2L143.2 119.6L138.9 123.2L134.8 127.2L130.9 131.5L127.4 135.9L124.2 140.7L121.4 145.6L118.9 150.7L116.7 156.0L115.0 161.5L113.6 167.0L112.6 172.6L112.0 178.3L111.8 184.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="30.0" y1="184.0" x2="204.0" y2="83.5" stroke="#ffd166" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="152.7" y1="113.2" x2="193.6" y2="184.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="152.7" cy="113.2" r="6.5" fill="#ffd166"/>
+<circle cx="111.8" cy="184.0" r="5" fill="#f4f7fb"/>
+<circle cx="275.3" cy="184.0" r="5" fill="#f4f7fb"/>
+<circle cx="193.6" cy="184.0" r="3.5" fill="#b4bfcd"/>
+<text x="142.7" y="103.2" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">量到 40.9、23.6</text>
+<text x="111.81" y="205" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">27.3</text>
+<text x="193.56" y="205" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">54.5</text>
+<text x="275.31" y="205" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">81.8</text>
+<text x="70" y="177" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">30°</text>
+<rect x="34.0" y="226.0" width="116.0" height="28.0" rx="0" fill="#8a6f45" stroke="#f4f7fb" stroke-width="1.6"/>
+<rect x="28.0" y="256.0" width="116.0" height="28.0" rx="0" fill="#6d5838" stroke="#f4f7fb" stroke-width="1.6"/>
+<line x1="14.0" y1="240.0" x2="24.0" y2="240.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="32.0,240.0 24.0,244.2 24.0,235.8" fill="#7cc6ff"/>
+<line x1="170.0" y1="270.0" x2="156.0" y2="270.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="148.0,270.0 156.0,265.8 156.0,274.2" fill="#7cc6ff"/>
+<line x1="48.0" y1="228.0" x2="109.3" y2="263.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="118.0,268.0 106.7,267.6 111.9,258.5" fill="#ff9b85"/>
+<text x="186" y="240" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">破壞面是水平的</text>
+<text x="186" y="262" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">最大主應力往右下 30°</text>
+<rect x="12.0" y="300.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="325" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan>＝23.6÷40.9 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan>＝30.0°</text>
+<text x="24" y="347" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">半徑＝23.6÷cos 30°＝27.2 kPa</text>
+<text x="24" y="369" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">主應力＝54.5±27.2＝81.8、27.3 kPa</text>
+<text x="24" y="391" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">最大剪應力 27.2，面和水平夾 15°、75°</text>
+<text x="24" y="413" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">（上半盒往右推；往左推就左右對調）</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="920" viewBox="0 0 360 460" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>四個名詞，四張小圖</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="460" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">四個名詞，四張小圖</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">定義、怎麼來、畫圖、對工程的影響</text>
+<rect x="14.0" y="72.0" width="162.0" height="136.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="95" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">應力路徑</text>
+<text x="95" y="196" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">受力一路怎麼變</text>
+<rect x="184.0" y="72.0" width="162.0" height="136.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="95" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle">聯合基腳</text>
+<text x="265" y="196" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩根柱子共用一塊</text>
+<rect x="14.0" y="216.0" width="162.0" height="136.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="239" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">岩層不整合</text>
+<text x="95" y="340" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">中間缺了一段時間</text>
+<rect x="184.0" y="216.0" width="162.0" height="136.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="239" font-size="15" fill="#d0b3ff" font-weight="700" text-anchor="middle">侵入岩</text>
+<text x="265" y="340" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">岩漿在地下冷掉</text>
+<line x1="34.0" y1="182.0" x2="164.0" y2="182.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="34.0" y1="182.0" x2="34.0" y2="104.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="34.0" y1="182.0" x2="142.0" y2="106.0" stroke="#b4bfcd" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="66.0" y1="182.0" x2="132.0" y2="122.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M66 182C82 164 88 152 86 144" fill="none" stroke="#ffd166" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="140" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="start">總</text>
+<text x="74" y="136" font-size="13.5" fill="#ffd166" font-weight="700" text-anchor="end">有效</text>
+<rect x="212.0" y="122.0" width="18.0" height="40.0" rx="0" fill="#56637d" stroke="#f4f7fb" stroke-width="1.6"/>
+<rect x="296.0" y="122.0" width="18.0" height="40.0" rx="0" fill="#56637d" stroke="#f4f7fb" stroke-width="1.6"/>
+<rect x="198.0" y="162.0" width="134.0" height="18.0" rx="0" fill="#8a6f45" stroke="#f4f7fb" stroke-width="1.6"/>
+<line x1="221.0" y1="104.0" x2="221.0" y2="112.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="221.0,120.0 216.8,112.0 225.2,112.0" fill="#ff9b85"/>
+<line x1="305.0" y1="104.0" x2="305.0" y2="112.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="305.0,120.0 300.8,112.0 309.2,112.0" fill="#ff9b85"/>
+<text x="263" y="146" font-size="13" fill="#ffd166" font-weight="700" text-anchor="middle">合力對準</text>
+<line x1="263.0" y1="150.0" x2="263.0" y2="155.0" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="263.0,161.0 259.9,155.0 266.1,155.0" fill="#ffd166"/>
+<path d="M30.0 322.0L52.0 322.0L66.0 284.0L44.0 284.0Z" fill="#6d5838"/>
+<path d="M52.0 322.0L74.0 322.0L88.0 284.0L66.0 284.0Z" fill="#8a6f45"/>
+<path d="M74.0 322.0L96.0 322.0L110.0 284.0L88.0 284.0Z" fill="#6d5838"/>
+<path d="M96.0 322.0L118.0 322.0L132.0 284.0L110.0 284.0Z" fill="#8a6f45"/>
+<path d="M118.0 322.0L140.0 322.0L154.0 284.0L132.0 284.0Z" fill="#6d5838"/>
+<path d="M140.0 322.0L162.0 322.0L162.0 284.0L154.0 284.0Z" fill="#8a6f45"/>
+<rect x="28.0" y="250.0" width="136.0" height="11.0" rx="0" fill="#9c8c66"/>
+<rect x="28.0" y="262.0" width="136.0" height="11.0" rx="0" fill="#7f6f4b"/>
+<path d="M28 280Q40 272 52 280T76 280T100 280T124 280T148 280T164 280V274H28Z" fill="#7f6f4b"/>
+<path d="M28 281Q40 273 52 281T76 281T100 281T124 281T148 281T164 281" fill="none" stroke="#ff9b85" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="198.0" y="250.0" width="134.0" height="11.0" rx="0" fill="#7f6f4b"/>
+<rect x="198.0" y="262.0" width="134.0" height="11.0" rx="0" fill="#6d5838"/>
+<rect x="198.0" y="274.0" width="134.0" height="11.0" rx="0" fill="#7f6f4b"/>
+<rect x="198.0" y="286.0" width="134.0" height="11.0" rx="0" fill="#6d5838"/>
+<rect x="198.0" y="298.0" width="134.0" height="24.0" rx="0" fill="#5d4a3a"/>
+<path d="M222 322C226 292 250 282 262 268C274 284 306 292 312 322Z" fill="#c26a58"/>
+<path d="M262.0 270.0L276.0 250.0L281.0 250.0L268.0 272.0Z" fill="#c26a58"/>
+<rect x="12.0" y="362.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="387" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">兩條路徑差多少，水壓就是多少</text>
+<text x="24" y="409" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">不整合面風化、破碎，容易漏水和滑動</text>
+<text x="24" y="431" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">侵入岩冷得慢、晶粒粗，例：花崗岩</text>
+</svg>

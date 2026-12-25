@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="832" viewBox="0 0 360 416" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>先破壞的，不是剪應力最大的面</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="416" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">先破壞的，不是剪應力最大的面</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">圓頂剪應力大一點，但壓得更緊、更撐得住</text>
+<line x1="26.0" y1="238.0" x2="334.0" y2="238.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M301.0 238.0L300.7 230.3L299.9 222.7L298.6 215.1L296.7 207.7L294.4 200.4L291.5 193.3L288.1 186.4L284.3 179.7L280.0 173.3L275.3 167.3L270.1 161.6L264.6 156.3L258.7 151.3L252.5 146.8L246.0 142.7L239.2 139.1L232.2 136.0L225.0 133.4L217.6 131.3L210.1 129.7L202.5 128.6L194.8 128.1L187.2 128.1L179.5 128.6L171.9 129.7L164.4 131.3L157.0 133.4L149.8 136.0L142.8 139.1L136.0 142.7L129.5 146.8L123.3 151.3L117.4 156.3L111.9 161.6L106.7 167.3L102.0 173.3L97.7 179.7L93.9 186.4L90.5 193.3L87.6 200.4L85.3 207.7L83.4 215.1L82.1 222.7L81.3 230.3L81.0 238.0Z" fill="#7cc6ff" opacity="0.2"/>
+<path d="M301.0 238.0L300.7 230.3L299.9 222.7L298.6 215.1L296.7 207.7L294.4 200.4L291.5 193.3L288.1 186.4L284.3 179.7L280.0 173.3L275.3 167.3L270.1 161.6L264.6 156.3L258.7 151.3L252.5 146.8L246.0 142.7L239.2 139.1L232.2 136.0L225.0 133.4L217.6 131.3L210.1 129.7L202.5 128.6L194.8 128.1L187.2 128.1L179.5 128.6L171.9 129.7L164.4 131.3L157.0 133.4L149.8 136.0L142.8 139.1L136.0 142.7L129.5 146.8L123.3 151.3L117.4 156.3L111.9 161.6L106.7 167.3L102.0 173.3L97.7 179.7L93.9 186.4L90.5 193.3L87.6 200.4L85.3 207.7L83.4 215.1L82.1 222.7L81.3 230.3L81.0 238.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="26.0" y1="172.2" x2="334.0" y2="80.3" stroke="#ffd166" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="159.5" cy="132.6" r="6.5" fill="#ffd166"/>
+<circle cx="191.0" cy="128.0" r="6" fill="#f4f7fb"/>
+<circle cx="81.0" cy="238.0" r="5" fill="#f4f7fb"/>
+<circle cx="301.0" cy="238.0" r="5" fill="#f4f7fb"/>
+<circle cx="191.0" cy="238.0" r="3.5" fill="#b4bfcd"/>
+<text x="151.54" y="118.62" font-size="15" fill="#ffd166" font-weight="700" text-anchor="end">破壞的面</text>
+<text x="195" y="158" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">圓頂</text>
+<text x="81" y="259" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">250</text>
+<text x="191" y="259" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">350</text>
+<text x="301" y="259" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">450</text>
+<rect x="12.0" y="274.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="299" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">sin <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>＝100÷350 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>＝16.6°</text>
+<text x="24" y="321" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">破壞的面：正應力 321.4、剪應力 95.8</text>
+<text x="24" y="343" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">圓頂的面：正應力 350、剪應力 100</text>
+<text x="24" y="365" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">破壞面和最小主應力面夾 36.7°</text>
+<text x="24" y="387" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">橫軸從 200 開始畫，單位 kPa</text>
+</svg>

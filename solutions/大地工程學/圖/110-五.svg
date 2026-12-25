@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="932" viewBox="0 0 360 466" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>四種敏感區，兩種保育、兩種防災</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="466" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">四種敏感區，兩種保育、兩種防災</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">開發前，先查有沒有壓到</text>
+<rect x="14.0" y="72.0" width="162.0" height="116.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="95" font-size="15" fill="#8fe3b0" font-weight="700" text-anchor="middle">地質遺跡</text>
+<text x="95" y="176" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">特別的地層、化石</text>
+<rect x="184.0" y="72.0" width="162.0" height="116.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="95" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle">地下水補注</text>
+<text x="265" y="176" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">雨水從這裡補進去</text>
+<rect x="14.0" y="196.0" width="162.0" height="116.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="219" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">活動斷層</text>
+<text x="95" y="300" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">地面可能錯開</text>
+<rect x="184.0" y="196.0" width="162.0" height="116.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="219" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">山崩與地滑</text>
+<text x="265" y="300" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">坡地可能滑下來</text>
+<path d="M36.0 166.0L156.0 166.0L156.0 140.0L124.0 112.0L84.0 126.0L36.0 144.0Z" fill="#8a6f45"/>
+<path d="M96 146a4 4 0 1 1 8 2a9 9 0 1 1 -17 -5a14 14 0 1 1 27 9" fill="none" stroke="#f4f7fb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="200.0" y="130.0" width="130.0" height="34.0" rx="0" fill="#8a6f45"/>
+<line x1="222.0" y1="104.0" x2="222.0" y2="138.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="222.0,146.0 217.8,138.0 226.2,138.0" fill="#7cc6ff"/>
+<line x1="248.0" y1="104.0" x2="248.0" y2="138.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="248.0,146.0 243.8,138.0 252.2,138.0" fill="#7cc6ff"/>
+<line x1="274.0" y1="104.0" x2="274.0" y2="138.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="274.0,146.0 269.8,138.0 278.2,138.0" fill="#7cc6ff"/>
+<line x1="300.0" y1="104.0" x2="300.0" y2="138.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="300.0,146.0 295.8,138.0 304.2,138.0" fill="#7cc6ff"/>
+<rect x="200.0" y="152.0" width="130.0" height="12.0" rx="0" fill="#2f8fd0"/>
+<rect x="30.0" y="234.0" width="62.0" height="15.0" rx="0" fill="#b99a5f"/>
+<rect x="98.0" y="242.0" width="62.0" height="15.0" rx="0" fill="#b99a5f"/>
+<rect x="30.0" y="250.0" width="62.0" height="15.0" rx="0" fill="#7f6f4b"/>
+<rect x="98.0" y="258.0" width="62.0" height="15.0" rx="0" fill="#7f6f4b"/>
+<rect x="30.0" y="266.0" width="62.0" height="15.0" rx="0" fill="#6d5838"/>
+<rect x="98.0" y="274.0" width="62.0" height="14.0" rx="0" fill="#6d5838"/>
+<line x1="100.0" y1="228.0" x2="90.0" y2="288.0" stroke="#ff9b85" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M204.0 288.0L330.0 288.0L330.0 238.0L300.0 232.0Z" fill="#4a5468"/>
+<path d="M224.0 281.0L250.0 270.0L288.0 240.0L276.0 238.0L236.0 266.0Z" fill="#8a6f45"/>
+<line x1="278.0" y1="246.0" x2="248.3" y2="266.4" stroke="#ffd166" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="240.0,272.0 245.3,262.1 251.2,270.6" fill="#ffd166"/>
+<rect x="12.0" y="324.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="349" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">① 查基地在不在敏感區</text>
+<text x="24" y="371" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">② 地質調查：整塊看，重疊處細查</text>
+<text x="24" y="393" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">③ 安全評估：會怎樣、怎麼處理</text>
+<text x="24" y="415" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">④ 技師簽證，附進水保、環評或建照</text>
+<text x="24" y="437" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">　重疊處不開發，可以只查現有資料</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="828" viewBox="0 0 360 414" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>左看水往上衝，右看水往上頂</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="414" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">左看水往上衝，右看水往上頂</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩種破壞，分開檢查</text>
+<rect x="14.0" y="96.0" width="162.0" height="164.0" rx="0" fill="#8a6f45"/>
+<rect x="90.0" y="96.0" width="86.0" height="60.0" rx="0" fill="#10151f"/>
+<line x1="14.0" y1="96.0" x2="90.0" y2="96.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="90.0" y1="156.0" x2="176.0" y2="156.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="14.0" y1="109.0" x2="84.0" y2="109.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="184.0" y="96.0" width="162.0" height="164.0" rx="0" fill="#8a6f45"/>
+<rect x="260.0" y="96.0" width="86.0" height="60.0" rx="0" fill="#10151f"/>
+<line x1="184.0" y1="96.0" x2="260.0" y2="96.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="260.0" y1="156.0" x2="346.0" y2="156.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="184.0" y1="109.0" x2="254.0" y2="109.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="95" y="84" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle">㈠ 砂湧</text>
+<text x="265" y="84" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">㈡ 上舉</text>
+<rect x="184.0" y="176.0" width="162.0" height="15.0" rx="0" fill="#5d5470" stroke="#f4f7fb" stroke-width="1.4"/>
+<rect x="87.0" y="92.0" width="6.0" height="106.0" rx="0" fill="#f4f7fb"/>
+<rect x="257.0" y="92.0" width="6.0" height="106.0" rx="0" fill="#f4f7fb"/>
+<path d="M50 112V190C52 226 122 226 126 186V166" fill="none" stroke="#7cc6ff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="126.0" y1="176.0" x2="126.0" y2="168.0" stroke="#7cc6ff" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="126.0,158.0 131.2,168.0 120.8,168.0" fill="#7cc6ff"/>
+<text x="95" y="248" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">繞過牆底，往上衝</text>
+<text x="132" y="180" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="start">10 m</text>
+<line x1="276.0" y1="214.0" x2="276.0" y2="203.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="276.0,194.0 280.7,203.0 271.3,203.0" fill="#7cc6ff"/>
+<line x1="298.0" y1="214.0" x2="298.0" y2="203.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="298.0,194.0 302.7,203.0 293.3,203.0" fill="#7cc6ff"/>
+<line x1="320.0" y1="214.0" x2="320.0" y2="203.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="320.0,194.0 324.7,203.0 315.3,203.0" fill="#7cc6ff"/>
+<text x="265" y="248" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">黏土被水壓頂起</text>
+<rect x="12.0" y="272.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="297" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 2×8.69×10÷(9.81×12)＝1.48</text>
+<text x="24" y="319" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　比常用的 1.5 差一點，牆再深一些</text>
+<text x="24" y="341" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 土重 145÷水壓 196＝0.74</text>
+<text x="24" y="363" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　小於 1，會頂破，要先抽水減壓</text>
+<text x="24" y="385" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">圖上的深度沒照比例</text>
+</svg>

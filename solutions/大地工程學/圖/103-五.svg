@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="888" viewBox="0 0 360 444" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>理論很單純，現場不一定</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="444" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">理論很單純，現場不一定</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">照影響大小排，前三個最要緊</text>
+<rect x="14.0" y="72.0" width="332.0" height="74.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<circle cx="36.0" cy="99.0" r="11" fill="#ffd166"/>
+<text x="36" y="104" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<text x="56" y="104" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">理論：水只往上、往下排</text>
+<text x="56" y="129" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">現場也往旁邊排 → 比預測快</text>
+<rect x="14.0" y="154.0" width="332.0" height="74.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<circle cx="36.0" cy="181.0" r="11" fill="#ffd166"/>
+<text x="36" y="186" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<text x="56" y="186" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">理論：透水、軟硬都不變</text>
+<text x="56" y="211" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">越壓越緊、越難排 → 時間差很多</text>
+<rect x="14.0" y="236.0" width="332.0" height="74.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<circle cx="36.0" cy="263.0" r="11" fill="#ffd166"/>
+<text x="36" y="268" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<text x="56" y="268" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">理論：水排完就不再沉</text>
+<text x="56" y="293" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">有機土還會慢慢縮 → 長期低估</text>
+<rect x="276.0" y="82.0" width="50.0" height="30.0" rx="2" fill="#5d5470"/>
+<line x1="294.0" y1="98.0" x2="294.0" y2="85.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="294.0,78.0 297.6,85.0 290.4,85.0" fill="#7cc6ff"/>
+<line x1="306.0" y1="98.0" x2="331.0" y2="98.0" stroke="#ff9b85" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="338.0,98.0 331.0,101.6 331.0,94.4" fill="#ff9b85"/>
+<circle cx="287.0" cy="187.0" r="3" fill="#b99a5f"/>
+<circle cx="295.4" cy="187.0" r="3" fill="#b99a5f"/>
+<circle cx="303.8" cy="187.0" r="3" fill="#b99a5f"/>
+<circle cx="291.2" cy="179.7" r="3" fill="#b99a5f"/>
+<circle cx="299.6" cy="179.7" r="3" fill="#b99a5f"/>
+<circle cx="287.0" cy="172.4" r="3" fill="#b99a5f"/>
+<circle cx="295.4" cy="172.4" r="3" fill="#b99a5f"/>
+<circle cx="303.8" cy="172.4" r="3" fill="#b99a5f"/>
+<circle cx="317.0" cy="187.0" r="3" fill="#b99a5f"/>
+<circle cx="323.1" cy="187.0" r="3" fill="#b99a5f"/>
+<circle cx="329.2" cy="187.0" r="3" fill="#b99a5f"/>
+<circle cx="320.1" cy="181.7" r="3" fill="#b99a5f"/>
+<circle cx="326.2" cy="181.7" r="3" fill="#b99a5f"/>
+<circle cx="332.3" cy="181.7" r="3" fill="#b99a5f"/>
+<circle cx="317.0" cy="176.4" r="3" fill="#b99a5f"/>
+<circle cx="323.1" cy="176.4" r="3" fill="#b99a5f"/>
+<circle cx="329.2" cy="176.4" r="3" fill="#b99a5f"/>
+<path d="M284 246C290 262 298 267 308 268" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 268L336 275" fill="none" stroke="#ff9b85" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="12.0" y="324.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="349" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">其他六個，影響比較小：</text>
+<text x="24" y="371" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　土是飽和的、每處都一樣、遵守達西</text>
+<text x="24" y="393" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　水和土粒壓不扁、變形很小</text>
+<text x="24" y="415" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">　載重一次加完，之後不變</text>
+</svg>

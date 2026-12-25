@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="908" viewBox="0 0 360 454" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>平地底下，上下壓得比左右重</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="454" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">平地底下，上下壓得比左右重</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">左右只有上下的 0.4 倍</text>
+<line x1="14.0" y1="76.0" x2="150.0" y2="76.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<path d="M24 63h12l-6 9z" fill="none" stroke="#7cc6ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="14.0" y="77.0" width="136.0" height="122.0" rx="0" fill="#8a6f45"/>
+<rect x="66.0" y="130.0" width="38.0" height="38.0" rx="0" fill="#10151f" stroke="#f4f7fb" stroke-width="2"/>
+<text x="85" y="154" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">A</text>
+<line x1="85.0" y1="94.0" x2="85.0" y2="118.0" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="85.0,128.0 79.8,118.0 90.2,118.0" fill="#ffd166"/>
+<line x1="85.0" y1="199.0" x2="85.0" y2="180.0" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="85.0,170.0 90.2,180.0 79.8,180.0" fill="#ffd166"/>
+<line x1="48.0" y1="149.0" x2="56.0" y2="149.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="64.0,149.0 56.0,153.2 56.0,144.8" fill="#7cc6ff"/>
+<line x1="122.0" y1="149.0" x2="114.0" y2="149.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="106.0,149.0 114.0,144.8 114.0,153.2" fill="#7cc6ff"/>
+<line x1="132.0" y1="113.0" x2="132.0" y2="86.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="132.0,80.0 135.1,86.0 128.9,86.0" fill="#f4f7fb"/>
+<line x1="132.0" y1="113.0" x2="132.0" y2="140.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="132.0,146.0 128.9,140.0 135.1,140.0" fill="#f4f7fb"/>
+<text x="128" y="104" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="end">10 m</text>
+<text x="170" y="112" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">上下 97.1 kPa</text>
+<text x="170" y="150" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="start">左右 38.8 kPa</text>
+<text x="170" y="172" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">＝0.4×97.1</text>
+<line x1="30.0" y1="300.0" x2="330.0" y2="300.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M290.0 300.0L289.8 294.6L289.2 289.1L288.3 283.8L287.0 278.5L285.3 273.3L283.2 268.3L280.9 263.4L278.1 258.7L275.1 254.2L271.7 249.9L268.1 245.8L264.2 242.0L260.0 238.5L255.6 235.3L251.0 232.5L246.2 229.9L241.2 227.7L236.1 225.8L230.9 224.3L225.5 223.2L220.1 222.4L214.7 222.0L209.3 222.0L203.8 222.4L198.4 223.2L193.1 224.3L187.9 225.8L182.8 227.7L177.8 229.9L173.0 232.5L168.4 235.3L164.0 238.5L159.8 242.0L155.9 245.8L152.2 249.9L148.9 254.2L145.8 258.7L143.1 263.4L140.7 268.3L138.7 273.3L137.0 278.5L135.7 283.8L134.7 289.1L134.2 294.6L134.0 300.0Z" fill="#7cc6ff" opacity="0.2"/>
+<path d="M290.0 300.0L289.8 294.6L289.2 289.1L288.3 283.8L287.0 278.5L285.3 273.3L283.2 268.3L280.9 263.4L278.1 258.7L275.1 254.2L271.7 249.9L268.1 245.8L264.2 242.0L260.0 238.5L255.6 235.3L251.0 232.5L246.2 229.9L241.2 227.7L236.1 225.8L230.9 224.3L225.5 223.2L220.1 222.4L214.7 222.0L209.3 222.0L203.8 222.4L198.4 223.2L193.1 224.3L187.9 225.8L182.8 227.7L177.8 229.9L173.0 232.5L168.4 235.3L164.0 238.5L159.8 242.0L155.9 245.8L152.2 249.9L148.9 254.2L145.8 258.7L143.1 263.4L140.7 268.3L138.7 273.3L137.0 278.5L135.7 283.8L134.7 289.1L134.2 294.6L134.0 300.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="134.0" y1="300.0" x2="212.0" y2="222.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="134.0" cy="300.0" r="6" fill="#7cc6ff"/>
+<circle cx="290.0" cy="300.0" r="6" fill="#ffd166"/>
+<circle cx="212.0" cy="222.0" r="6" fill="#ffd166"/>
+<text x="223.982" y="216" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">45° 面：剪 29.1</text>
+<text x="133.982" y="321" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">38.8</text>
+<text x="289.982" y="321" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">97.1</text>
+<text x="211.982" y="321" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">67.9</text>
+<rect x="12.0" y="334.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">飽和單位重＝3.35÷1.7×10＝19.71</text>
+<text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">上下＝(19.71－10)×10＝97.1 kPa</text>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 圓心 67.9、半徑 29.1 kPa</text>
+<text x="24" y="425" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 最大剪應力 29.1，斜 45° 的面</text>
+</svg>

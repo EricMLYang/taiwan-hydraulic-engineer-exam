@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="916" viewBox="0 0 360 458" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>液化有兩種分法，兩種都寫</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="458" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">液化有兩種分法，兩種都寫</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">看撐不撐得住，或看有沒有噴出來</text>
+<rect x="14.0" y="72.0" width="162.0" height="134.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="95" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">流動液化</text>
+<text x="95" y="194" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">撐不住自重，一直流</text>
+<rect x="184.0" y="72.0" width="162.0" height="134.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="95" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">反覆流動性</text>
+<text x="265" y="194" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">一震一動，震完就停</text>
+<rect x="14.0" y="214.0" width="162.0" height="134.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="95" y="237" font-size="15" fill="#ff9b85" font-weight="700" text-anchor="middle">噴出地表</text>
+<text x="95" y="336" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">液化層淺、上面薄</text>
+<rect x="184.0" y="214.0" width="162.0" height="134.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="265" y="237" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">悶在地下</text>
+<text x="265" y="336" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">液化層深、上面厚</text>
+<line x1="30.0" y1="180.0" x2="160.0" y2="180.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="30.0" y1="180.0" x2="30.0" y2="104.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="30.0" y1="140.0" x2="160.0" y2="140.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="200.0" y1="180.0" x2="330.0" y2="180.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="200.0" y1="180.0" x2="200.0" y2="104.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="200.0" y1="140.0" x2="330.0" y2="140.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M30 180C40 112 52 104 66 116S92 164 158 166" fill="none" stroke="#ff9b85" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 180C212 122 226 112 238 124S262 134 280 128S314 122 328 118" fill="none" stroke="#ffd166" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="156" y="134" font-size="13" fill="#f4f7fb" font-weight="400" text-anchor="end">自重</text>
+<text x="326" y="156" font-size="13" fill="#f4f7fb" font-weight="400" text-anchor="end">自重</text>
+<rect x="30.0" y="256.0" width="130.0" height="10.0" rx="0" fill="#6d5838"/>
+<rect x="30.0" y="266.0" width="130.0" height="22.0" rx="0" fill="#2f8fd0" opacity="0.6"/>
+<rect x="30.0" y="288.0" width="130.0" height="30.0" rx="0" fill="#4a5468"/>
+<rect x="200.0" y="256.0" width="130.0" height="34.0" rx="0" fill="#6d5838"/>
+<rect x="200.0" y="290.0" width="130.0" height="20.0" rx="0" fill="#2f8fd0" opacity="0.6"/>
+<rect x="200.0" y="310.0" width="130.0" height="8.0" rx="0" fill="#4a5468"/>
+<path d="M53.0 256.0L62.0 248.0L71.0 256.0Z" fill="#8a6f45"/>
+<line x1="62.0" y1="282.0" x2="62.0" y2="250.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="62.0,243.0 65.6,250.0 58.4,250.0" fill="#7cc6ff"/>
+<path d="M87.0 256.0L96.0 248.0L105.0 256.0Z" fill="#8a6f45"/>
+<line x1="96.0" y1="282.0" x2="96.0" y2="250.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="96.0,243.0 99.6,250.0 92.4,250.0" fill="#7cc6ff"/>
+<path d="M121.0 256.0L130.0 248.0L139.0 256.0Z" fill="#8a6f45"/>
+<line x1="130.0" y1="282.0" x2="130.0" y2="250.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="130.0,243.0 133.6,250.0 126.4,250.0" fill="#7cc6ff"/>
+<line x1="232.0" y1="304.0" x2="232.0" y2="299.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="232.0,292.0 235.6,299.0 228.4,299.0" fill="#7cc6ff"/>
+<line x1="266.0" y1="304.0" x2="266.0" y2="299.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="266.0,292.0 269.6,299.0 262.4,299.0" fill="#7cc6ff"/>
+<line x1="300.0" y1="304.0" x2="300.0" y2="299.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="300.0,292.0 303.6,299.0 296.4,299.0" fill="#7cc6ff"/>
+<rect x="12.0" y="360.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="385" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈡ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">L</tspan><tspan dy="-3.9">​</tspan> 小於 1，只說這一點會不會液化</text>
+<text x="24" y="407" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　沒說多嚴重：要再看 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">L</tspan><tspan dy="-3.9">​</tspan> 和沉陷量</text>
+<text x="24" y="429" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　沒說會不會往河邊滑；1 也不是鐵線</text>
+</svg>

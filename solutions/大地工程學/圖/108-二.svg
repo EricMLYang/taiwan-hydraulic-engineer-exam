@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="888" viewBox="0 0 360 444" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水往坡外冒，土就被頂出去</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="444" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水往坡外冒，土就被頂出去</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同一個坡，水怎麼流差很多</text>
+<rect x="14.0" y="72.0" width="332.0" height="60.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.2"/>
+<path d="M22.0 126.0L104.0 85.0L104.0 126.0Z" fill="#8a6f45"/>
+<rect x="118.0" y="102.0" width="204.7" height="18.0" rx="3" fill="#8fe3b0"/>
+<text x="118" y="94" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">乾的</text>
+<text x="286" y="117" font-size="15" fill="#10151f" font-weight="800" text-anchor="end">1.15</text>
+<rect x="14.0" y="138.0" width="332.0" height="60.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.2"/>
+<path d="M22.0 192.0L104.0 151.0L104.0 192.0Z" fill="#4f6b84"/>
+<line x1="96.0" y1="165.0" x2="60.0" y2="183.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="52.0,187.0 58.0,178.8 62.1,187.2" fill="#7cc6ff"/>
+<rect x="118.0" y="168.0" width="102.7" height="18.0" rx="3" fill="#ffd166"/>
+<text x="118" y="160" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">水順著坡流</text>
+<text x="227.706" y="183" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">0.58</text>
+<rect x="14.0" y="204.0" width="332.0" height="60.0" rx="8" fill="#182234" stroke="#3a4d70" stroke-width="1.2"/>
+<path d="M22.0 258.0L104.0 217.0L104.0 258.0Z" fill="#4f6b84"/>
+<line x1="100.0" y1="238.0" x2="58.9" y2="245.4" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="50.0,247.0 58.0,240.8 59.7,250.0" fill="#7cc6ff"/>
+<rect x="118.0" y="234.0" width="87.4" height="18.0" rx="3" fill="#ff9b85"/>
+<text x="118" y="226" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">水往坡外冒</text>
+<text x="212.398" y="249" font-size="15" fill="#ff9b85" font-weight="800" text-anchor="start">0.49</text>
+<line x1="296.0" y1="68.0" x2="296.0" y2="274.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="296" y="288" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">1：剛好不滑</text>
+<rect x="12.0" y="302.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="327" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">水壓＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">γ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">w</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-style="italic">z</tspan> cos²<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">β</tspan> (1＋tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">α</tspan> tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">β</tspan>)</text>
+<text x="24" y="349" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">安全係數＝(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">γ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>－<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">γ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">w</tspan><tspan dy="-3.9">​</tspan> tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">α</tspan> tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">β</tspan>)</text>
+<text x="24" y="371" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　　　　　×tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">φ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">'</tspan>÷(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">γ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">sat</tspan><tspan dy="-3.9">​</tspan> tan <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">β</tspan>)</text>
+<text x="24" y="393" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">＝(9.8－1.47)×0.5774÷(19.6×0.5)</text>
+<text x="24" y="415" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">＝0.49，會滑</text>
+</svg>

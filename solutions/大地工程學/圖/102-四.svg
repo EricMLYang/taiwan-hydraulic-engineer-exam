@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="884" viewBox="0 0 360 442" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>先把水擠出去，再慢慢縮</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="442" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">先把水擠出去，再慢慢縮</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">8 m 填土壓在 10 m 黏土上</text>
+<line x1="46.0" y1="86.0" x2="336.0" y2="86.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="90.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="122.9" x2="336.0" y2="122.9" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="127.389" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.4</text>
+<line x1="46.0" y1="159.8" x2="336.0" y2="159.8" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="164.278" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.8</text>
+<line x1="46.0" y1="196.7" x2="336.0" y2="196.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="201.167" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1.2</text>
+<line x1="46.0" y1="233.6" x2="336.0" y2="233.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="238.056" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1.6</text>
+<line x1="46.0" y1="252.0" x2="46.0" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.01</text>
+<line x1="140.8" y1="252.0" x2="140.8" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="140.771" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="235.5" y1="252.0" x2="235.5" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="235.542" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="330.3" y1="252.0" x2="330.3" y2="256.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="330.314" y="270" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="46.0" y1="252.0" x2="336.0" y2="252.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="252.0" x2="46.0" y2="86.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="336" y="287" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">時間（年，對數）</text>
+<text x="42" y="77" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">沉陷（m）</text>
+<path d="M46.0 96.9L50.7 97.6L55.5 98.3L60.2 99.0L65.0 99.8L69.7 100.6L74.4 101.5L79.2 102.4L83.9 103.3L88.6 104.4L93.4 105.5L98.1 106.6L102.9 107.8L107.6 109.1L112.3 110.5L117.1 111.9L121.8 113.5L126.6 115.1L131.3 116.8L136.0 118.7L140.8 120.6L145.5 122.6L150.2 124.8L155.0 127.1L159.7 129.5L164.5 132.1L169.2 134.4L173.9 137.0L178.7 139.6L183.4 142.2L188.2 144.8L192.9 147.3L197.6 149.7L202.4 152.0L207.1 154.0L211.8 155.9L216.6 157.5L221.3 158.8L226.1 159.9L230.8 160.8L235.5 162.6" fill="none" stroke="#7cc6ff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.5 162.6L330.3 235.4" fill="none" stroke="#ffd166" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235.5" cy="162.6" r="6" fill="#f4f7fb"/>
+<circle cx="330.3" cy="235.4" r="6" fill="#ffd166"/>
+<text x="55.4771" y="152.4" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">主壓密：擠水</text>
+<text x="263.974" y="159.778" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">次壓密</text>
+<text x="317.993" y="241.4" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="end">1.62 m</text>
+<text x="230.804" y="176.378" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="end">0.83 m</text>
+<rect x="12.0" y="300.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="325" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">新加的重量＝19.5×8＝156 kPa</text>
+<text x="24" y="347" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">擠水：有效應力 125 → 281，沉 0.83 m</text>
+<text x="24" y="369" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">1～10 年慢慢縮，再沉 0.79 m</text>
+<text x="24" y="391" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">鬆砂還會液化：夯實、碎石樁、排水帶</text>
+<text x="24" y="413" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">驗收：改良前後用同一種試驗比</text>
+</svg>

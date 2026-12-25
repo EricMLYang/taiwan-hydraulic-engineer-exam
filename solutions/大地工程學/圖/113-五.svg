@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="828" viewBox="0 0 360 414" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>土越厚，黏著力越不夠用</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="414" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">土越厚，黏著力越不夠用</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">黏著力只有一份，土重一直增加</text>
+<line x1="46.0" y1="246.0" x2="336.0" y2="246.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="250.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="191.3" x2="336.0" y2="191.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="195.833" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1</text>
+<line x1="46.0" y1="136.7" x2="336.0" y2="136.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="141.167" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">2</text>
+<line x1="46.0" y1="82.0" x2="336.0" y2="82.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="86.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">3</text>
+<line x1="46.0" y1="246.0" x2="46.0" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="118.5" y1="246.0" x2="118.5" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="118.5" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="191.0" y1="246.0" x2="191.0" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="191" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="263.5" y1="246.0" x2="263.5" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="263.5" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="336.0" y1="246.0" x2="336.0" y2="250.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="336" y="264" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="46.0" y1="246.0" x2="336.0" y2="246.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="246.0" x2="46.0" y2="82.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="336" y="281" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">土層厚 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">H</tspan>（m）</text>
+<text x="42" y="73" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">安全係數</text>
+<path d="M80.4 83.3L84.1 95.6L87.7 105.8L91.3 114.4L94.9 121.6L98.6 127.9L102.2 133.4L105.8 138.2L109.4 142.5L113.1 146.2L116.7 149.7L120.3 152.7L123.9 155.5L127.6 158.1L131.2 160.4L134.8 162.5L138.4 164.5L142.1 166.3L145.7 168.0L149.3 169.6L152.9 171.0L156.6 172.4L160.2 173.7L163.8 174.9L167.4 176.0L171.1 177.0L174.7 178.1L178.3 179.0L181.9 179.9L185.6 180.7L189.2 181.6L192.8 182.3L196.4 183.1L200.1 183.8L203.7 184.4L207.3 185.1L210.9 185.7L214.6 186.2L218.2 186.8L221.8 187.3L225.4 187.8L229.1 188.3L232.7 188.8L236.3 189.3L239.9 189.7L243.6 190.1L247.2 190.5L250.8 190.9L254.4 191.3L258.1 191.7L261.7 192.0L265.3 192.4L268.9 192.7L272.6 193.0L276.2 193.3L279.8 193.6L283.4 193.9L287.1 194.2L290.7 194.5L294.3 194.7L297.9 195.0L301.6 195.2L305.2 195.5L308.8 195.7L312.4 195.9L316.1 196.2L319.7 196.4L323.3 196.6L326.9 196.8L330.6 197.0L334.2 197.2" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="46.0" y1="191.3" x2="336.0" y2="191.3" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="263.5" cy="192.2" r="6.5" fill="#ff9b85"/>
+<circle cx="104.7" cy="136.7" r="6.5" fill="#ffd166"/>
+<text x="116.725" y="132.667" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">1.62 m：剛好 2</text>
+<text x="263.5" y="179.208" font-size="15" fill="#ff9b85" font-weight="800" text-anchor="middle">6 m：0.98，會滑</text>
+<text x="332.375" y="218.333" font-size="13.5" fill="#ff9b85" font-weight="400" text-anchor="end">1 以下就滑</text>
+<rect x="12.0" y="294.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="319" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">黏著力＝10÷(4.450×<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">H</tspan>)，越厚越小</text>
+<text x="24" y="341" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">摩擦＝0.4489×1.3584＝0.610，跟厚度無關</text>
+<text x="24" y="363" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">H</tspan>＝6：0.375＋0.610＝0.98</text>
+<text x="24" y="385" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 要到 2：10÷(4.450×1.390)＝1.62 m</text>
+</svg>

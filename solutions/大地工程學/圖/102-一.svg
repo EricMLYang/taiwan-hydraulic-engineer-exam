@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="772" viewBox="0 0 360 386" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>取樣會弄壞土，量到的就偏小</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="386" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">取樣會弄壞土，量到的就偏小</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同一塊軟黏土，不同方法量出來不一樣</text>
+<line x1="20.0" y1="164.0" x2="335.0" y2="164.0" stroke="#b4bfcd" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="344.0,164.0 335.0,168.7 335.0,159.3" fill="#b4bfcd"/>
+<text x="340" y="186" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">量到的強度 → 大</text>
+<line x1="58.0" y1="152.0" x2="58.0" y2="164.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="58.0" cy="164.0" r="6.5" fill="#ff9b85"/>
+<text x="58" y="146" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="middle">無圍壓縮</text>
+<line x1="116.0" y1="126.0" x2="116.0" y2="164.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="116.0" cy="164.0" r="6.5" fill="#ff9b85"/>
+<text x="116" y="120" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="middle">UU 三軸</text>
+<line x1="188.0" y1="94.0" x2="188.0" y2="164.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="188.0" cy="164.0" r="6.5" fill="#ffd166"/>
+<text x="188" y="88" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">現場真正的</text>
+<line x1="262.0" y1="126.0" x2="262.0" y2="164.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="262.0" cy="164.0" r="6.5" fill="#7cc6ff"/>
+<text x="262" y="120" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">十字片</text>
+<line x1="312.0" y1="152.0" x2="312.0" y2="164.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="312.0" cy="164.0" r="6.5" fill="#7cc6ff"/>
+<text x="312" y="146" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">CU 三軸</text>
+<text x="94" y="208" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">取樣擾動 → 偏小</text>
+<text x="278" y="208" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">試驗方式 → 偏大</text>
+<text x="346" y="228" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">十字片剪得快，要先修正</text>
+<rect x="12.0" y="244.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="269" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">先用 CPTu 掃過整片，看強度分布</text>
+<text x="24" y="291" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">挑點鑽孔：薄管取樣，極軟用固定活塞</text>
+<text x="24" y="313" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">孔旁做十字片，修正後最可靠</text>
+<text x="24" y="335" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">CU 試驗加量水壓，才有長期的強度</text>
+<text x="24" y="357" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">SPT 在軟黏土只有 0～2 下，看不出差別</text>
+</svg>

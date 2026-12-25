@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="808" viewBox="0 0 360 404" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水推壩，力最後傳到哪裡？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="404" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水推壩，力最後傳到哪裡？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">傳到哪裡，那裡的岩盤就要好</text>
+<rect x="14.0" y="72.0" width="106.0" height="178.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="67" y="95" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">土石壩</text>
+<text x="67" y="219" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">攤在很寬的底面</text>
+<text x="67" y="238" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">土層也可以</text>
+<rect x="127.0" y="72.0" width="106.0" height="178.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="180" y="95" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="middle">重力壩</text>
+<text x="180" y="219" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓在壩底</text>
+<text x="180" y="238" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">要硬的岩盤</text>
+<rect x="240.0" y="72.0" width="106.0" height="178.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.4"/>
+<text x="293" y="95" font-size="15" fill="#8fe3b0" font-weight="700" text-anchor="middle">拱壩</text>
+<text x="293" y="219" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">推進兩岸</text>
+<text x="293" y="238" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩岸都要硬</text>
+<rect x="20.0" y="168.0" width="94.0" height="36.0" rx="0" fill="#8a6f45"/>
+<path d="M24.0 168.0L56.0 118.0L78.0 118.0L110.0 168.0Z" fill="#6d5838" stroke="#f4f7fb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.0 120.0L72.0 120.0L78.0 167.0L56.0 167.0Z" fill="#5d5470"/>
+<line x1="34.0" y1="172.0" x2="34.0" y2="184.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="34.0,192.0 29.8,184.0 38.2,184.0" fill="#ffd166"/>
+<line x1="54.0" y1="172.0" x2="54.0" y2="184.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="54.0,192.0 49.8,184.0 58.2,184.0" fill="#ffd166"/>
+<line x1="80.0" y1="172.0" x2="80.0" y2="184.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="80.0,192.0 75.8,184.0 84.2,184.0" fill="#ffd166"/>
+<line x1="100.0" y1="172.0" x2="100.0" y2="184.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="100.0,192.0 95.8,184.0 104.2,184.0" fill="#ffd166"/>
+<rect x="133.0" y="168.0" width="94.0" height="36.0" rx="0" fill="#4a5468"/>
+<path d="M156.0 168.0L156.0 112.0L166.0 112.0L204.0 168.0Z" fill="#56637d" stroke="#f4f7fb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135.0" y="124.0" width="20.0" height="44.0" rx="0" fill="#2f8fd0" opacity="0.7"/>
+<line x1="176.0" y1="172.0" x2="185.0" y2="187.4" stroke="#7cc6ff" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="190.0,196.0 180.5,190.0 189.5,184.7" fill="#7cc6ff"/>
+<path d="M246.0 108.0L262.0 108.0L270.0 204.0L246.0 204.0Z" fill="#4a5468"/>
+<path d="M340.0 108.0L324.0 108.0L316.0 204.0L340.0 204.0Z" fill="#4a5468"/>
+<path d="M266 170Q293 112 320 170" fill="none" stroke="#f4f7fb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="293.0" y1="106.0" x2="293.0" y2="123.0" stroke="#2f8fd0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="293.0,132.0 288.3,123.0 297.7,123.0" fill="#2f8fd0"/>
+<line x1="272.0" y1="160.0" x2="261.2" y2="177.5" stroke="#8fe3b0" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="256.0,186.0 256.8,174.8 265.7,180.2" fill="#8fe3b0"/>
+<line x1="314.0" y1="160.0" x2="324.8" y2="177.5" stroke="#8fe3b0" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="330.0,186.0 320.3,180.2 329.2,174.8" fill="#8fe3b0"/>
+<rect x="12.0" y="262.0" width="336.0" height="130.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="287" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">土石壩怕漏水淘空、沉得不平均</text>
+<text x="24" y="309" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">重力壩怕壩底有往下游斜的弱面</text>
+<text x="24" y="331" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">拱壩怕岸邊岩塊被推出去</text>
+<text x="24" y="353" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">材料：土石壩要黏土和砂石，其他要骨材</text>
+<text x="24" y="375" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">混凝土壩不能跨在活動斷層上</text>
+</svg>

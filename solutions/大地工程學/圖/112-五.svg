@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="852" viewBox="0 0 360 426" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>房子和地盤同拍子，就越搖越大</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="426" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">房子和地盤同拍子，就越搖越大</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">地盤 1 秒搖一次，高樓也差不多</text>
+<rect x="14.0" y="186.0" width="332.0" height="90.0" rx="0" fill="#8a6f45"/>
+<rect x="14.0" y="276.0" width="332.0" height="16.0" rx="0" fill="#4a5468"/>
+<path d="M56.0 186.0L88.0 186.0L116.0 78.0L84.0 78.0Z" fill="#ff9b85" opacity="0.35"/>
+<path d="M56.0 186.0L88.0 186.0L60.0 78.0L28.0 78.0Z" fill="#ff9b85" opacity="0.35"/>
+<rect x="56.0" y="78.0" width="32.0" height="108.0" rx="0" fill="#56637d" stroke="#f4f7fb" stroke-width="2"/>
+<line x1="62.0" y1="90.0" x2="82.0" y2="90.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="62.0" y1="106.0" x2="82.0" y2="106.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="62.0" y1="122.0" x2="82.0" y2="122.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="62.0" y1="138.0" x2="82.0" y2="138.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="62.0" y1="154.0" x2="82.0" y2="154.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="62.0" y1="170.0" x2="82.0" y2="170.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<rect x="276.0" y="154.0" width="44.0" height="32.0" rx="0" fill="#56637d" stroke="#f4f7fb" stroke-width="2"/>
+<line x1="284.0" y1="166.0" x2="312.0" y2="166.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<line x1="36.0" y1="70.0" x2="99.0" y2="70.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="108.0,70.0 99.0,74.7 99.0,65.3" fill="#ff9b85"/>
+<line x1="108.0" y1="70.0" x2="45.0" y2="70.0" stroke="#ff9b85" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="36.0,70.0 45.0,65.3 45.0,74.7" fill="#ff9b85"/>
+<text x="130" y="96" font-size="15" fill="#ff9b85" font-weight="800" text-anchor="start">高樓 1～2 秒</text>
+<text x="130" y="117" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">同拍子，搖很大</text>
+<text x="340" y="144" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="end">矮房 0.1～0.5 秒</text>
+<line x1="180.0" y1="186.0" x2="180.0" y2="276.0" stroke="#f4f7fb" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M180.0 276.0L184.7 271.0L189.4 266.0L194.0 261.0L198.5 256.0L202.8 251.0L207.0 246.0L211.0 241.0L214.7 236.0L218.2 231.0L221.4 226.0L224.2 221.0L226.8 216.0L228.9 211.0L230.7 206.0L232.2 201.0L233.2 196.0L233.8 191.0L234.0 186.0" fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="184.0" y1="200.0" x2="218.0" y2="200.0" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="226.0,200.0 218.0,204.2 218.0,195.8" fill="#ffd166"/>
+<text x="246" y="216" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="start">地表搖最大</text>
+<text x="206" y="270" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="start">底部不動</text>
+<line x1="30.0" y1="231.0" x2="30.0" y2="194.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="30.0,188.0 33.1,194.0 26.9,194.0" fill="#f4f7fb"/>
+<line x1="30.0" y1="231.0" x2="30.0" y2="268.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="30.0,274.0 26.9,268.0 33.1,268.0" fill="#f4f7fb"/>
+<text x="38" y="236" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">50 m</text>
+<rect x="12.0" y="306.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="331" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">50 m＝四分之一個波，波長 200 m</text>
+<text x="24" y="353" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 頻率＝200÷200＝1.0 Hz，週期 1 秒</text>
+<text x="24" y="375" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 高樓容易壞：共振，柱子受不了</text>
+<text x="24" y="397" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">矮房拍子差很多，跟著搖得比較小</text>
+</svg>
