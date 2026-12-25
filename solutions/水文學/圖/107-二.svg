@@ -29,7 +29,7 @@
 <line x1="46.0" y1="179.2" x2="338.0" y2="179.2" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/>
 <circle cx="123.9" cy="153.8" r="6.5" fill="#f4f7fb"/>
 <circle cx="221.2" cy="179.4" r="6.5" fill="#ffd166"/>
-<text x="132.867" y="145.804" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">現在 7 站：10.5%</text>
+<text x="132.867" y="145.804" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">現在 7 站：10.4%</text>
 <text x="201.2" y="221.176" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">12 站：7.98%</text>
 <text x="52" y="197.176" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">最多容許 8%</text>
 <rect x="12.0" y="312.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>

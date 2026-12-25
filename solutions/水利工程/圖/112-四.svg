@@ -35,5 +35,5 @@
 <text x="20" y="387" font-size="14.5" fill="#10151f" font-weight="700" text-anchor="start">813 kW</text>
 <text x="348" y="387" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="end">乘餘裕 1.12</text>
 <rect x="12.0" y="408.0" width="336.0" height="36.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
-<text x="180" y="431" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">813 kW ÷ 0.746 ＝ 約 1,089 HP</text>
+<text x="180" y="431" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">813 kW ÷ 0.746 ＝ 約 1,090 HP</text>
 </svg>
