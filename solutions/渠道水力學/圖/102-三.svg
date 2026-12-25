@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="772" viewBox="0 0 360 386" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>主槽、灘地分開算，再加起來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="386" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">主槽、灘地分開算，再加起來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">虛線是水跟水的交界，不算濕周</text>
+<path d="M30.0 98.0L130.0 98.0L130.0 152.0L30.0 152.0Z" fill="#2c6e5a"/>
+<path d="M130.0 98.0L230.0 98.0L230.0 206.0L130.0 206.0Z" fill="#2f6bb3"/>
+<path d="M230.0 98.0L330.0 98.0L330.0 152.0L230.0 152.0Z" fill="#2c6e5a"/>
+<path d="M30.0 80.0L30.0 152.0L130.0 152.0" fill="none" stroke="#8fe3b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130.0 152.0L130.0 206.0L230.0 206.0L230.0 152.0" fill="none" stroke="#ffd166" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230.0 152.0L330.0 152.0L330.0 80.0" fill="none" stroke="#8fe3b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130.0" y1="98.0" x2="130.0" y2="152.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="230.0" y1="98.0" x2="230.0" y2="152.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="80" y="136" font-size="18" fill="#f4f7fb" font-weight="800" text-anchor="middle">148</text>
+<text x="180" y="160" font-size="20" fill="#f4f7fb" font-weight="800" text-anchor="middle">683</text>
+<text x="280" y="136" font-size="18" fill="#f4f7fb" font-weight="800" text-anchor="middle">148</text>
+<text x="180" y="182" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">m³/s</text>
+<text x="80" y="178" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">深 3 m</text>
+<text x="280" y="178" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">深 3 m</text>
+<text x="180" y="228" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">深 6 m</text>
+<text x="180" y="250" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">粗線才算濕周：灘地 13 m、主槽 16 m</text>
+<rect x="12.0" y="266.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="291" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">（一）148.2×2＋682.7＝979 m³/s</text>
+<text x="24" y="313" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">（二）灘地變滑（0.025 → 0.015）</text>
+<text x="24" y="335" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">灘地流量變 1.67 倍，主槽不變</text>
+<text x="24" y="357" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">247×2＋682.7＝1177 m³/s</text>
+</svg>

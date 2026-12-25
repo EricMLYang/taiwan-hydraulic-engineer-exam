@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="848" viewBox="0 0 360 424" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>臨界水深，能過最多的水</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="424" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">臨界水深，能過最多的水</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">頂上的比能固定時，流量怎麼跟著水深變</text>
+<line x1="56.0" y1="254.0" x2="206.0" y2="254.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="258.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="56.0" y1="200.7" x2="206.0" y2="200.7" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="205.167" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.5</text>
+<line x1="56.0" y1="147.3" x2="206.0" y2="147.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="151.833" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1</text>
+<line x1="56.0" y1="94.0" x2="206.0" y2="94.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="98.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1.5</text>
+<line x1="56.0" y1="254.0" x2="56.0" y2="258.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="56" y="272" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="101.5" y1="254.0" x2="101.5" y2="258.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="101.455" y="272" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="146.9" y1="254.0" x2="146.9" y2="258.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="146.909" y="272" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="192.4" y1="254.0" x2="192.4" y2="258.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="192.364" y="272" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<line x1="56.0" y1="254.0" x2="206.0" y2="254.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="56.0" y1="254.0" x2="56.0" y2="94.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="206" y="289" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">每公尺寬的流量</text>
+<text x="52" y="85" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">水深（m）</text>
+<path d="M56.0 254.0L57.7 253.2L59.4 252.5L61.0 251.7L62.7 251.0L64.3 250.2L66.0 249.5L67.6 248.7L69.2 248.0L70.8 247.2L72.4 246.5L74.0 245.7L75.6 245.0L77.2 244.2L78.8 243.5L80.3 242.7L81.9 242.0L83.4 241.2L85.0 240.5L86.5 239.7L88.0 239.0L89.5 238.2L91.0 237.4L92.5 236.7L94.0 235.9L95.5 235.2L96.9 234.4L98.4 233.7L99.8 232.9L101.2 232.2L102.7 231.4L104.1 230.7L105.5 229.9L106.9 229.2L108.3 228.4L109.6 227.7L111.0 226.9L112.4 226.2L113.7 225.4L115.0 224.7L116.4 223.9L117.7 223.1L119.0 222.4L120.3 221.6L121.6 220.9L122.8 220.1L124.1 219.4L125.4 218.6L126.6 217.9L127.8 217.1L129.1 216.4L130.3 215.6L131.5 214.9L132.7 214.1L133.8 213.4L135.0 212.6L136.2 211.9L137.3 211.1L138.5 210.4L139.6 209.6L140.7 208.9L141.8 208.1L142.9 207.3L144.0 206.6L145.0 205.8L146.1 205.1L147.1 204.3L148.2 203.6L149.2 202.8L150.2 202.1L151.2 201.3L152.2 200.6L153.2 199.8L154.1 199.1L155.1 198.3L156.0 197.6L157.0 196.8L157.9 196.1L158.8 195.3L159.7 194.6L160.5 193.8L161.4 193.0L162.3 192.3L163.1 191.5L163.9 190.8L164.7 190.0L165.5 189.3L166.3 188.5L167.1 187.8L167.9 187.0L168.6 186.3L169.3 185.5L170.1 184.8L170.8 184.0L171.5 183.3L172.1 182.5L172.8 181.8L173.4 181.0L174.1 180.3L174.7 179.5L175.3 178.8L175.9 178.0L176.5 177.2L177.0 176.5L177.6 175.7L178.1 175.0L178.6 174.2L179.1 173.5L179.6 172.7L180.0 172.0L180.5 171.2L180.9 170.5L181.3 169.7L181.7 169.0L182.1 168.2L182.5 167.5L182.8 166.7L183.2 166.0L183.5 165.2L183.8 164.5L184.0 163.7L184.3 162.9L184.5 162.2L184.8 161.4L185.0 160.7L185.1 159.9L185.3 159.2L185.4 158.4L185.6 157.7L185.7 156.9L185.8 156.2L185.8 155.4L185.9 154.7L185.9 153.9L185.9 153.2L185.8 152.4L185.8 151.7L185.7 150.9L185.6 150.2L185.5 149.4L185.4 148.7L185.2 147.9L185.0 147.1L184.8 146.4L184.6 145.6L184.3 144.9L184.0 144.1L183.7 143.4L183.3 142.6L182.9 141.9L182.5 141.1L182.1 140.4L181.6 139.6L181.1 138.9L180.6 138.1L180.0 137.4L179.4 136.6L178.8 135.9L178.2 135.1L177.5 134.4L176.7 133.6L175.9 132.9L175.1 132.1L174.3 131.3L173.4 130.6L172.5 129.8L171.5 129.1L170.4 128.3L169.4 127.6L168.3 126.8L167.1 126.1L165.9 125.3L164.6 124.6L163.2 123.8L161.8 123.1L160.4 122.3L158.9 121.6L157.3 120.8L155.6 120.1L153.9 119.3L152.0 118.6L150.1 117.8L148.1 117.0L146.0 116.3L143.8 115.5L141.5 114.8L139.0 114.0L136.4 113.3L133.7 112.5L130.8 111.8L127.7 111.0L124.4 110.3L120.8 109.5L116.9 108.8L112.7 108.0L108.0 107.3L102.8 106.5L96.7 105.8L89.4 105.0L79.7 104.3L56.0 103.5" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="56.0" y1="153.6" x2="185.9" y2="153.6" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="185.9" cy="153.6" r="7" fill="#ffd166"/>
+<text x="112.818" y="145.627" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">0.941 m</text>
+<text x="95.0909" y="209.2" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">最多 2.86</text>
+<path d="M226 161.0H270C282 161.0 284 179.8 298 179.8H346V238.1H300C290 238.1 286 254 276 254H226Z" fill="url(#w)"/>
+<path d="M226 254H276C286 254 290 238.1 300 238.1H346V264H226Z" fill="#56637d"/>
+<path d="M226 161.0H270C282 161.0 284 179.8 298 179.8H346" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="248" y="210.6" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">1.5 m</text>
+<text x="322" y="215.56" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">0.94</text>
+<text x="286" y="132" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">突出物 0.256 m</text>
+<rect x="12.0" y="304.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="329" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">上游比能：1.5＋0.185＝1.685 m</text>
+<text x="24" y="351" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">頂上最少要：1.5×0.941＝1.411 m</text>
+<text x="24" y="373" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">損失：0.1×0.185＝0.019 m</text>
+<text x="24" y="395" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">至少高 1.685－1.411－0.019＝0.256 m</text>
+</svg>

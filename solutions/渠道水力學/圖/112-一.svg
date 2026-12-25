@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三條線，各有各的意思</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三條線，各有各的意思</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">寬渠道的水力半徑，就當作水深</text>
+<rect x="20.0" y="292.0" width="320.0" height="8.0" rx="0" fill="#56637d"/>
+<rect x="20.0" y="141.2" width="320.0" height="150.8" rx="0" fill="url(#w)"/>
+<line x1="20.0" y1="141.2" x2="340.0" y2="141.2" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="20.0" y1="173.4" x2="340.0" y2="173.4" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="20.0" y1="104.6" x2="340.0" y2="104.6" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="30" y="96.608" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">能量線 1.54 m</text>
+<text x="30" y="134.208" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">水面（正常水深）1.24 m</text>
+<text x="30" y="193.416" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">臨界水深 0.97 m</text>
+<line x1="314.0" y1="122.9" x2="314.0" y2="110.6" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="314.0,104.6 317.1,110.6 310.9,110.6" fill="#ff9b85"/>
+<line x1="314.0" y1="122.9" x2="314.0" y2="135.2" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="314.0,141.2 310.9,135.2 317.1,135.2" fill="#ff9b85"/>
+<text x="304" y="127.908" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan>/2<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">g</tspan>＝0.30</text>
+<line x1="110.0" y1="246.0" x2="189.0" y2="246.0" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+<polygon points="200.0,246.0 189.0,251.7 189.0,240.3" fill="#f4f7fb"/>
+<text x="155" y="236" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">2.43 m/s</text>
+<rect x="12.0" y="316.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="341" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">臨界水深只看流量：(3.0²/9.81) 開三次方</text>
+<text x="24" y="363" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">正常水深還要看坡度和粗糙</text>
+<text x="24" y="385" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">水面比臨界高 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan>＝0.70，緩流</text>
+</svg>

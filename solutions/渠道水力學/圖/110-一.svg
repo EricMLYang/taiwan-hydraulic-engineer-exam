@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="732" viewBox="0 0 360 366" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三角形的臨界水深，可以直接解</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="366" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三角形的臨界水深，可以直接解</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水深的五次方，開五次方根就好</text>
+<path d="M37.2 143.6L322.8 143.6L180.0 226.0Z" fill="url(#w)"/>
+<path d="M8.9 127.2L180.0 226.0L351.1 127.2" fill="none" stroke="#f4f7fb" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="37.2" y1="143.6" x2="322.8" y2="143.6" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="60.0" y1="122.9" x2="300.0" y2="122.9" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="180" y="114.936" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">能量線 0.99 m</text>
+<line x1="180.0" y1="180.3" x2="180.0" y2="152.6" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="180.0,146.6 183.1,152.6 176.9,152.6" fill="#ffd166"/>
+<line x1="180.0" y1="180.3" x2="180.0" y2="208.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="180.0,214.0 176.9,208.0 183.1,208.0" fill="#ffd166"/>
+<text x="190" y="186" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">0.79 m</text>
+<path d="M157.5 213.0A26 26 0 0 1 202.5 213.0" fill="none" stroke="#b4bfcd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="222" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">120°</text>
+<rect x="12.0" y="246.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="271" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">底角 120° → 邊坡 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">m</tspan>＝√3</text>
+<text x="24" y="293" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">5</tspan><tspan dy="3.9">​</tspan>＝2×1.15×2²÷(9.81×3)＝0.3126</text>
+<text x="24" y="315" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">臨界水深 0.79 m，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>＝一半＝0.40 m</text>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan>＝0.34 m，比能＝1.25 倍＝0.99 m</text>
+</svg>

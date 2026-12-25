@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="816" viewBox="0 0 360 408" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>渠道變窄，水面反而降下去</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="408" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">渠道變窄，水面反而降下去</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從上面看，再從旁邊看</text>
+<path d="M16 74H130C160 74 170 93 200 93H344V131H200C170 131 160 150 130 150H16Z" fill="url(#w)"/>
+<path d="M16 74H130C160 74 170 93 200 93H344" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 150H130C160 150 170 131 200 131H344" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66" y="117" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">寬 1.5 m</text>
+<text x="276" y="117" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">寬 0.75 m</text>
+<path d="M16 182.0H130C165.0 182.0 165.0 189.1 200 189.1H344V264.0H190C165.0 264.0 165.0 264.0 140 264.0H16Z" fill="url(#w)"/>
+<path d="M16 264.0H140C165.0 264.0 165.0 264.0 190 264.0H344V274H16Z" fill="#56637d"/>
+<path d="M16 182.0H130C165.0 182.0 165.0 189.1 200 189.1H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="16.0" y1="180.1" x2="344.0" y2="180.1" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="66.0" y1="224.5" x2="66.0" y2="191.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="66.0,185.0 69.1,191.0 62.9,191.0" fill="#f4f7fb"/>
+<line x1="66.0" y1="224.5" x2="66.0" y2="258.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="66.0,264.0 62.9,258.0 69.1,258.0" fill="#f4f7fb"/>
+<text x="75" y="227.1" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">1.0 m</text>
+<line x1="250.0" y1="228.0" x2="250.0" y2="198.1" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,192.1 253.1,198.1 246.9,198.1" fill="#f4f7fb"/>
+<line x1="250.0" y1="228.0" x2="250.0" y2="258.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,264.0 246.9,258.0 253.1,258.0" fill="#f4f7fb"/>
+<text x="259" y="213.16" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">0.914 m</text>
+<line x1="204.0" y1="231.2" x2="240.0" y2="231.2" stroke="#f4f7fb" stroke-width="0.01" stroke-linecap="round"/>
+<text x="24" y="172.114" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">能量線 1.023 m</text>
+<rect x="12.0" y="288.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="313" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">窄段臨界：水深 0.566、比能 0.849 m</text>
+<text x="24" y="335" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">手上有 1.023，夠付 0.849 → 不會卡住</text>
+<text x="24" y="357" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">上游不變；下游水面降 0.086 m</text>
+<text x="24" y="379" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">降下去的，變成更快的流速</text>
+</svg>

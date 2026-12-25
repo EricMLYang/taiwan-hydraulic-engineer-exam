@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="672" viewBox="0 0 360 336" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水比臨界深很多，是很慢的緩流</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="336" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水比臨界深很多，是很慢的緩流</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">底寬 2 m，兩邊每升 1 m 就外擴 2 m</text>
+<path d="M21.0 97.1L339.0 97.1L210.0 196.0L150.0 196.0Z" fill="url(#w)"/>
+<path d="M9.0 87.9L150.0 196.0L210.0 196.0L351.0 87.9" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="21.0" y1="97.1" x2="339.0" y2="97.1" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="90.7" y1="150.6" x2="269.3" y2="150.6" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="180" y="88.1" font-size="14" fill="#7cc6ff" font-weight="400" text-anchor="middle">水面寬 10.6 m</text>
+<text x="180" y="127" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">正常水深 2.15 m</text>
+<text x="180" y="169.552" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">臨界 0.99 m</text>
+<rect x="12.0" y="216.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="241" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈠ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">AR</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2/3</tspan><tspan dy="3.9">​</tspan>＝0.015×10÷0.01＝15 → 試出 2.15</text>
+<text x="24" y="263" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈡ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">3</tspan><tspan dy="3.9">​</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">T</tspan>＝100÷9.81＝10.19 → 試出 0.99</text>
+<text x="24" y="285" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈢ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Z</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan>√<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>＝13.54×√1.278＝15.3</text>
+<text x="24" y="307" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈣ <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">M</tspan>＝4.24：水深多 1%，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Z</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan> 約多 4.2%</text>
+</svg>

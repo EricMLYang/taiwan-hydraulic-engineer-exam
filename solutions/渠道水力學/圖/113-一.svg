@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="896" viewBox="0 0 360 448" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三個流區：先看水面往哪邊走</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="448" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三個流區：先看水面往哪邊走</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">上面是緩坡，下面是陡坡</text>
+<text x="346" y="74" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">比能／斜率／水深</text>
+<rect x="16.0" y="170.0" width="212.0" height="7.0" rx="0" fill="#56637d"/>
+<line x1="16.0" y1="112.0" x2="228.0" y2="112.0" stroke="#8fe3b0" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="16.0" y1="140.0" x2="228.0" y2="140.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="20" y="107" font-size="13.5" fill="#8fe3b0" font-weight="400" text-anchor="start">正常水深</text>
+<text x="20" y="135" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">臨界</text>
+<path d="M100 108C140 104 190 92 222 78" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="96" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">M1</text>
+<text x="272" y="96" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">＋ ＋ ＋</text>
+<path d="M100 116C140 118 190 124 222 136" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="128" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">M2</text>
+<text x="272" y="128" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">－ ＋ －</text>
+<path d="M100 164C140 160 190 154 222 144" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="160" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">M3</text>
+<text x="272" y="160" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">－ － ＋</text>
+<rect x="16.0" y="304.0" width="212.0" height="7.0" rx="0" fill="#56637d"/>
+<line x1="16.0" y1="242.0" x2="228.0" y2="242.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="16.0" y1="272.0" x2="228.0" y2="272.0" stroke="#8fe3b0" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="20" y="237" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">臨界</text>
+<text x="20" y="267" font-size="13.5" fill="#8fe3b0" font-weight="400" text-anchor="start">正常水深</text>
+<path d="M100 238C116 222 160 212 222 210" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="226" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">S1</text>
+<text x="272" y="226" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">＋ ＋ ＋</text>
+<path d="M100 246C116 262 160 267 222 269" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="260" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">S2</text>
+<text x="272" y="260" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">＋ － －</text>
+<path d="M100 298C140 288 180 278 222 276" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="294" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">S3</text>
+<text x="272" y="294" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">－ － ＋</text>
+<rect x="12.0" y="328.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="353" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">沿程比能：比正常水深深 → 增加</text>
+<text x="24" y="375" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">斜率 d<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">E</tspan>/d<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan>：比臨界深 → 正</text>
+<text x="24" y="397" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">水深變化＝兩個相除，正負號照除法</text>
+<text x="24" y="419" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">口訣：1、3 區越流越深，2 區越流越淺</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="776" viewBox="0 0 360 388" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水比臨界還淺，所以是急流</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="388" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水比臨界還淺，所以是急流</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">圓管沒有滿：用圓心角算面積</text>
+<path d="M32.3 170.9A92 92 0 0 0 215.7 170.9Z" fill="url(#w)"/>
+<circle cx="124.0" cy="178.0" r="92" fill="none" stroke="#f4f7fb" stroke-width="5"/>
+<line x1="32.3" y1="170.9" x2="215.7" y2="170.9" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="39.3" y1="142.2" x2="208.7" y2="142.2" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="124" y="134.181" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">臨界 1.04 m</text>
+<text x="124" y="194.885" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">水面 0.81 m</text>
+<text x="124" y="245.467" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">4.0 m³/s</text>
+<text x="238" y="130" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">滿管能過的</text>
+<rect x="238.0" y="138.0" width="100.0" height="14.0" rx="3" fill="#33415c"/>
+<rect x="238.0" y="138.0" width="57.0" height="14.0" rx="3" fill="#7cc6ff"/>
+<text x="238" y="172" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">只需要 57%</text>
+<text x="238" y="216" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">管徑 1.5 m</text>
+<text x="238" y="238" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">流速 4.12 m/s</text>
+<rect x="12.0" y="290.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="315" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">AR</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2/3</tspan><tspan dy="3.9">​</tspan>＝0.52 → 試出水深 0.81 m</text>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">水力深度 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>＝0.9705/1.4955＝0.649 m</text>
+<text x="24" y="359" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan>＝4.12÷√(9.81×0.649)＝1.63，超臨界</text>
+</svg>

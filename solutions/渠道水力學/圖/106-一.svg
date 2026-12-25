@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="772" viewBox="0 0 360 386" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水面，就是水力梯度線</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="386" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水面，就是水力梯度線</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">插一根管子進去，管裡的水剛好跟水面一樣高</text>
+<path d="M16 142C120 150 240 160 344 166V236L16 222Z" fill="url(#w)"/>
+<path d="M16 222L344 236V248H16Z" fill="#56637d"/>
+<path d="M16 142C120 150 240 160 344 166" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 96C120 106 240 118 344 128" fill="none" stroke="#ff9b85" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="24" y="86" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">總能量線</text>
+<text x="338" y="216" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">水面＝水力梯度線</text>
+<path d="M85 116V206M95 116V206" fill="none" stroke="#f4f7fb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="86.0" y="147.4" width="8.0" height="58.6" rx="0" fill="#bfe3ff"/>
+<path d="M215 116V196M225 116V196" fill="none" stroke="#f4f7fb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="216.0" y="158.0" width="8.0" height="38.0" rx="0" fill="#bfe3ff"/>
+<line x1="150.0" y1="129.8" x2="150.0" y2="115.5" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="150.0,109.5 153.1,115.5 146.9,115.5" fill="#ffd166"/>
+<line x1="150.0" y1="129.8" x2="150.0" y2="144.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="150.0,150.0 146.9,144.0 153.1,144.0" fill="#ffd166"/>
+<text x="158" y="134" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-4.1" font-size="11.8">2</tspan><tspan dy="4.1">​</tspan>/2<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">g</tspan></text>
+<rect x="12.0" y="266.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="291" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">能量線＝位置＋壓力＋速度</text>
+<text x="24" y="313" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">梯度線＝位置＋壓力</text>
+<text x="24" y="335" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">能量線只會往下；水面可以升、可以降</text>
+<text x="24" y="357" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">例外：陡坡、水面彎很大、水躍</text>
+</svg>

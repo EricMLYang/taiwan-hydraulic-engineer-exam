@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="868" viewBox="0 0 360 434" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>縮到 5 m 過得去，縮到 4 m 卡住</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="434" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">縮到 5 m 過得去，縮到 4 m 卡住</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">曲線：渠寬越小，過水要付的比能越多</text>
+<line x1="56.0" y1="262.0" x2="336.0" y2="262.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="266.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.6</text>
+<line x1="56.0" y1="228.0" x2="336.0" y2="228.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="232.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0.8</text>
+<line x1="56.0" y1="194.0" x2="336.0" y2="194.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="198.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1</text>
+<line x1="56.0" y1="160.0" x2="336.0" y2="160.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="164.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1.2</text>
+<line x1="56.0" y1="126.0" x2="336.0" y2="126.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="130.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1.4</text>
+<line x1="56.0" y1="92.0" x2="336.0" y2="92.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="96.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1.6</text>
+<line x1="96.0" y1="262.0" x2="96.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="96" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="136.0" y1="262.0" x2="136.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="136" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="176.0" y1="262.0" x2="176.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="176" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="256.0" y1="262.0" x2="256.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="256" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="336.0" y1="262.0" x2="336.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="336" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="56.0" y1="262.0" x2="336.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="56.0" y1="262.0" x2="56.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="336" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">縮減後的寬度（m）</text>
+<text x="52" y="83" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">臨界比能（m）</text>
+<path d="M56.0 98.2L58.0 101.1L60.0 103.9L62.0 106.7L64.0 109.4L66.0 112.0L68.0 114.6L70.0 117.0L72.0 119.5L74.0 121.8L76.0 124.2L78.0 126.4L80.0 128.6L82.0 130.8L84.0 132.9L86.0 134.9L88.0 136.9L90.0 138.9L92.0 140.8L94.0 142.7L96.0 144.6L98.0 146.4L100.0 148.2L102.0 149.9L104.0 151.6L106.0 153.3L108.0 154.9L110.0 156.5L112.0 158.1L114.0 159.6L116.0 161.1L118.0 162.6L120.0 164.1L122.0 165.5L124.0 166.9L126.0 168.3L128.0 169.7L130.0 171.0L132.0 172.3L134.0 173.6L136.0 174.9L138.0 176.2L140.0 177.4L142.0 178.6L144.0 179.8L146.0 181.0L148.0 182.1L150.0 183.2L152.0 184.4L154.0 185.5L156.0 186.6L158.0 187.6L160.0 188.7L162.0 189.7L164.0 190.7L166.0 191.7L168.0 192.7L170.0 193.7L172.0 194.7L174.0 195.6L176.0 196.6L178.0 197.5L180.0 198.4L182.0 199.3L184.0 200.2L186.0 201.0L188.0 201.9L190.0 202.8L192.0 203.6L194.0 204.4L196.0 205.3L198.0 206.1L200.0 206.9L202.0 207.6L204.0 208.4L206.0 209.2L208.0 210.0L210.0 210.7L212.0 211.4L214.0 212.2L216.0 212.9L218.0 213.6L220.0 214.3L222.0 215.0L224.0 215.7L226.0 216.4L228.0 217.1L230.0 217.7L232.0 218.4L234.0 219.1L236.0 219.7L238.0 220.3L240.0 221.0L242.0 221.6L244.0 222.2L246.0 222.8L248.0 223.4L250.0 224.0L252.0 224.6L254.0 225.2L256.0 225.8L258.0 226.3L260.0 226.9L262.0 227.5L264.0 228.0L266.0 228.6L268.0 229.1L270.0 229.7L272.0 230.2L274.0 230.7L276.0 231.2L278.0 231.8L280.0 232.3L282.0 232.8L284.0 233.3L286.0 233.8L288.0 234.3L290.0 234.8L292.0 235.3L294.0 235.7L296.0 236.2L298.0 236.7L300.0 237.2L302.0 237.6L304.0 238.1L306.0 238.5L308.0 239.0L310.0 239.4L312.0 239.9L314.0 240.3L316.0 240.7L318.0 241.2L320.0 241.6L322.0 242.0L324.0 242.4L326.0 242.9L328.0 243.3L330.0 243.7L332.0 244.1L334.0 244.5L336.0 244.9" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="56.0" y1="154.0" x2="336.0" y2="154.0" stroke="#ff9b85" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="334" y="145.982" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="end">上游手上有 1.235</text>
+<circle cx="136.0" cy="174.9" r="7" fill="#8fe3b0"/>
+<circle cx="96.0" cy="144.6" r="7" fill="#ffd166"/>
+<text x="146" y="176.909" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="start">5 m：要 1.112，夠</text>
+<text x="108" y="122.6" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">4 m：要 1.291，不夠</text>
+<circle cx="106.8" cy="154.0" r="4" fill="#f4f7fb"/>
+<rect x="12.0" y="314.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="339" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">5 m：縮減段 1.051 m，上游不變 1.20 m</text>
+<text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">4 m：縮減段臨界 0.861 m</text>
+<text x="24" y="383" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">　　 上游堆高到 1.259 m（多 0.059）</text>
+<text x="24" y="405" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">剛好不卡的寬度是 4.27 m（白點）</text>
+</svg>

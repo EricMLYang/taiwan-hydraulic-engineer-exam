@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="812" viewBox="0 0 360 406" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>上游推的力，分給三個地方</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="406" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">上游推的力，分給三個地方</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">閘門、下游的水壓、讓水加速</text>
+<path d="M16 95.2H148V174.4C160 181.0 170 184.3 196 184.3H344V214H16Z" fill="url(#w)"/>
+<path d="M16 95.2H148" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 174.4C164 181.0 174 184.3 196 184.3H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="148.0" y="78.7" width="9.0" height="95.7" rx="2" fill="#f4f7fb"/>
+<rect x="16.0" y="214.0" width="328.0" height="8.0" rx="0" fill="#56637d"/>
+<line x1="60.0" y1="156.1" x2="60.0" y2="104.2" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="60.0,98.2 63.1,104.2 56.9,104.2" fill="#f4f7fb"/>
+<line x1="60.0" y1="156.1" x2="60.0" y2="208.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="60.0,214.0 56.9,208.0 63.1,208.0" fill="#f4f7fb"/>
+<text x="69" y="148" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">3.6 m</text>
+<text x="230" y="175.3" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">0.75×1.2＝0.9 m</text>
+<line x1="210.0" y1="200.1" x2="266.0" y2="200.1" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="276.0,200.1 266.0,205.3 266.0,194.9" fill="#f4f7fb"/>
+<text x="284" y="205.14" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">7.5 m/s</text>
+<line x1="157.0" y1="128.2" x2="196.0" y2="128.2" stroke="#ffd166" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="208.0,128.2 196.0,134.4 196.0,122.0" fill="#ffd166"/>
+<text x="214" y="133.2" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">推閘門 85.8</text>
+<rect x="24.0" y="250.0" width="185.7" height="28.0" rx="3" fill="#7cc6ff"/>
+<text x="117.601" y="269" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">加速 152.6</text>
+<rect x="211.2" y="250.0" width="103.8" height="28.0" rx="3" fill="#ffd166"/>
+<text x="263.853" y="269" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">閘門 85.8</text>
+<rect x="316.5" y="250.0" width="18.0" height="28.0" rx="3" fill="#b4bfcd"/>
+<text x="24" y="244" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">上游水壓 254.3 kN</text>
+<text x="336" y="296" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">下游水壓 15.9</text>
+<rect x="12.0" y="308.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="333" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">流量用能量：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">q</tspan>＝3.6×0.9×√(19.62/4.5)＝6.77</text>
+<text x="24" y="355" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan>＝6.765×4＝27.1 m³/s</text>
+<text x="24" y="377" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">力用動量：254.3－15.9－152.6＝85.8 kN</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="732" viewBox="0 0 360 366" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>臨界流：波往上游游不動</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="366" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">臨界流：波往上游游不動</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水流的速度，剛好等於波的速度</text>
+<rect x="16.0" y="152.0" width="328.0" height="70.0" rx="0" fill="url(#w)"/>
+<path d="M16 152H150C162 152 168 134 178 134S190 152 202 152H214C226 152 232 134 242 134S256 152 268 152H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16.0" y="222.0" width="328.0" height="8.0" rx="0" fill="#56637d"/>
+<line x1="40.0" y1="190.0" x2="98.0" y2="190.0" stroke="#f4f7fb" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="110.0,190.0 98.0,196.2 98.0,183.8" fill="#f4f7fb"/>
+<text x="28" y="176" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">水流 2.83 m/s</text>
+<line x1="242.0" y1="120.0" x2="311.0" y2="120.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="322.0,120.0 311.0,125.7 311.0,114.3" fill="#ffd166"/>
+<text x="340" y="104" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">往下游 5.65 m/s</text>
+<circle cx="178.0" cy="134.0" r="5" fill="#ff9b85"/>
+<text x="20" y="120" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">往上游：0，停在原地</text>
+<rect x="12.0" y="246.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="271" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">臨界 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan>＝√(9.81×0.814)＝2.83 m/s</text>
+<text x="24" y="293" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">均勻流 → 曼寧反求 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">n</tspan>＝0.0114，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">f</tspan>＝0.0113</text>
+<text x="24" y="315" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">往下游＝2.83＋2.83，往上游＝2.83－2.83</text>
+<text x="24" y="337" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">上游不會知道下游發生了什麼事</text>
+</svg>

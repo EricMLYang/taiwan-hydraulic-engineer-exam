@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="752" viewBox="0 0 360 376" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水躍：水深變 4 倍，能量少掉一截</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="376" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水躍：水深變 4 倍，能量少掉一截</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩個水深都知道，就能反推流速和流量</text>
+<path d="M16 209.5H120C141.0 202.8 144.5 152.1 169.0 145.4S190 142.0 198 142.0H344V232H16Z" fill="url(#w)"/>
+<path d="M16 209.5H120C141.0 202.8 144.5 152.1 169.0 145.4S190 142.0 198 142.0H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16.0" y="232.0" width="328.0" height="8.0" rx="0" fill="#56637d"/>
+<path d="M144.4 167.7A12.0 8.4 0 1 1 163.6 174.8" fill="none" stroke="#dff1ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="16.0" y1="97.0" x2="120.0" y2="97.0" stroke="#ff9b85" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M120 97.0C150 97.0 170 134.9 200 134.9H344" fill="none" stroke="#ff9b85" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="24" y="88" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">能量線 0.90 m</text>
+<line x1="250.0" y1="116.0" x2="250.0" y2="103.0" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,97.0 253.1,103.0 246.9,103.0" fill="#ff9b85"/>
+<line x1="250.0" y1="116.0" x2="250.0" y2="128.9" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,134.9 246.9,128.9 253.1,128.9" fill="#ff9b85"/>
+<line x1="150.0" y1="97.0" x2="262.0" y2="97.0" stroke="#ff9b85" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="260" y="121.5" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">少 0.253 m</text>
+<text x="30" y="199.5" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">0.15 m</text>
+<line x1="30.0" y1="221.5" x2="94.0" y2="221.5" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="104.0,221.5 94.0,226.7 94.0,216.3" fill="#f4f7fb"/>
+<line x1="290.0" y1="188.5" x2="290.0" y2="151.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="290.0,145.0 293.1,151.0 286.9,151.0" fill="#f4f7fb"/>
+<line x1="290.0" y1="188.5" x2="290.0" y2="226.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="290.0,232.0 286.9,226.0 293.1,226.0" fill="#f4f7fb"/>
+<text x="280" y="187" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="end">0.60 m</text>
+<rect x="12.0" y="256.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="281" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">水深比 4 → √(1＋8<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan>)＝2×4＋1＝9</text>
+<text x="24" y="303" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＝√10＝3.16，流速 3.84 m/s</text>
+<text x="24" y="325" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan>＝3.836×1.0×0.15＝0.575 m³/s</text>
+<text x="24" y="347" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">躍後 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>＝0.395，變成緩流</text>
+</svg>

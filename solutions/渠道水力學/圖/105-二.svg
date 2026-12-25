@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="812" viewBox="0 0 360 406" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>堰擋出來的水面，幾乎是平的</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="406" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">堰擋出來的水面，幾乎是平的</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">渠底往上游慢慢升高，水就慢慢變淺</text>
+<path d="M300.0 129.7L253.3 129.5L209.4 129.1L164.0 128.2L131.3 126.9L102.6 124.6L75.6 120.7L44.8 113.4L16.0 104.9L16.0 144.0L300.0 232.0Z" fill="url(#w)"/>
+<path d="M16.0 144.0L300.0 232.0L344.0 238.6L344.0 247.6L300.0 241.0L16.0 153.0Z" fill="#56637d"/>
+<path d="M300.0 129.7L253.3 129.5L209.4 129.1L164.0 128.2L131.3 126.9L102.6 124.6L75.6 120.7L44.8 113.4L16.0 104.9" fill="none" stroke="#7cc6ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.0" y="177.0" width="10.0" height="57.0" rx="1" fill="#f4f7fb"/>
+<path d="M300 129.7C312 139.6 322 179.2 330 236.4" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="16.0" y1="104.9" x2="300.0" y2="192.9" stroke="#8fe3b0" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="24" y="93.12" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="start">正常水深 0.89 m</text>
+<text x="294" y="120.7" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">堰前 2.33 m</text>
+<text x="338" y="96" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="end">堰高 1.25 m</text>
+<line x1="172.2" y1="254.0" x2="50.4" y2="254.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="44.4,254.0 50.4,250.9 50.4,257.1" fill="#b4bfcd"/>
+<line x1="172.2" y1="254.0" x2="294.0" y2="254.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="300.0,254.0 294.0,257.1 294.0,250.9" fill="#b4bfcd"/>
+<text x="172" y="272" font-size="15" fill="#ffd166" font-weight="800" text-anchor="middle">約 1.8 km</text>
+<rect x="12.0" y="286.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="311" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">堰頂臨界：0.742，要付的比能 1.112 m</text>
+<text x="24" y="333" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">堰前比能＝1.25＋1.112 → 水深 2.33 m</text>
+<text x="24" y="355" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">往上游一段一段算 → 約 1.8 km</text>
+<text x="24" y="377" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">水深降到 1.01 倍正常水深，就當作到了</text>
+</svg>

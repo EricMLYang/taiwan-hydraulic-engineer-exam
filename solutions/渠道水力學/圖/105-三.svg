@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>閘門一關，水牆往上游跑</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">閘門一關，水牆往上游跑</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">跟著水牆跑，它就變成不動的水躍</text>
+<text x="20" y="82" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">站在岸上看</text>
+<path d="M16 118.0H180C188 118.0 188 101.8 198 101.8H326V186H16Z" fill="url(#w)"/>
+<path d="M16 118.0H180C188 118.0 188 101.8 198 101.8H326" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16.0" y="186.0" width="310.0" height="8.0" rx="0" fill="#56637d"/>
+<rect x="326.0" y="87.4" width="9.0" height="98.6" rx="2" fill="#f4f7fb"/>
+<line x1="182.0" y1="87.4" x2="138.0" y2="87.4" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="126.0,87.4 138.0,81.2 138.0,93.6" fill="#ff9b85"/>
+<text x="196" y="92.4" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">水牆 4.21 m/s</text>
+<line x1="40.0" y1="152.0" x2="74.0" y2="152.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="84.0,152.0 74.0,157.2 74.0,146.8" fill="#f4f7fb"/>
+<text x="40" y="174" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">1 m/s</text>
+<text x="118" y="155.4" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="start">2 m</text>
+<text x="236" y="141.8" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">停住：0</text>
+<text x="236" y="165.6" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="start">2.475 m</text>
+<text x="20" y="224" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">跟著水牆一起跑</text>
+<path d="M16 254.0H180C188 254.0 188 237.8 198 237.8H344V322H16Z" fill="url(#w)"/>
+<path d="M16 254.0H180C188 254.0 188 237.8 198 237.8H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16.0" y="322.0" width="328.0" height="8.0" rx="0" fill="#56637d"/>
+<line x1="40.0" y1="288.0" x2="119.0" y2="288.0" stroke="#f4f7fb" stroke-width="3.8" stroke-linecap="round"/>
+<polygon points="130.0,288.0 119.0,293.7 119.0,282.3" fill="#f4f7fb"/>
+<text x="40" y="310" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">1＋4.21＝5.21</text>
+<line x1="224.0" y1="288.0" x2="285.0" y2="288.0" stroke="#f4f7fb" stroke-width="3.8" stroke-linecap="round"/>
+<polygon points="296.0,288.0 285.0,293.7 285.0,282.3" fill="#f4f7fb"/>
+<text x="224" y="310" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">4.21</text>
+<rect x="12.0" y="342.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="367" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">連續：5.21×2＝4.21×2.475</text>
+<text x="24" y="389" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">動量：兩邊比力一樣大</text>
+<text x="24" y="411" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">試 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>，兩條式子的波速要相等 → 4.21</text>
+</svg>

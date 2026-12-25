@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="868" viewBox="0 0 360 434" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>上游水深用試的，試到兩邊相等</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="434" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">上游水深用試的，試到兩邊相等</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">距離知道，水深不知道</text>
+<path d="M19.7 94.8L168.3 94.8L113.5 172.0L74.5 172.0Z" fill="url(#w)"/>
+<path d="M11.9 83.8L74.5 172.0L113.5 172.0L176.1 83.8" fill="none" stroke="#f4f7fb" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="94" y="132" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="middle">上游 7.02 m</text>
+<text x="94" y="192" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">底寬 15 m</text>
+<path d="M222.6 95.0L321.4 95.0L285.0 172.0L259.0 172.0Z" fill="url(#w)"/>
+<path d="M217.4 84.0L259.0 172.0L285.0 172.0L326.6 84.0" fill="none" stroke="#f4f7fb" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272" y="132" font-size="14.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">下游 7 m</text>
+<text x="272" y="192" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">底寬 10 m</text>
+<line x1="168.0" y1="140.0" x2="188.0" y2="140.0" stroke="#b4bfcd" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="196.0,140.0 188.0,144.2 188.0,135.8" fill="#b4bfcd"/>
+<text x="20" y="230" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">上游</text>
+<rect x="60.0" y="212.0" width="3.6" height="26.0" rx="1" fill="#8fe3b0"/>
+<rect x="65.0" y="212.0" width="271.8" height="26.0" rx="1" fill="#ffd166"/>
+<text x="201.599" y="230.5" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">水深 7.019</text>
+<rect x="338.2" y="212.0" width="3.6" height="26.0" rx="1" fill="#ff9b85"/>
+<text x="20" y="266" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">下游</text>
+<rect x="60.0" y="248.0" width="271.1" height="26.0" rx="1" fill="#7cc6ff"/>
+<text x="196.229" y="266.5" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">水深 7.000</text>
+<rect x="332.5" y="248.0" width="3.6" height="26.0" rx="1" fill="#ff9b85"/>
+<rect x="337.5" y="248.0" width="3.6" height="26.0" rx="1" fill="#b4bfcd"/>
+<text x="20" y="300" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">細條：渠底落差 0.04、流速水頭、摩擦 0.019</text>
+<rect x="12.0" y="314.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="339" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">上游：0.04＋<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＋流速水頭</text>
+<text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">下游：7.072＋100 m 的摩擦損失</text>
+<text x="24" y="383" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">試 7.02 → 左 7.0918，右 7.0911，差不多</text>
+<text x="24" y="405" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>＝7.02 m</text>
+</svg>

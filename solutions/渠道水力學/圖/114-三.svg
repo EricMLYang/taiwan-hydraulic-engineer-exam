@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="868" viewBox="0 0 360 434" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三塊快慢差很多，動能要補回來</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="434" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三塊快慢差很多，動能要補回來</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">數字是每一塊的流速（m/s）</text>
+<path d="M26.0 96.0L117.0 96.0L117.0 126.0L26.0 126.0Z" fill="#2c6e5a"/>
+<path d="M117.0 96.0L235.3 96.0L235.3 126.0L198.9 186.0L153.4 186.0L117.0 126.0Z" fill="#2f6bb3"/>
+<path d="M235.3 96.0L335.4 96.0L326.3 126.0L235.3 126.0Z" fill="#2c6e5a"/>
+<path d="M26.0 84.0L26.0 126.0L117.0 126.0L153.4 186.0L198.9 186.0L235.3 126.0L326.3 126.0L339.0 84.0" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="117.0" y1="96.0" x2="117.0" y2="126.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="235.3" y1="96.0" x2="235.3" y2="126.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="71.5" y="117" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.67</text>
+<text x="176.15" y="150" font-size="18" fill="#f4f7fb" font-weight="800" text-anchor="middle">1.89</text>
+<text x="280.8" y="117" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.53</text>
+<text x="20" y="239" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">流量</text>
+<rect x="66.0" y="222.0" width="223.7" height="25.0" rx="2" fill="#7cc6ff"/>
+<rect x="291.2" y="222.0" width="46.8" height="25.0" rx="2" fill="#8fe3b0"/>
+<text x="178.608" y="239.5" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">主槽 83%</text>
+<text x="20" y="283" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">動能</text>
+<rect x="66.0" y="266.0" width="264.8" height="25.0" rx="2" fill="#ffd166"/>
+<rect x="332.3" y="266.0" width="5.7" height="25.0" rx="2" fill="#8fe3b0"/>
+<text x="199.144" y="283.5" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">主槽 98%</text>
+<text x="338" y="322" font-size="13.5" fill="#8fe3b0" font-weight="400" text-anchor="end">綠色是兩邊灘地</text>
+<rect x="12.0" y="336.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan>＝58.67＋6.70＋5.52＝70.9 m³/s</text>
+<text x="24" y="383" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">平均流速 1.38 m/s，拿它算動能會算少</text>
+<text x="24" y="405" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">α</tspan>＝214.7÷134.3＝1.60</text>
+</svg>

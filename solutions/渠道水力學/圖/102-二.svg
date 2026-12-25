@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="744" viewBox="0 0 360 372" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>總水頭少 1.89 m，都消在階梯上</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="372" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">總水頭少 1.89 m，都消在階梯上</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩邊都要從同一個高度量起</text>
+<path d="M16 103.0H86C130 105.1 150 161.8 185 189.1S230 208.0 260 208.0H344V250H215L344 250.0L215 250.0L215 234.2L180 234.2L180 218.5L145 218.5L145 202.8L110 202.8L110 187.0L16 187.0Z" fill="url(#w)"/>
+<path d="M16.0 187.0L110.0 187.0L110.0 202.8L145.0 202.8L145.0 218.5L180.0 218.5L180.0 234.2L215.0 234.2L215.0 250.0L344.0 250.0L344.0 260.0L16.0 260.0Z" fill="#56637d"/>
+<path d="M16 103.0H86C130 105.1 150 161.8 185 189.1S230 208.0 260 208.0H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 94.4H96C150 94.6 200 173.8 250 173.8H344" fill="none" stroke="#ff9b85" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="24" y="86.432" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">總水頭 3.70 m</text>
+<text x="338" y="165.77" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="end">1.82 m</text>
+<line x1="60.0" y1="146.5" x2="60.0" y2="112.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="60.0,106.0 63.1,112.0 56.9,112.0" fill="#f4f7fb"/>
+<line x1="60.0" y1="146.5" x2="60.0" y2="181.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="60.0,187.0 56.9,181.0 63.1,181.0" fill="#f4f7fb"/>
+<text x="69" y="149.2" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">2 m</text>
+<line x1="300.0" y1="230.5" x2="300.0" y2="217.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="300.0,211.0 303.1,217.0 296.9,217.0" fill="#f4f7fb"/>
+<line x1="300.0" y1="230.5" x2="300.0" y2="244.0" stroke="#f4f7fb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="300.0,250.0 296.9,244.0 303.1,244.0" fill="#f4f7fb"/>
+<text x="290" y="232.36" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="end">1 m</text>
+<text x="62" y="223.96" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">高 1.5 m</text>
+<rect x="12.0" y="274.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="299" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 3.704－1.815＝1.89 m</text>
+<text x="24" y="321" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">㈡ 19.62－4.91－8.0＝6.72 kN（每公尺寬）</text>
+<text x="24" y="343" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">×河寬 50 m＝336 kN，把固床工往下游推</text>
+</svg>

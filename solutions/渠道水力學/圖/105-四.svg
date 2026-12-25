@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="696" viewBox="0 0 360 348" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>上面直、下面尖，拆成兩塊算</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="348" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">上面直、下面尖，拆成兩塊算</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水面在尖端以上 1 m</text>
+<path d="M27.2 104.0L180.8 104.0L180.8 155.2L27.2 155.2Z" fill="#2f8fd0"/>
+<path d="M27.2 155.2L180.8 155.2L104.0 232.0Z" fill="#2f6bb3"/>
+<path d="M27.2 88.6L27.2 155.2L104.0 232.0L180.8 155.2L180.8 88.6" fill="none" stroke="#f4f7fb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="104" y="134.6" font-size="15.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">0.48 m²</text>
+<text x="104" y="183.24" font-size="15.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">0.36 m²</text>
+<line x1="196.0" y1="129.6" x2="196.0" y2="110.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="196.0,104.0 199.1,110.0 192.9,110.0" fill="#b4bfcd"/>
+<line x1="196.0" y1="129.6" x2="196.0" y2="149.2" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="196.0,155.2 192.9,149.2 199.1,149.2" fill="#b4bfcd"/>
+<text x="205" y="134.6" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">0.4 m</text>
+<line x1="196.0" y1="193.6" x2="196.0" y2="161.2" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="196.0,155.2 199.1,161.2 192.9,161.2" fill="#b4bfcd"/>
+<line x1="196.0" y1="193.6" x2="196.0" y2="226.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="196.0,232.0 192.9,226.0 199.1,226.0" fill="#b4bfcd"/>
+<text x="205" y="198.6" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">0.6 m</text>
+<text x="104" y="92" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">寬 1.2 m</text>
+<text x="312" y="130" font-size="14" fill="#ffd166" font-weight="400" text-anchor="middle">水流</text>
+<text x="312" y="151" font-size="15.5" fill="#ffd166" font-weight="800" text-anchor="middle">3.11 m/s</text>
+<text x="312" y="186" font-size="14" fill="#7cc6ff" font-weight="400" text-anchor="middle">波速</text>
+<text x="312" y="207" font-size="15.5" fill="#7cc6ff" font-weight="800" text-anchor="middle">2.62 m/s</text>
+<rect x="12.0" y="250.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="275" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">A</tspan>＝0.84 m²，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan>＝2.50 m，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan>＝0.336 m</text>
+<text x="24" y="297" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>＝0.84÷1.2＝0.70 m</text>
+<text x="24" y="319" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">Fr</tspan>＝3.11÷2.62＝1.19，超臨界流</text>
+</svg>

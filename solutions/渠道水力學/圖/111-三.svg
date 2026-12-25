@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="908" viewBox="0 0 360 454" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>下游水有沒有淹到閘門口？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="454" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">下游水有沒有淹到閘門口？</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">同樣上游 8 m、下游 4 m，開度不同</text>
+<path d="M16 92.8H120V176H16Z" fill="url(#w)"/>
+<line x1="16.0" y1="92.8" x2="120.0" y2="92.8" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M127 141.7C150 141.7 190 134.4 230 134.4H344V176H120V165.6H127Z" fill="url(#w)"/>
+<path d="M127 141.7C150 141.7 190 134.4 230 134.4H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="120.0" y="80.3" width="7.0" height="85.3" rx="1.5" fill="#f4f7fb"/>
+<rect x="16.0" y="176.0" width="328.0" height="7.0" rx="0" fill="#56637d"/>
+<text x="66" y="138.56" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">8 m</text>
+<text x="300" y="161.44" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">4 m</text>
+<text x="138" y="91.76" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">開 1 m：淹住了（潛流）</text>
+<text x="338" y="117.76" font-size="15" fill="#7cc6ff" font-weight="800" text-anchor="end">63.9 m³/s</text>
+<line x1="134.0" y1="170.8" x2="156.0" y2="170.8" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="164.0,170.8 156.0,175.0 156.0,166.6" fill="#f4f7fb"/>
+<path d="M16 228.8H120V312H16Z" fill="url(#w)"/>
+<line x1="16.0" y1="228.8" x2="120.0" y2="228.8" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M127 292.2C140 298.5 150 299.5 170 299.5C190 297.4 200 273.5 226 271.4S250 270.4 262 270.4H344V312H120V291.2H127Z" fill="url(#w)"/>
+<path d="M127 292.2C140 298.5 150 299.5 170 299.5C190 297.4 200 273.5 226 271.4S250 270.4 262 270.4H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="120.0" y="216.3" width="7.0" height="74.9" rx="1.5" fill="#f4f7fb"/>
+<rect x="16.0" y="312.0" width="328.0" height="7.0" rx="0" fill="#56637d"/>
+<text x="66" y="274.56" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">8 m</text>
+<text x="300" y="297.44" font-size="15" fill="#f4f7fb" font-weight="800" text-anchor="middle">4 m</text>
+<text x="138" y="227.76" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">開 2 m：沒淹住（自由流）</text>
+<text x="338" y="253.76" font-size="15" fill="#ffd166" font-weight="800" text-anchor="end">137.8 m³/s</text>
+<line x1="134.0" y1="306.8" x2="156.0" y2="306.8" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="164.0,306.8 156.0,311.0 156.0,302.6" fill="#f4f7fb"/>
+<rect x="12.0" y="334.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">C</tspan>×開度×寬×√(2×9.81×8)</text>
+<text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">開 1 m：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">C</tspan>＝0.51；開 2 m：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">C</tspan>＝0.55</text>
+<text x="24" y="403" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">變積流：流量沿路變（側堰、側槽）</text>
+<text x="24" y="425" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">變量流：流量隨時間變（洪水、湧浪）</text>
+</svg>

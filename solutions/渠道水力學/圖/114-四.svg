@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="700" viewBox="0 0 360 350" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>多放的水，變成往下游走的水牆</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="350" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">多放的水，變成往下游走的水牆</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水牆每秒多佔的地方，就是多放的流量</text>
+<path d="M16 91.0H186C194 91.0 194 126.0 204 126.0H344V206H16Z" fill="url(#w)"/>
+<path d="M16 91.0H186C194 91.0 194 126.0 204 126.0H344" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16.0" y="206.0" width="328.0" height="8.0" rx="0" fill="#56637d"/>
+<rect x="204.0" y="91.0" width="84.0" height="35.0" rx="0" fill="#ffd166" opacity="0.35"/>
+<line x1="204.0" y1="91.0" x2="288.0" y2="91.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="288.0" y1="91.0" x2="288.0" y2="126.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="246" y="112.8" font-size="13.5" fill="#ffd166" font-weight="700" text-anchor="middle">每秒新增</text>
+<line x1="206.0" y1="78.0" x2="278.0" y2="78.0" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="290.0,78.0 278.0,84.2 278.0,71.8" fill="#ff9b85"/>
+<text x="200" y="83" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="end">水牆 6.86 m/s</text>
+<line x1="36.0" y1="146.0" x2="89.0" y2="146.0" stroke="#f4f7fb" stroke-width="3.8" stroke-linecap="round"/>
+<polygon points="100.0,146.0 89.0,151.7 89.0,140.3" fill="#f4f7fb"/>
+<text x="36" y="166" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">2.78 m/s</text>
+<text x="36" y="190" font-size="14.5" fill="#ffd166" font-weight="800" text-anchor="start">深 2.87 m</text>
+<line x1="262.0" y1="154.0" x2="281.0" y2="154.0" stroke="#f4f7fb" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="290.0,154.0 281.0,158.7 281.0,149.3" fill="#f4f7fb"/>
+<text x="298" y="159" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">1 m/s</text>
+<text x="262" y="190" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">深 2 m</text>
+<rect x="12.0" y="230.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="255" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">多放的水：8－2＝6 m²/s（每公尺寬）</text>
+<text x="24" y="277" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">連續：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">w</tspan><tspan dy="-3.9">​</tspan>×(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>－2)＝6</text>
+<text x="24" y="299" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">動量：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">w</tspan><tspan dy="-3.9">​</tspan>－1＝√[<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">g</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif"> </tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>(2＋<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">y</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan>)/4]</text>
+<text x="24" y="321" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">兩條一起試 → 2.87 m、6.86 m/s</text>
+</svg>
