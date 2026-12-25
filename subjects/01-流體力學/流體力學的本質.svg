@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1996" viewBox="0 0 360 998" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>流體力學的本質：水不動直直壓、水流動對三本帳、太亂做小模型</title>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="998" fill="#10151f"/>
+<text x="180" y="40" font-size="27" fill="#f4f7fb" font-weight="800" text-anchor="middle">流體力學的本質</text>
+<text x="180" y="65" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水用多大的力推、跑多快、耗掉多少力氣</text>
+<rect x="10" y="82" width="340" height="226" rx="14" fill="#182234" stroke="#2f3f5c" stroke-width="1"/>
+<circle cx="32" cy="107" r="12" fill="#ffd166"/>
+<text x="32" y="112.5" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<text x="52" y="113" font-size="18" fill="#f4f7fb" font-weight="700" text-anchor="start">水不動：直直壓</text>
+<rect x="26" y="144" width="164" height="116" fill="url(#w)"/>
+<line x1="26.0" y1="144.0" x2="190.0" y2="144.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M190 132H206L238 260H190Z" fill="#3a4760" stroke="#f4f7fb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="20.0" y1="260.0" x2="250.0" y2="260.0" stroke="#b4bfcd" stroke-width="2" stroke-linecap="round"/>
+<path d="M190 144L90.2 260" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<line x1="171.1" y1="166.0" x2="181.0" y2="166.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="188.0,166.0 180.3,161.8 180.3,170.2" fill="#ffd166"/>
+<line x1="152.2" y1="188.0" x2="181.0" y2="188.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="188.0,188.0 180.3,183.8 180.3,192.2" fill="#ffd166"/>
+<line x1="133.2" y1="210.0" x2="181.0" y2="210.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="188.0,210.0 180.3,205.8 180.3,214.2" fill="#ffd166"/>
+<line x1="114.3" y1="232.0" x2="181.0" y2="232.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="188.0,232.0 180.3,227.8 180.3,236.2" fill="#ffd166"/>
+<line x1="95.4" y1="254.0" x2="181.0" y2="254.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="188.0,254.0 180.3,249.8 180.3,258.2" fill="#ffd166"/>
+<path d="M46 132h14l-7 10z" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="296" y="178" font-size="25" fill="#f4f7fb" font-weight="400" text-anchor="middle" font-family="Cambria Math,STIX Two Text,Times New Roman,serif"><tspan font-style="italic">p</tspan> = <tspan font-style="italic">γh</tspan></text>
+<text x="296" y="206" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓力＝</text>
+<text x="296" y="226" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">單位重 × 深度</text>
+<text x="26" y="292" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">越深越重，方向永遠垂直牆面</text>
+<rect x="260.8" y="276" width="79.2" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
+<text x="300.4" y="292" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 1、2</text>
+<rect x="10" y="320" width="340" height="438" rx="14" fill="#182234" stroke="#2f3f5c" stroke-width="1"/>
+<circle cx="32" cy="345" r="12" fill="#ffd166"/>
+<text x="32" y="350.5" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<text x="52" y="351" font-size="18" fill="#f4f7fb" font-weight="700" text-anchor="start">水流動：在路口對三本帳</text>
+<text x="26" y="382" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="start">畫一個框，只盯進來和出去，不追每一滴水</text>
+<rect x="24" y="400" width="136" height="100" rx="8" fill="none" stroke="#ff9f5a" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M14 420H62C84 420 88 435 108 435H164V465H108C88 465 84 480 62 480H14Z" fill="#1f6fae" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M14 420H62C84 420 88 435 108 435H164M14 480H62C84 480 88 465 108 465H164" fill="none" stroke="#f4f7fb" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="30.0" y1="433.0" x2="45.0" y2="433.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="52.0,433.0 44.3,428.8 44.3,437.2" fill="#ff8fa3"/>
+<line x1="30.0" y1="450.0" x2="45.0" y2="450.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="52.0,450.0 44.3,445.8 44.3,454.2" fill="#ff8fa3"/>
+<line x1="30.0" y1="467.0" x2="45.0" y2="467.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="52.0,467.0 44.3,462.8 44.3,471.2" fill="#ff8fa3"/>
+<line x1="106.0" y1="444.0" x2="143.0" y2="444.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="150.0,444.0 142.3,439.8 142.3,448.2" fill="#ff8fa3"/>
+<line x1="106.0" y1="456.0" x2="143.0" y2="456.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="150.0,456.0 142.3,451.8 142.3,460.2" fill="#ff8fa3"/>
+<text x="182" y="417" font-size="17" fill="#ffd166" font-weight="700" text-anchor="start">水量帳</text>
+<text x="182" y="441" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">進多少＝出多少</text>
+<text x="182" y="461" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">管子變細，水就變快</text>
+<rect x="281.2" y="401" width="58.8" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
+<text x="310.6" y="417" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 3</text>
+<text x="182" y="488" font-size="17" fill="#f4f7fb" font-weight="400" text-anchor="start" font-family="Cambria Math,STIX Two Text,Times New Roman,serif"><tspan font-style="italic">A</tspan>₁<tspan font-style="italic">V</tspan>₁ = <tspan font-style="italic">A</tspan>₂<tspan font-style="italic">V</tspan>₂</text>
+<rect x="24" y="518" width="136" height="100" rx="8" fill="none" stroke="#ff9f5a" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M14 570H64Q78 570 78 556V510H112V570Q112 604 78 604H14Z" fill="#1f6fae" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M14 570H64Q78 570 78 556V510M112 510V570Q112 604 78 604H14" fill="none" stroke="#f4f7fb" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="30.0" y1="587.0" x2="55.0" y2="587.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="62.0,587.0 54.3,582.8 54.3,591.2" fill="#ff8fa3"/>
+<line x1="95.0" y1="560.0" x2="95.0" y2="535.0" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="95.0,528.0 90.8,535.7 99.2,535.7" fill="#ff8fa3"/>
+<line x1="104.0" y1="596.0" x2="120.7" y2="607.8" stroke="#ffd166" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="128.0,613.0 123.1,602.9 116.8,611.7" fill="#ffd166"/>
+<text x="119" y="584" font-size="13" fill="#ffd166" font-weight="600" text-anchor="start">水推管</text>
+<text x="182" y="535" font-size="17" fill="#ffd166" font-weight="700" text-anchor="start">推力帳</text>
+<text x="182" y="559" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">水變快或轉彎，</text>
+<text x="182" y="579" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">就是有人在推它</text>
+<rect x="260.8" y="519" width="79.2" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
+<text x="300.4" y="535" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 4、7</text>
+<text x="182" y="606" font-size="17" fill="#f4f7fb" font-weight="400" text-anchor="start" font-family="Cambria Math,STIX Two Text,Times New Roman,serif"><tspan font-style="italic">F</tspan> = <tspan font-style="italic">ρQ</tspan>(<tspan font-style="italic">V</tspan><tspan font-size="13" dy="3">出</tspan><tspan dy="-3"> − </tspan><tspan font-style="italic">V</tspan><tspan font-size="13" dy="3">進</tspan><tspan dy="-3">)</tspan></text>
+<rect x="24" y="636" width="136" height="100" rx="8" fill="none" stroke="#ff9f5a" stroke-width="1.8" stroke-dasharray="6 5"/>
+<rect x="38" y="690" width="30" height="26" rx="0" fill="#52b788" stroke="#182234" stroke-width="1.2"/>
+<text x="53" y="708.0" font-size="13" fill="#10151f" font-weight="700" text-anchor="middle">高</text>
+<rect x="38" y="654" width="30" height="36" rx="0" fill="#ffd166" stroke="#182234" stroke-width="1.2"/>
+<text x="53" y="677.0" font-size="13" fill="#10151f" font-weight="700" text-anchor="middle">壓</text>
+<rect x="38" y="644" width="30" height="10" rx="0" fill="#ff8fa3" stroke="#182234" stroke-width="1.2"/>
+<rect x="90" y="690" width="30" height="26" rx="0" fill="#52b788" stroke="#182234" stroke-width="1.2"/>
+<text x="105" y="708.0" font-size="13" fill="#10151f" font-weight="700" text-anchor="middle">高</text>
+<rect x="90" y="678" width="30" height="12" rx="0" fill="#ffd166" stroke="#182234" stroke-width="1.2"/>
+<rect x="90" y="654" width="30" height="24" rx="0" fill="#ff8fa3" stroke="#182234" stroke-width="1.2"/>
+<text x="105" y="671.0" font-size="13" fill="#10151f" font-weight="700" text-anchor="middle">速</text>
+<rect x="90" y="644" width="30" height="10" rx="0" fill="#8a97a8" stroke="#182234" stroke-width="1.2"/>
+<line x1="30.0" y1="644.0" x2="150.0" y2="644.0" stroke="#f4f7fb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="30.0" y1="716.0" x2="150.0" y2="716.0" stroke="#b4bfcd" stroke-width="2" stroke-linecap="round"/>
+<text x="53" y="731" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">進</text>
+<text x="105" y="731" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">出</text>
+<text x="124" y="657" font-size="13" fill="#c3ccd8" font-weight="600" text-anchor="start">摩擦</text>
+<text x="182" y="653" font-size="17" fill="#ffd166" font-weight="700" text-anchor="start">體力帳</text>
+<text x="182" y="677" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">高度、壓力、速度</text>
+<text x="182" y="697" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">互相換，摩擦要扣掉</text>
+<rect x="260.8" y="637" width="79.2" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
+<text x="300.4" y="653" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 3、5</text>
+<text x="182" y="724" font-size="17" fill="#f4f7fb" font-weight="400" text-anchor="start" font-family="Cambria Math,STIX Two Text,Times New Roman,serif"><tspan font-style="italic">z</tspan> + <tspan font-style="italic">p</tspan>/<tspan font-style="italic">γ</tspan> + <tspan font-style="italic">V</tspan>²/2<tspan font-style="italic">g</tspan></text>
+<rect x="10" y="770" width="340" height="216" rx="14" fill="#182234" stroke="#2f3f5c" stroke-width="1"/>
+<circle cx="32" cy="795" r="12" fill="#ffd166"/>
+<text x="32" y="800.5" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<text x="52" y="801" font-size="18" fill="#f4f7fb" font-weight="700" text-anchor="start">太亂算不出來：做小模型</text>
+<path d="M28 920V832H74V920Z" fill="#1f6fae" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M74 920V844Q88 836 100 854L126 902Q134 916 154 916V920Z" fill="#3a4760" stroke="#f4f7fb" stroke-width="2" stroke-linejoin="round"/>
+<path d="M28 832H74Q94 830 106 851L130 897Q137 909 154 909H178" fill="none" stroke="#7cc6ff" stroke-width="5" stroke-linejoin="round"/>
+<line x1="20.0" y1="920.0" x2="340.0" y2="920.0" stroke="#b4bfcd" stroke-width="2" stroke-linecap="round"/>
+<path d="M262.0 920.0V890.08H277.64V920.0Z" fill="#1f6fae" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M277.64 920.0V894.16Q282.4 891.44 286.48 897.56L295.32 913.88Q298.04 918.64 304.84000000000003 918.64V920.0Z" fill="#3a4760" stroke="#f4f7fb" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M262.0 890.08H277.64Q284.44 889.4 288.52 896.54L296.68 912.18Q299.06 916.26 304.84000000000003 916.26H313.0" fill="none" stroke="#7cc6ff" stroke-width="2" stroke-linejoin="round"/>
+<line x1="190.0" y1="886.0" x2="242.0" y2="886.0" stroke="#ff9f5a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="250.0,886.0 241.2,881.2 241.2,890.8" fill="#ff9f5a"/>
+<text x="220" y="874" font-size="13.5" fill="#ff9f5a" font-weight="600" text-anchor="middle">長度縮 100 倍</text>
+<text x="26" y="947" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="start">流速縮 10 倍、流量縮 10 萬倍</text>
+<text x="26" y="968" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="start">（靠重力流的水，福祿數要一樣）</text>
+<rect x="281.2" y="931" width="58.8" height="23" rx="11.5" fill="#26344f" stroke="none" stroke-width="1"/>
+<text x="310.6" y="947" font-size="13" fill="#7cc6ff" font-weight="600" text-anchor="middle">流體 6</text>
+</svg>
