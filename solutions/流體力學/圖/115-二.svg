@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水柱越掉越快，所以越細</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水柱越掉越快，所以越細</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每秒流過的水一樣多</text>
+<rect x="80.0" y="76.0" width="88.0" height="42.0" rx="4" fill="#56637d" stroke="#f4f7fb" stroke-width="1.5"/>
+<path d="M87.0 118.0L87.4 124.0L87.8 130.0L88.2 136.0L88.6 142.0L88.9 148.0L89.3 154.0L89.6 160.0L89.9 166.0L90.2 172.0L90.5 178.0L90.7 184.0L91.0 190.0L91.2 196.0L91.5 202.0L91.7 208.0L91.9 214.0L92.1 220.0L92.3 226.0L92.5 232.0L92.7 238.0L92.9 244.0L93.1 250.0L93.3 256.0L93.5 262.0L93.6 268.0L93.8 274.0L93.9 280.0L94.1 286.0L94.3 292.0L94.4 298.0L94.5 304.0L94.7 310.0L94.8 316.0L95.0 322.0L95.1 328.0L95.2 334.0L95.3 340.0L152.7 340.0L152.8 334.0L152.9 328.0L153.0 322.0L153.2 316.0L153.3 310.0L153.5 304.0L153.6 298.0L153.7 292.0L153.9 286.0L154.1 280.0L154.2 274.0L154.4 268.0L154.5 262.0L154.7 256.0L154.9 250.0L155.1 244.0L155.3 238.0L155.5 232.0L155.7 226.0L155.9 220.0L156.1 214.0L156.3 208.0L156.5 202.0L156.8 196.0L157.0 190.0L157.3 184.0L157.5 178.0L157.8 172.0L158.1 166.0L158.4 160.0L158.7 154.0L159.1 148.0L159.4 142.0L159.8 136.0L160.2 130.0L160.6 124.0L161.0 118.0Z" fill="url(#w)"/>
+<line x1="78.1" y1="118.0" x2="209.1" y2="118.0" stroke="#f4f7fb" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="212.8" y="136" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="start">1.28 m/s</text>
+<text x="212.8" y="156" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">直徑 1.0 cm</text>
+<line x1="78.1" y1="298.0" x2="209.1" y2="298.0" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="212.8" y="298" font-size="16" fill="#ffd166" font-weight="800" text-anchor="start">2.00 m/s</text>
+<text x="212.8" y="318" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">直徑 0.8 cm</text>
+<line x1="124.0" y1="124.0" x2="124.0" y2="156.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="124.0,166.0 118.8,156.0 129.2,156.0" fill="#f4f7fb"/>
+<line x1="124.0" y1="223.0" x2="124.0" y2="279.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="124.0,289.0 118.8,279.0 129.2,279.0" fill="#f4f7fb"/>
+<line x1="56.0" y1="208.0" x2="56.0" y2="124.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="56.0,118.0 59.1,124.0 52.9,124.0" fill="#b4bfcd"/>
+<line x1="56.0" y1="208.0" x2="56.0" y2="292.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="56.0,298.0 52.9,292.0 59.1,292.0" fill="#b4bfcd"/>
+<text x="50" y="213" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="end">12 cm</text>
+<rect x="12.0" y="346.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="371" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">細成 0.8 倍 → 快成 1.56 倍</text>
+<text x="24" y="393" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">多出來的速度，來自掉下的 12 cm</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="892" viewBox="0 0 360 446" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>風被葉片擋慢，壓力差就是推力</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="446" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">風被葉片擋慢，壓力差就是推力</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">通過葉片的風速＝前後的平均</text>
+<path d="M16 152C100 150 130 134 180 126S290 108 344 106V226C290 224 230 214 180 206S100 184 16 180Z" fill="#234a78" stroke="#7cc6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="176.0" y="112.0" width="8.0" height="108.0" rx="3" fill="#f4f7fb"/>
+<text x="180" y="100" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">葉片</text>
+<line x1="28.0" y1="166.0" x2="75.0" y2="166.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="86.0,166.0 75.0,171.7 75.0,160.3" fill="#ffd166"/>
+<line x1="120.0" y1="166.0" x2="156.0" y2="166.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="167.0,166.0 156.0,171.7 156.0,160.3" fill="#ffd166"/>
+<line x1="262.0" y1="166.0" x2="287.0" y2="166.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="298.0,166.0 287.0,171.7 287.0,160.3" fill="#ffd166"/>
+<text x="54" y="206" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">12</text>
+<text x="142" y="228" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">9.71</text>
+<text x="290" y="248" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">7.42 m/s</text>
+<line x1="24.0" y1="300.0" x2="336.0" y2="300.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M24 300C100 298 150 290 180 268V322C210 306 260 301 336 300" fill="none" stroke="#ff9b85" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="290" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">壓力</text>
+<text x="172" y="268" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="end">＋30.4</text>
+<text x="190" y="332" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">－23.9 Pa</text>
+<rect x="12.0" y="346.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="371" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">越靠近葉片，風越慢，壓力越高</text>
+<text x="24" y="393" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">穿過葉片壓力突然掉下去</text>
+<text x="24" y="415" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">壓差 30.4＋23.9＝54.3 Pa</text>
+</svg>

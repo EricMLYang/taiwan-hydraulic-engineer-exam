@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="848" viewBox="0 0 360 424" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水躍：變深了，能量卻少了</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="424" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水躍：變深了，能量卻少了</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩邊比能相減，就是散掉的</text>
+<rect x="24.0" y="292.8" width="50.0" height="6.2" rx="0" fill="#7cc6ff"/>
+<rect x="24.0" y="104.9" width="50.0" height="186.9" rx="0" fill="#ffd166"/>
+<rect x="286.0" y="231.6" width="50.0" height="67.4" rx="0" fill="#7cc6ff"/>
+<rect x="286.0" y="229.5" width="50.0" height="1.6" rx="0" fill="#ffd166"/>
+<text x="49" y="199.2" font-size="14" fill="#10151f" font-weight="700" text-anchor="middle">速度</text>
+<text x="49" y="219.2" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">13.05</text>
+<text x="49" y="320" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="middle">水深 0.50</text>
+<text x="311" y="270.44" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">4.75</text>
+<text x="311" y="320" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">4.90 m</text>
+<text x="49" y="338" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">共 13.55 m</text>
+<path d="M92 292H150C168 290 176 250 206 240C230 232 250 232 270 232V300H92Z" fill="url(#w)" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 274a10 8 0 1 1 14 6M190 254a10 8 0 1 1 14 6" fill="none" stroke="#f4f7fb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="80.0" y1="300.0" x2="280.0" y2="300.0" stroke="#56637d" stroke-width="4" stroke-linecap="round"/>
+<text x="180" y="320" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">翻滾，變成熱</text>
+<path d="M84.0 104.9L150.0 104.9L210.0 205.5L280.0 229.5" fill="none" stroke="#ff9b85" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="232.0" y1="159.1" x2="232.0" y2="110.9" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="232.0,104.9 235.1,110.9 228.9,110.9" fill="#ff9b85"/>
+<line x1="232.0" y1="159.1" x2="232.0" y2="207.4" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="232.0,213.4 228.9,207.4 235.1,207.4" fill="#ff9b85"/>
+<line x1="150.0" y1="104.9" x2="240.0" y2="104.9" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="242" y="156" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">散掉</text>
+<text x="242" y="178" font-size="16" fill="#ff9b85" font-weight="800" text-anchor="start">8.65 m</text>
+<rect x="12.0" y="352.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="377" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">急流 0.50 m → 緩流 4.75 m</text>
+<text x="24" y="399" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">13.55－4.90＝8.65 m，散掉 64%</text>
+</svg>

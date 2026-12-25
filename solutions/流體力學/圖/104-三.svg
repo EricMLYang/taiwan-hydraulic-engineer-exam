@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>站在板上看，水衝得更快</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">站在板上看，水衝得更快</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">板迎著水走，兩個速度相加</text>
+<text x="20" y="96" font-size="15" fill="#b4bfcd" font-weight="700" text-anchor="start">站在地上看</text>
+<rect x="16.0" y="126.0" width="34.0" height="34.0" rx="4" fill="#56637d"/>
+<rect x="50.0" y="136.0" width="196.0" height="14.0" rx="0" fill="#2f8fd0"/>
+<path d="M236 136Q246 130 246 106M236 150Q246 156 246 180" fill="none" stroke="#2f8fd0" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252.0" y="104.0" width="9.0" height="78.0" rx="2" fill="#f4f7fb"/>
+<line x1="70.0" y1="122.0" x2="135.0" y2="122.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="146.0,122.0 135.0,127.7 135.0,116.3" fill="#ffd166"/>
+<text x="62" y="178" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">水 12 m/s</text>
+<line x1="326.0" y1="143.0" x2="299.0" y2="143.0" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="288.0,143.0 299.0,137.3 299.0,148.7" fill="#ff9b85"/>
+<text x="308" y="130" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">板 6</text>
+<text x="20" y="216" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">站在板上看</text>
+<rect x="16.0" y="246.0" width="34.0" height="34.0" rx="4" fill="#56637d"/>
+<rect x="50.0" y="256.0" width="196.0" height="14.0" rx="0" fill="#2f8fd0"/>
+<path d="M236 256Q246 250 246 226M236 270Q246 276 246 300" fill="none" stroke="#2f8fd0" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252.0" y="224.0" width="9.0" height="78.0" rx="2" fill="#f4f7fb"/>
+<line x1="70.0" y1="242.0" x2="173.0" y2="242.0" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+<polygon points="184.0,242.0 173.0,247.7 173.0,236.3" fill="#ffd166"/>
+<text x="62" y="298" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">水 18 m/s</text>
+<text x="308" y="268" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">板不動</text>
+<rect x="12.0" y="328.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="353" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">每秒撞上的水：1000×0.010×18＝180 kg</text>
+<text x="24" y="375" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">撞上後往旁邊散，往右的速度變 0</text>
+<text x="24" y="397" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">力＝180×18＝3240 N，要往左推</text>
+</svg>

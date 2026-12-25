@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一層一層往下加</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一層一層往下加</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">汽油輕，加得慢；水重，加得快</text>
+<path d="M88 84V136H26V322H186V136H124V84" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 100V138H28V270H184V138H122V100Z" fill="#c79a3a"/>
+<rect x="28.0" y="270.0" width="156.0" height="50.0" rx="0" fill="url(#w)"/>
+<line x1="90.0" y1="100.0" x2="122.0" y2="100.0" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<text x="106" y="212" font-size="15.5" fill="#10151f" font-weight="800" text-anchor="middle">汽油</text>
+<text x="106" y="300" font-size="15.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">水</text>
+<path d="M216.0 100.0L306.8 270.0L330.6 320.0L216.0 320.0Z" fill="#24406a"/>
+<path d="M216.0 100.0L306.8 270.0L330.6 320.0" fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="216.0" y1="92.0" x2="216.0" y2="320.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="216.0" cy="100.0" r="5" fill="#ffd166"/>
+<circle cx="306.8" cy="270.0" r="5" fill="#ffd166"/>
+<circle cx="330.6" cy="320.0" r="5" fill="#ffd166"/>
+<text x="224" y="98" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">0（大氣）</text>
+<text x="296.801" y="262" font-size="16" fill="#ffd166" font-weight="800" text-anchor="end">33.6</text>
+<text x="320.615" y="312" font-size="16" fill="#ffd166" font-weight="800" text-anchor="end">42.5</text>
+<line x1="184.0" y1="270.0" x2="306.8" y2="270.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="200.0" y1="185.0" x2="200.0" y2="106.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="200.0,100.0 203.1,106.0 196.9,106.0" fill="#b4bfcd"/>
+<line x1="200.0" y1="185.0" x2="200.0" y2="264.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="200.0,270.0 196.9,264.0 203.1,264.0" fill="#b4bfcd"/>
+<text x="300" y="134" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓力 kN/m²</text>
+<rect x="12.0" y="336.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="361" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">介面：0.66×9.8×5.2＝33.6</text>
+<text x="24" y="383" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">桶底：33.6＋9.8×0.9＝42.5</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水位降一半，水已經少了 7/8</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水位降一半，水已經少了 7/8</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">漏斗上面寬、下面窄</text>
+<path d="M60.0 92.0L300.0 92.0L240.0 192.0L120.0 192.0Z" fill="#2f6bb3"/>
+<path d="M120.0 192.0L240.0 192.0L183.0 287.0L177.0 287.0Z" fill="#7cc6ff"/>
+<path d="M52 78L176 286V316M308 78L184 286V316" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180.0" y1="292.0" x2="180.0" y2="324.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="180.0,334.0 174.8,324.0 185.2,324.0" fill="#7cc6ff"/>
+<text x="180" y="140" font-size="15.5" fill="#f4f7fb" font-weight="800" text-anchor="middle">上半段 1.83 L</text>
+<text x="180" y="160" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">占 7/8</text>
+<text x="180" y="220" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">0.26 L</text>
+<text x="180" y="238" font-size="14" fill="#10151f" font-weight="400" text-anchor="middle">1/8</text>
+<line x1="24.0" y1="192.0" x2="336.0" y2="192.0" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="24" y="184" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="start">100 mm</text>
+<text x="24" y="108" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">200</text>
+<text x="200" y="318" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="start">3 → 1.83 m/s</text>
+<rect x="12.0" y="346.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="371" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">流出 1.83 L，剛好是全部能流的 0.389</text>
+<text x="24" y="393" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">流速剩下 3×(1－0.389)＝1.83 m/s</text>
+</svg>

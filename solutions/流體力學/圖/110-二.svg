@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水頭都花在細管的摩擦上</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水頭都花在細管的摩擦上</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">進來多少，就花掉多少</text>
+<rect x="270.0" y="132.0" width="74.0" height="112.0" rx="0" fill="url(#w)"/>
+<path d="M264 88H350V262H264V92" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="307" y="114" font-size="17" fill="#ffd166" font-weight="800" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan> ?</text>
+<text x="307" y="192" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">水 2 m</text>
+<path d="M262 252H90V236" fill="none" stroke="#2f8fd0" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 236C90 170 84 138 72 130M90 236C90 170 96 138 108 130" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="90.0" y1="232.0" x2="90.0" y2="126.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="56.0" y1="189.0" x2="56.0" y2="132.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="56.0,126.0 59.1,132.0 52.9,132.0" fill="#b4bfcd"/>
+<line x1="56.0" y1="189.0" x2="56.0" y2="246.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="56.0,252.0 52.9,246.0 59.1,246.0" fill="#b4bfcd"/>
+<text x="48" y="194" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="end">3 m</text>
+<text x="176" y="238" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">細管 6 m</text>
+<line x1="220.0" y1="252.0" x2="149.0" y2="252.0" stroke="#10151f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="140.0,252.0 149.0,247.3 149.0,256.7" fill="#10151f"/>
+<rect x="24.0" y="290.0" width="285.6" height="26.0" rx="2" fill="#ffd166"/>
+<text x="167.55" y="308.5" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">氣壓 26.1</text>
+<rect x="311.1" y="290.0" width="20.5" height="26.0" rx="2" fill="#7cc6ff"/>
+<rect x="24.0" y="326.0" width="274.6" height="26.0" rx="2" fill="#ff9b85"/>
+<text x="162.05" y="344.5" font-size="14.5" fill="#10151f" font-weight="800" text-anchor="middle">摩擦 25.1</text>
+<rect x="300.1" y="326.0" width="31.5" height="26.0" rx="2" fill="#8fe3b0"/>
+<text x="24" y="282" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="start">進來（m）</text>
+<text x="336" y="282" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="end">＋水深 2</text>
+<text x="336" y="368" font-size="13.5" fill="#8fe3b0" font-weight="400" text-anchor="end">＋噴高 3</text>
+<rect x="12.0" y="378.0" width="336.0" height="42.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">26.1×9810＝256 kPa（錶壓）</text>
+</svg>

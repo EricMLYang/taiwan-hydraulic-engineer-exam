@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="888" viewBox="0 0 360 444" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>繩子拉住門，水推倒門</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="444" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">繩子拉住門，水推倒門</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水深畫大一點，比較清楚</text>
+<path d="M14.0 221.9L174.0 221.9L122.0 312.0L14.0 312.0Z" fill="url(#w)"/>
+<line x1="14.0" y1="221.9" x2="174.0" y2="221.9" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="14.0" y1="312.0" x2="340.0" y2="312.0" stroke="#56637d" stroke-width="3" stroke-linecap="round"/>
+<path d="M174.0 221.9L122.0 312.0L77.0 286.0Z" fill="#ffd166" opacity="0.75"/>
+<line x1="122.0" y1="312.0" x2="210.0" y2="159.6" stroke="#f4f7fb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="122.0" cy="312.0" r="6" fill="#10151f" stroke="#f4f7fb" stroke-width="2.4"/>
+<text x="118" y="334" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">鉸</text>
+<line x1="85.6" y1="251.0" x2="125.5" y2="274.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="135.0,279.5 122.6,278.9 128.3,269.0" fill="#7cc6ff"/>
+<text x="22" y="262" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">水壓</text>
+<line x1="210.0" y1="159.6" x2="142.5" y2="120.6" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<circle cx="138.5" cy="127.6" r="9" fill="#182234" stroke="#b4bfcd" stroke-width="2.4"/>
+<line x1="129.5" y1="127.6" x2="129.5" y2="166.6" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<rect x="112.5" y="166.6" width="34.0" height="26.0" rx="4" fill="#7b8798"/>
+<text x="129.452" y="184.584" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">M</tspan></text>
+<text x="200" y="133.584" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">拉力 9810 N</text>
+<line x1="192.0" y1="243.8" x2="151.2" y2="307.9" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="148.0,313.0 148.6,306.3 153.8,309.6" fill="#ff9b85"/>
+<line x1="192.0" y1="243.8" x2="232.8" y2="179.6" stroke="#ff9b85" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="236.0,174.6 235.4,181.3 230.1,178.0" fill="#ff9b85"/>
+<text x="203.98" y="258.792" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">10 m</text>
+<text x="180" y="300" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">水壓離鉸只有 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif">s</tspan>/3</text>
+<text x="20" y="212.936" font-size="14" fill="#7cc6ff" font-weight="400" text-anchor="start">水深 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">d</tspan></text>
+<rect x="12.0" y="346.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="371" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">繩子的力矩：9810×10＝98,100 N·m</text>
+<text x="24" y="393" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">水壓的力矩：跟 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">d</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">3</tspan><tspan dy="3.9">​</tspan> 成正比</text>
+<text x="24" y="415" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">兩邊相等 → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">d</tspan>＝1.65 m</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水掉頭往回走，力是打平板的兩倍</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水掉頭往回走，力是打平板的兩倍</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">站在車上看</text>
+<rect x="16.0" y="112.0" width="30.0" height="40.0" rx="4" fill="#56637d"/>
+<path d="M46 132H226A44 44 0 0 1 226 220H70" fill="none" stroke="#2f8fd0" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 120A56 56 0 0 1 226 232" fill="none" stroke="#f4f7fb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="96.0" y1="108.0" x2="158.0" y2="108.0" stroke="#ffd166" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="170.0,108.0 158.0,114.2 158.0,101.8" fill="#ffd166"/>
+<text x="62" y="100" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">進 14.73 m/s</text>
+<line x1="170.0" y1="244.0" x2="108.0" y2="244.0" stroke="#ff9b85" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="96.0,244.0 108.0,237.8 108.0,250.2" fill="#ff9b85"/>
+<text x="62" y="268" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">出 14.73 m/s</text>
+<rect x="206.0" y="258.0" width="106.0" height="28.0" rx="6" fill="#182234" stroke="#b4bfcd" stroke-width="1.5"/>
+<circle cx="230.0" cy="294.0" r="9" fill="#10151f" stroke="#f4f7fb" stroke-width="3"/>
+<circle cx="290.0" cy="294.0" r="9" fill="#10151f" stroke="#f4f7fb" stroke-width="3"/>
+<text x="259" y="278" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">150 kg</text>
+<line x1="292.0" y1="176.0" x2="333.0" y2="176.0" stroke="#8fe3b0" stroke-width="5" stroke-linecap="round"/>
+<polygon points="346.0,176.0 333.0,182.8 333.0,169.2" fill="#8fe3b0"/>
+<text x="318" y="162" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="middle">3409 N</text>
+<line x1="196.0" y1="272.0" x2="169.0" y2="272.0" stroke="#b4bfcd" stroke-width="3" stroke-linecap="round"/>
+<polygon points="160.0,272.0 169.0,267.3 169.0,276.7" fill="#b4bfcd"/>
+<text x="178" y="296" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">車速 2</text>
+<rect x="12.0" y="320.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="345" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">12.73＋2＝14.73 是相對速度</text>
+<text x="24" y="367" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">從往右變往左，速度改變了兩倍</text>
+<text x="24" y="389" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">加速度＝3409/150＝22.7，往右（在減速）</text>
+</svg>

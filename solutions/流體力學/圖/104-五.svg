@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="828" viewBox="0 0 360 414" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩條路，掉的水頭一樣多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="414" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩條路，掉的水頭一樣多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">粗的那條，水走得多</text>
+<path d="M20 190H70C90 190 90 130 116 130H244C270 130 270 190 290 190H340" fill="none" stroke="#c79a3a" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 190H70C90 190 90 256 116 256H244C270 256 270 190 290 190H340" fill="none" stroke="#c79a3a" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14 190H66M294 190H346" fill="none" stroke="#c79a3a" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="22.0" y1="190.0" x2="49.0" y2="190.0" stroke="#10151f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="60.0,190.0 49.0,195.7 49.0,184.3" fill="#10151f"/>
+<line x1="160.0" y1="130.0" x2="197.0" y2="130.0" stroke="#10151f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="206.0,130.0 197.0,134.7 197.0,125.3" fill="#10151f"/>
+<line x1="150.0" y1="256.0" x2="205.0" y2="256.0" stroke="#10151f" stroke-width="5" stroke-linecap="round"/>
+<polygon points="218.0,256.0 205.0,262.8 205.0,249.2" fill="#10151f"/>
+<text x="180" y="112" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">A：30 cm、500 m</text>
+<text x="180" y="154" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">1.26 m³/s</text>
+<text x="180" y="232" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">2.74 m³/s</text>
+<text x="180" y="292" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">B：45 cm、800 m</text>
+<text x="36" y="166" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">4.00</text>
+<text x="324" y="166" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">4.00</text>
+<rect x="12.0" y="312.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="337" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">損失跟 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan> 成正比，跟 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">5</tspan><tspan dy="3.9">​</tspan> 成反比</text>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">A</tspan><tspan dy="-3.9">​</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">Q</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">B</tspan><tspan dy="-3.9">​</tspan>＝√(1.6×(2/3)⁵)＝0.459</text>
+<text x="24" y="381" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">加起來要等於 4.00</text>
+</svg>

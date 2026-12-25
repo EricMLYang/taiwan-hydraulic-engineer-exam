@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="828" viewBox="0 0 360 414" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>上面那層油，換成等效的水</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="414" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">上面那層油，換成等效的水</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">油比較輕，2 m 油只抵 1.62 m 水</text>
+<rect x="46.0" y="90.0" width="122.0" height="140.0" rx="0" fill="#c79a3a"/>
+<rect x="46.0" y="230.0" width="122.0" height="90.0" rx="0" fill="url(#w)"/>
+<line x1="46.0" y1="76.0" x2="46.0" y2="292.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="46.0" y1="308.0" x2="46.0" y2="320.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="46.0" y1="320.0" x2="168.0" y2="320.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="168.0" y1="320.0" x2="168.0" y2="76.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="54.0" y1="300.0" x2="28.0" y2="300.0" stroke="#7cc6ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="16.0,300.0 28.0,293.8 28.0,306.2" fill="#7cc6ff"/>
+<line x1="46.0" y1="230.0" x2="168.0" y2="230.0" stroke="#f4f7fb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="107" y="272" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">水 1.0 m</text>
+<rect x="216.0" y="116.6" width="122.0" height="113.4" rx="0" fill="#3f7fb8"/>
+<rect x="216.0" y="230.0" width="122.0" height="90.0" rx="0" fill="url(#w)"/>
+<line x1="216.0" y1="102.6" x2="216.0" y2="292.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="216.0" y1="308.0" x2="216.0" y2="320.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="216.0" y1="320.0" x2="338.0" y2="320.0" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="338.0" y1="320.0" x2="338.0" y2="102.6" stroke="#f4f7fb" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="224.0" y1="300.0" x2="198.0" y2="300.0" stroke="#7cc6ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="186.0,300.0 198.0,293.8 198.0,306.2" fill="#7cc6ff"/>
+<line x1="216.0" y1="230.0" x2="338.0" y2="230.0" stroke="#f4f7fb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="277" y="272" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">水 1.0 m</text>
+<text x="107" y="166" font-size="15" fill="#10151f" font-weight="800" text-anchor="middle">油 2.0 m</text>
+<text x="107" y="186" font-size="14" fill="#10151f" font-weight="400" text-anchor="middle">比重 0.81</text>
+<text x="277" y="170" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">等於水</text>
+<text x="277" y="192" font-size="16" fill="#ffd166" font-weight="800" text-anchor="middle">1.62 m</text>
+<text x="192" y="206" font-size="22" fill="#ffd166" font-weight="800" text-anchor="middle">＝</text>
+<rect x="12.0" y="338.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="363" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">噴嘴上方：1.62＋1.0＝2.62 m 的水</text>
+<text x="24" y="385" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan>＝√(2×9.81×2.62)＝7.17 m/s</text>
+</svg>

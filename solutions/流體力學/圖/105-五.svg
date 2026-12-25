@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>一樣大的面積，越扁貼壁越長</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="430" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">一樣大的面積，越扁貼壁越長</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">貼著管壁的水被摩擦拖住</text>
+<rect x="124.0" y="92.0" width="112.0" height="56.0" rx="0" fill="url(#w)" stroke="#b4bfcd" stroke-width="5"/>
+<text x="180" y="125" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">面積相同</text>
+<text x="20" y="125" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">縱橫比 2</text>
+<rect x="24.0" y="170.0" width="240.0" height="14.0" rx="2" fill="#b4bfcd"/>
+<text x="24" y="202" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">周長拉直：1.20 m</text>
+<rect x="100.8" y="214.0" width="158.4" height="39.6" rx="0" fill="url(#w)" stroke="#ffd166" stroke-width="5"/>
+<text x="180" y="238.796" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">面積相同</text>
+<text x="20" y="238.796" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">縱橫比 4</text>
+<rect x="24.0" y="275.6" width="282.8" height="14.0" rx="2" fill="#ffd166"/>
+<text x="24" y="307.592" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">周長拉直：1.41 m</text>
+<rect x="12.0" y="326.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="351" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">流速一樣，但貼壁多了 18%</text>
+<text x="24" y="373" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">水力直徑變小，摩擦損失變大</text>
+<text x="24" y="395" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">縱橫比 4 損失較大（例子裡 1.22 倍）</text>
+</svg>

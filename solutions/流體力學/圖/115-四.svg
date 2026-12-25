@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="888" viewBox="0 0 360 444" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>沿著管子走，一段一段加減</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="444" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">沿著管子走，一段一段加減</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">往下加、往後加、往上減</text>
+<path d="M96 150V300H256V175" fill="none" stroke="#8d99ab" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 150V300H256V175" fill="none" stroke="#5a6678" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256 175V110" fill="none" stroke="#8d99ab" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256 175V108" fill="none" stroke="#10151f" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="246.0" y1="175.0" x2="266.0" y2="175.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="96.0" cy="136.0" r="17" fill="#182234" stroke="#f4f7fb" stroke-width="2.4"/>
+<text x="96" y="141" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">計</text>
+<text x="96" y="108" font-size="15" fill="#ffd166" font-weight="800" text-anchor="middle">2000 Pa</text>
+<text x="272" y="146" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">大氣壓 0</text>
+<line x1="150.0" y1="84.0" x2="221.0" y2="84.0" stroke="#ff9b85" stroke-width="4" stroke-linecap="round"/>
+<polygon points="232.0,84.0 221.0,89.7 221.0,78.3" fill="#ff9b85"/>
+<text x="192" y="76" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="middle">整支管往右加速</text>
+<line x1="256.0" y1="186.0" x2="256.0" y2="274.0" stroke="#8fe3b0" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="256.0,284.0 250.8,274.0 261.2,274.0" fill="#8fe3b0"/>
+<circle cx="282.0" cy="236.0" r="11" fill="#8fe3b0"/>
+<text x="282" y="241" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">1</text>
+<text x="298" y="241" font-size="14" fill="#8fe3b0" font-weight="400" text-anchor="start">往下</text>
+<line x1="240.0" y1="300.0" x2="126.0" y2="300.0" stroke="#ffd166" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="116.0,300.0 126.0,294.8 126.0,305.2" fill="#ffd166"/>
+<circle cx="176.0" cy="276.0" r="11" fill="#ffd166"/>
+<text x="176" y="281" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">2</text>
+<line x1="96.0" y1="284.0" x2="96.0" y2="176.0" stroke="#ff9b85" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="96.0,166.0 101.2,176.0 90.8,176.0" fill="#ff9b85"/>
+<circle cx="70.0" cy="230.0" r="11" fill="#ff9b85"/>
+<text x="70" y="235" font-size="14" fill="#10151f" font-weight="800" text-anchor="middle">3</text>
+<text x="56" y="235" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="end">往上</text>
+<circle cx="92.0" cy="304.0" r="8" fill="#ff9b85" stroke="#f4f7fb" stroke-width="2"/>
+<text x="20" y="336" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">左下角最大：42,025 Pa</text>
+<rect x="12.0" y="350.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="375" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="start">1 往下 0.25 m：＋33,354</text>
+<text x="24" y="397" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">2 往後 0.20 m：＋8,671（由此解出 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">a</tspan>）</text>
+<text x="24" y="419" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="start">3 往上 0.30 m：－40,025　合計 2000</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="848" viewBox="0 0 360 424" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>大箱降一點，小箱升很多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="424" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">大箱降一點，小箱升很多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">流過去的水一樣多</text>
+<rect x="24.0" y="120.0" width="190.0" height="170.0" rx="0" fill="#1f4f86"/>
+<rect x="24.0" y="147.2" width="190.0" height="142.8" rx="0" fill="url(#w)"/>
+<rect x="226.0" y="256.0" width="96.0" height="34.0" rx="0" fill="url(#w)"/>
+<rect x="226.0" y="147.2" width="96.0" height="108.8" rx="0" fill="#2f8fd0" opacity="0.55"/>
+<path d="M24 96V312H322V96" fill="none" stroke="#f4f7fb" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 96V276M220 304V312" fill="none" stroke="#f4f7fb" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24.0" y="290.0" width="190.0" height="20.0" rx="0" fill="#174a78"/>
+<rect x="226.0" y="290.0" width="96.0" height="20.0" rx="0" fill="#174a78"/>
+<line x1="24.0" y1="147.2" x2="322.0" y2="147.2" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="196.0" y1="290.0" x2="240.0" y2="290.0" stroke="#f4f7fb" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="250.0,290.0 240.0,295.2 240.0,284.8" fill="#f4f7fb"/>
+<line x1="66.0" y1="122.0" x2="66.0" y2="138.2" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="66.0,146.2 61.8,138.2 70.2,138.2" fill="#ff9b85"/>
+<text x="78" y="138.6" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">降 0.8 m</text>
+<line x1="274.0" y1="252.0" x2="274.0" y2="161.2" stroke="#8fe3b0" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="274.0,151.2 279.2,161.2 268.8,161.2" fill="#8fe3b0"/>
+<text x="274" y="278" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">原本 1.0</text>
+<text x="300" y="201.6" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">升</text>
+<text x="300" y="221.6" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">3.2</text>
+<text x="120" y="208.4" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">A 箱　9 m²</text>
+<text x="274" y="88" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">B 箱 2.25 m²</text>
+<rect x="12.0" y="328.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="353" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">9×0.8＝2.25×3.2＝7.2 m³</text>
+<text x="24" y="375" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">水位差從 4 m 降到 0，流越來越慢</text>
+<text x="24" y="397" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">列微分方程積分 → 27.1 秒</text>
+</svg>

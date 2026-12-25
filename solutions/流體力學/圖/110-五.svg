@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="848" viewBox="0 0 360 424" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>桶子一轉，中間降、外圈升</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="424" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">桶子一轉，中間降、外圈升</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">升降一樣多，因為水沒有變少</text>
+<path d="M90.0 290.0L90.0 169.9L94.0 173.8L98.0 177.5L102.0 181.1L106.0 184.4L110.0 187.5L114.0 190.4L118.0 193.1L122.0 195.6L126.0 197.9L130.0 200.1L134.0 202.0L138.0 203.7L142.0 205.2L146.0 206.5L150.0 207.6L154.0 208.5L158.0 209.2L162.0 209.7L166.0 210.0L170.0 210.1L174.0 210.0L178.0 209.7L182.0 209.2L186.0 208.5L190.0 207.6L194.0 206.5L198.0 205.2L202.0 203.7L206.0 202.0L210.0 200.1L214.0 197.9L218.0 195.6L222.0 193.1L226.0 190.4L230.0 187.5L234.0 184.4L238.0 181.1L242.0 177.5L246.0 173.8L250.0 169.9L250.0 290.0Z" fill="url(#w)"/>
+<path d="M90.0 169.9L94.0 173.8L98.0 177.5L102.0 181.1L106.0 184.4L110.0 187.5L114.0 190.4L118.0 193.1L122.0 195.6L126.0 197.9L130.0 200.1L134.0 202.0L138.0 203.7L142.0 205.2L146.0 206.5L150.0 207.6L154.0 208.5L158.0 209.2L162.0 209.7L166.0 210.0L170.0 210.1L174.0 210.0L178.0 209.7L182.0 209.2L186.0 208.5L190.0 207.6L194.0 206.5L198.0 205.2L202.0 203.7L206.0 202.0L210.0 200.1L214.0 197.9L218.0 195.6L222.0 193.1L226.0 190.4L230.0 187.5L234.0 184.4L238.0 181.1L242.0 177.5L246.0 173.8L250.0 169.9" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 120V278M90 290H250V120" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="82.0" y1="190.0" x2="262.0" y2="190.0" stroke="#b4bfcd" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="170.0" y1="96.0" x2="170.0" y2="300.0" stroke="#b4bfcd" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="10 5"/>
+<path d="M150 104A20 7 0 1 0 189 101" fill="none" stroke="#ff9b85" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="187.0" y1="104.0" x2="186.6" y2="104.7" stroke="#ff9b85" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="191.0,98.0 190.0,107.0 183.1,102.3" fill="#ff9b85"/>
+<line x1="94.0" y1="284.0" x2="38.0" y2="284.0" stroke="#7cc6ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="26.0,284.0 38.0,277.8 38.0,290.2" fill="#7cc6ff"/>
+<text x="18" y="268" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">2.17 m/s</text>
+<text x="266" y="195" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">靜止 0.200</text>
+<text x="262" y="168" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">桶壁 0.240</text>
+<text x="178" y="230" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">中心 0.160</text>
+<circle cx="250.0" cy="170.0" r="5" fill="#ffd166"/>
+<circle cx="90.0" cy="170.0" r="5" fill="#ffd166"/>
+<circle cx="170.0" cy="210.0" r="5" fill="#f4f7fb"/>
+<rect x="12.0" y="316.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="341" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">中心降 0.040、桶壁升 0.040（m）</text>
+<text x="24" y="363" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">小孔在桶壁底，上方水深是 0.240 m</text>
+<text x="24" y="385" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan>＝√(2×9.81×0.240)＝2.17 m/s</text>
+</svg>

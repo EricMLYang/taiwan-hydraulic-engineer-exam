@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>三角形門：像一根槓桿</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">三角形門：像一根槓桿</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">鉸在底邊，上角被頂住</text>
+<path d="M14.0 100.0L178.0 100.0L62.0 300.0L14.0 300.0Z" fill="url(#w)"/>
+<line x1="14.0" y1="100.0" x2="178.0" y2="100.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="178.0" y1="100.0" x2="62.0" y2="300.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
+<line x1="119.7" y1="200.0" x2="62.0" y2="300.0" stroke="#f4f7fb" stroke-width="7" stroke-linecap="round"/>
+<circle cx="62.0" cy="300.0" r="6" fill="#10151f" stroke="#f4f7fb" stroke-width="2.4"/>
+<text x="62" y="324" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">鉸</text>
+<line x1="22.0" y1="240.0" x2="63.3" y2="261.9" stroke="#ffd166" stroke-width="4.2" stroke-linecap="round"/>
+<polygon points="73.0,267.0 60.6,266.9 66.0,256.8" fill="#ffd166"/>
+<text x="20" y="230" font-size="17" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan></text>
+<line x1="170.0" y1="229.0" x2="134.5" y2="208.5" stroke="#ff9b85" stroke-width="4.2" stroke-linecap="round"/>
+<polygon points="125.0,203.0 137.4,203.6 131.7,213.5" fill="#ff9b85"/>
+<text x="170" y="247" font-size="17" fill="#ff9b85" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.7" font-size="13.3" font-style="italic">T</tspan><tspan dy="-4.7">​</tspan></text>
+<line x1="119.7" y1="200.0" x2="212.0" y2="200.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="66.0" y1="300.0" x2="212.0" y2="300.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="106.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="208.0,100.0 211.1,106.0 204.9,106.0" fill="#b4bfcd"/>
+<line x1="208.0" y1="150.0" x2="208.0" y2="194.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="208.0,200.0 204.9,194.0 211.1,194.0" fill="#b4bfcd"/>
+<text x="213" y="155" font-size="16" fill="#b4bfcd" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<line x1="208.0" y1="250.0" x2="208.0" y2="206.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="208.0,200.0 211.1,206.0 204.9,206.0" fill="#b4bfcd"/>
+<line x1="208.0" y1="250.0" x2="208.0" y2="294.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="208.0,300.0 204.9,294.0 211.1,294.0" fill="#b4bfcd"/>
+<text x="213" y="262" font-size="16" fill="#b4bfcd" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<path d="M286.0 184.0L232.0 300.0L340.0 300.0Z" fill="#24406a" stroke="#f4f7fb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="232.0" y1="300.0" x2="340.0" y2="300.0" stroke="#f4f7fb" stroke-width="5" stroke-linecap="round"/>
+<text x="286" y="324" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">底邊寬 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">W</tspan></text>
+<circle cx="286.0" cy="265.0" r="6" fill="#ffd166"/>
+<text x="286" y="253" font-size="15.5" fill="#ffd166" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan></text>
+<circle cx="286.0" cy="186.0" r="6" fill="#ff9b85"/>
+<text x="286" y="172" font-size="15.5" fill="#ff9b85" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.3" font-size="12.2" font-style="italic">T</tspan><tspan dy="-4.3">​</tspan></text>
+<text x="286" y="150" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">正面看</text>
+<rect x="12.0" y="340.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="365" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan> 離鉸 0.346<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">T</tspan><tspan dy="-3.9">​</tspan> 離鉸 1.155<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<text x="24" y="387" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">力臂差 3.33 倍，力就差 3.33 倍</text>
+<text x="24" y="409" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">R</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">T</tspan><tspan dy="-3.9">​</tspan>＝0.3<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan>＝0.289<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">γWh</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan></text>
+</svg>

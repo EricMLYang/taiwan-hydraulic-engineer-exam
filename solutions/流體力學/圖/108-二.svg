@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩管水面在同一個碗面上</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩管水面在同一個碗面上</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">旋轉時，離軸越遠水面越高</text>
+<path d="M105.0 233.0V326H229.0V115.20000000000002" fill="none" stroke="#8d99ab" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105.0 231.0V326H229.0V113.20000000000002" fill="none" stroke="#10151f" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105.0 264V326H229.0V140" fill="none" stroke="#7d8aa0" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30.6 100.3L33.7 110.7L36.8 120.8L39.9 130.5L43.0 140.0L46.1 149.1L49.2 158.0L52.3 166.5L55.4 174.7L58.5 182.6L61.6 190.2L64.7 197.5L67.8 204.5L70.9 211.1L74.0 217.5L77.1 223.5L80.2 229.3L83.3 234.7L86.4 239.8L89.5 244.6L92.6 249.1L95.7 253.3L98.8 257.2L101.9 260.7L105.0 264.0L108.1 266.9L111.2 269.6L114.3 271.9L117.4 273.9L120.5 275.6L123.6 277.0L126.7 278.1L129.8 278.9L132.9 279.3L136.0 279.5L139.1 279.3L142.2 278.9L145.3 278.1L148.4 277.0L151.5 275.6L154.6 273.9L157.7 271.9L160.8 269.6L163.9 266.9L167.0 264.0L170.1 260.7L173.2 257.2L176.3 253.3L179.4 249.1L182.5 244.6L185.6 239.8L188.7 234.7L191.8 229.3L194.9 223.5L198.0 217.5L201.1 211.1L204.2 204.5L207.3 197.5L210.4 190.2L213.5 182.6L216.6 174.7L219.7 166.5L222.8 158.0L225.9 149.1L229.0 140.0L232.1 130.5L235.2 120.8L238.3 110.7L241.4 100.3L244.5 89.6" fill="none" stroke="#ffd166" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="136.0" y1="78.0" x2="136.0" y2="346.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="10 5"/>
+<path d="M114 92A22 8 0 1 0 156 88" fill="none" stroke="#ff9b85" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="154.0" y1="91.0" x2="153.6" y2="91.7" stroke="#ff9b85" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="158.0,85.0 157.0,94.0 150.1,89.3" fill="#ff9b85"/>
+<text x="106" y="96" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="end">轉</text>
+<line x1="268.0" y1="202.0" x2="268.0" y2="146.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="268.0,140.0 271.1,146.0 264.9,146.0" fill="#ffd166"/>
+<line x1="268.0" y1="202.0" x2="268.0" y2="258.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="268.0,264.0 264.9,258.0 271.1,258.0" fill="#ffd166"/>
+<line x1="241.0" y1="140.0" x2="274.0" y2="140.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="117.0" y1="264.0" x2="274.0" y2="264.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="276" y="202" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="start">高差 0.4 m</text>
+<text x="105" y="356" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">離軸 0.1 m</text>
+<text x="229" y="356" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">離軸 0.3 m</text>
+<rect x="12.0" y="368.0" width="336.0" height="42.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="393" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">0.4＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ω</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan>(0.3²－0.1²)/2<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">g</tspan> → <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ω</tspan>＝9.90</text>
+</svg>

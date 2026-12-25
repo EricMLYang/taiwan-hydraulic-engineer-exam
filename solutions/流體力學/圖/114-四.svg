@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="892" viewBox="0 0 360 446" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>從天上往下看，力往左下</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="446" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">從天上往下看，力往左下</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓力往右上推，支撐要反過來頂</text>
+<path d="M40 300L104 189" fill="none" stroke="#2f8fd0" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104 192C140 128 150 118 96 118H26" fill="none" stroke="#2f8fd0" stroke-width="36" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="34.0" y1="310.0" x2="60.5" y2="263.6" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+<polygon points="66.0,254.0 65.5,266.4 55.6,260.7" fill="#f4f7fb"/>
+<line x1="92.0" y1="118.0" x2="57.0" y2="118.0" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+<polygon points="46.0,118.0 57.0,112.3 57.0,123.7" fill="#f4f7fb"/>
+<text x="74" y="300" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">50 cm，25.5 m/s</text>
+<text x="20" y="92" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="start">80 cm，9.9 m/s</text>
+<circle cx="226.0" cy="206.0" r="5" fill="#f4f7fb"/>
+<line x1="226.0" y1="206.0" x2="283.6" y2="206.0" stroke="#7cc6ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="296.6,206.0 283.6,212.8 283.6,199.2" fill="#7cc6ff"/>
+<line x1="226.0" y1="206.0" x2="231.8" y2="195.9" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+<polygon points="236.8,187.2 236.4,198.5 227.3,193.3" fill="#ffd166"/>
+<line x1="226.0" y1="206.0" x2="138.4" y2="238.6" stroke="#ff9b85" stroke-width="5.4" stroke-linecap="round"/>
+<polygon points="125.2,243.5 135.8,231.8 140.9,245.5" fill="#ff9b85"/>
+<text x="290" y="228" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">出口壓力 416</text>
+<text x="248" y="182" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">進口壓力 128</text>
+<text x="192" y="254" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">支撐力 633</text>
+<text x="346" y="278" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="end">單位 kN</text>
+<rect x="12.0" y="328.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="353" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">往左：416＋64＋轉向 113＝593 kN</text>
+<text x="24" y="375" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">往下：111＋轉向 110＝221 kN</text>
+<text x="24" y="397" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">往上：撐住水重 98 kN　總共 640 kN</text>
+</svg>
