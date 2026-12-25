@@ -26,7 +26,7 @@
 | [基礎數學與力學](subjects/00-基礎數學/README.md) | 用到才補 | 7 份 | — |
 | [流體力學](subjects/01-流體力學/README.md) | 8 週 | 8 份 | [67／67](solutions/流體力學/README.md) |
 | [渠道水力學](subjects/02-渠道水力學/README.md) | 7 週 | 6 份 | [58／58](solutions/渠道水力學/README.md) |
-| [水文學](subjects/03-水文學/README.md) | 7 週 | 6 份 | [66／66](solutions/水文學/README.md) |
+| [水文學](subjects/03-水文學/README.md) | 7 週 | 9 份 | [66／66](solutions/水文學/README.md) |
 | [大地工程學](subjects/04-大地工程學/README.md) | 7 週 | 9 份 | [67／67](solutions/大地工程學/README.md) |
 | [水資源工程與規劃](subjects/05-水資源工程與規劃/README.md) | 4 週 | 3 份 | [8／64](solutions/水資源工程與規劃/README.md)，待補 |
 | [水利工程](subjects/06-水利工程/README.md) | 2 週 | 4 份 | 0／66，待補 |
@@ -43,7 +43,7 @@
 | 雙模型一致 | Claude 與 Codex 各自解題，計算數字相同、申論要點相同 | 265 |
 | 人工核對 | 有人對過課本或手算過 | 0 |
 
-43 份教材也標了狀態：例題都由兩個模型算過，還沒有人對過課本。
+46 份教材也標了狀態：例題都由兩個模型算過，還沒有人對過課本。
 
 兩個模型也可能一起錯。和課本或現行法規不同時，以課本和法規為準。發現錯誤，請照〈[勘誤方式](CONTRIBUTING.md)〉告訴我們。
 
