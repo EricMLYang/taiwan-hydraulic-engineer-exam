@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 360 440" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>重力往下拉，兩邊的牆拖住</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="440" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">重力往下拉，兩邊的牆拖住</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">離牆最遠的正中間，流得最快</text>
+<rect x="74.0" y="84.0" width="14.0" height="212.0" rx="0" fill="#56637d"/>
+<rect x="272.0" y="84.0" width="14.0" height="212.0" rx="0" fill="#56637d"/>
+<path d="M88.0 96.0L88.0 96.0L92.6 110.6L97.2 124.5L101.8 137.6L106.4 150.0L111.0 161.6L115.6 172.5L120.2 182.6L124.8 192.0L129.4 200.6L134.0 208.5L138.6 215.6L143.2 222.0L147.8 227.6L152.4 232.5L157.0 236.6L161.6 240.0L166.2 242.6L170.8 244.5L175.4 245.6L180.0 246.0L184.6 245.6L189.2 244.5L193.8 242.6L198.4 240.0L203.0 236.6L207.6 232.5L212.2 227.6L216.8 222.0L221.4 215.6L226.0 208.5L230.6 200.6L235.2 192.0L239.8 182.6L244.4 172.5L249.0 161.6L253.6 150.0L258.2 137.6L262.8 124.5L267.4 110.6L272.0 96.0L272.0 96.0Z" fill="#6b4f1f"/>
+<path d="M88.0 96.0L92.6 110.6L97.2 124.5L101.8 137.6L106.4 150.0L111.0 161.6L115.6 172.5L120.2 182.6L124.8 192.0L129.4 200.6L134.0 208.5L138.6 215.6L143.2 222.0L147.8 227.6L152.4 232.5L157.0 236.6L161.6 240.0L166.2 242.6L170.8 244.5L175.4 245.6L180.0 246.0L184.6 245.6L189.2 244.5L193.8 242.6L198.4 240.0L203.0 236.6L207.6 232.5L212.2 227.6L216.8 222.0L221.4 215.6L226.0 208.5L230.6 200.6L235.2 192.0L239.8 182.6L244.4 172.5L249.0 161.6L253.6 150.0L258.2 137.6L262.8 124.5L267.4 110.6L272.0 96.0" fill="none" stroke="#e0b04a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="111.0" y1="96.0" x2="111.0" y2="152.6" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="111.0,160.6 106.8,152.6 115.2,152.6" fill="#f4f7fb"/>
+<line x1="134.0" y1="96.0" x2="134.0" y2="199.5" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="134.0,207.5 129.8,199.5 138.2,199.5" fill="#f4f7fb"/>
+<line x1="157.0" y1="96.0" x2="157.0" y2="227.6" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="157.0,235.6 152.8,227.6 161.2,227.6" fill="#f4f7fb"/>
+<line x1="180.0" y1="96.0" x2="180.0" y2="237.0" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="180.0,245.0 175.8,237.0 184.2,237.0" fill="#f4f7fb"/>
+<line x1="203.0" y1="96.0" x2="203.0" y2="227.6" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="203.0,235.6 198.8,227.6 207.2,227.6" fill="#f4f7fb"/>
+<line x1="226.0" y1="96.0" x2="226.0" y2="199.5" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="226.0,207.5 221.8,199.5 230.2,199.5" fill="#f4f7fb"/>
+<line x1="249.0" y1="96.0" x2="249.0" y2="152.6" stroke="#f4f7fb" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="249.0,160.6 244.8,152.6 253.2,152.6" fill="#f4f7fb"/>
+<line x1="88.0" y1="196.0" x2="272.0" y2="196.0" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="292" y="192" font-size="14" fill="#ffd166" font-weight="400" text-anchor="start">平均</text>
+<text x="292" y="211" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">0.174</text>
+<text x="180" y="264" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">最快 0.261 m/s</text>
+<text x="66" y="196" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">牆</text>
+<line x1="34.0" y1="110.0" x2="34.0" y2="149.0" stroke="#7cc6ff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="34.0,160.0 28.3,149.0 39.7,149.0" fill="#7cc6ff"/>
+<text x="34" y="98" font-size="14" fill="#7cc6ff" font-weight="400" text-anchor="middle">重力</text>
+<line x1="180.0" y1="286.0" x2="96.0" y2="286.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="90.0,286.0 96.0,282.9 96.0,289.1" fill="#b4bfcd"/>
+<line x1="180.0" y1="286.0" x2="264.0" y2="286.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="270.0,286.0 264.0,289.1 264.0,282.9" fill="#b4bfcd"/>
+<text x="180" y="280" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.01 m</text>
+<rect x="12.0" y="308.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="333" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">壓力處處相同，重力全靠牆的摩擦擋住</text>
+<text x="24" y="355" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">積分兩次再平均：<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan>＝<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ρgb</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan>/12<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">μ</tspan></text>
+<text x="24" y="377" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">＝8338.5×0.01²÷4.8＝0.174 m/s</text>
+<text x="24" y="399" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">平均是最快的 2/3</text>
+</svg>

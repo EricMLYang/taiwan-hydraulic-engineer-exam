@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="972" viewBox="0 0 360 486" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>固體推一下就停，流體一直動</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="486" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">固體推一下就停，流體一直動</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">差在「推力不變時，會不會繼續變形」</text>
+<rect x="20.0" y="170.0" width="150.0" height="8.0" rx="0" fill="#56637d"/>
+<text x="95" y="200" font-size="13.5" fill="#ffd166" font-weight="700" text-anchor="middle">固體：歪到一個角度就停</text>
+<rect x="190.0" y="170.0" width="150.0" height="8.0" rx="0" fill="#56637d"/>
+<text x="265" y="200" font-size="13.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">流體：越來越歪，停不下來</text>
+<path d="M50.0 170.0L122.0 170.0L140.0 98.0L68.0 98.0Z" fill="#6b5a2a" stroke="#ffd166" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="50.0" y1="170.0" x2="50.0" y2="98.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="72.0" y1="88.0" x2="123.0" y2="88.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="132.0,88.0 123.0,92.7 123.0,83.3" fill="#f4f7fb"/>
+<text x="62" y="92" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">推</text>
+<path d="M206.0 170.0L258.0 170.0L272.0 98.0L220.0 98.0Z" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+<path d="M206.0 170.0L258.0 170.0L296.0 98.0L244.0 98.0Z" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+<path d="M206.0 170.0L258.0 170.0L322.0 98.0L270.0 98.0Z" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+<line x1="228.0" y1="88.0" x2="279.0" y2="88.0" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="288.0,88.0 279.0,92.7 279.0,83.3" fill="#f4f7fb"/>
+<text x="218" y="92" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end">推</text>
+<line x1="56.0" y1="368.0" x2="246.0" y2="368.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="56.0" y1="368.0" x2="56.0" y2="232.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="246" y="403" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">變形的快慢 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">du</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dy</tspan></text>
+<text x="52" y="223" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">剪應力 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">τ</tspan></text>
+<path d="M56.0 368.0L246.0 272.8" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56.0 327.2L246.0 237.4" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56.0" cy="327.2" r="6" fill="#ffd166"/>
+<text x="50" y="332.2" font-size="15" fill="#ffd166" font-weight="700" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">τ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.1" font-size="11.8" font-style="italic">y</tspan><tspan dy="-4.1">​</tspan></text>
+<text x="252" y="242.88" font-size="13.5" fill="#ffd166" font-weight="700" text-anchor="start">皂土漿、</text>
+<text x="252" y="260.56" font-size="13.5" fill="#ffd166" font-weight="700" text-anchor="start">泥漿（賓漢）</text>
+<text x="252" y="291.84" font-size="13.5" fill="#7cc6ff" font-weight="700" text-anchor="start">水、空氣</text>
+<text x="252" y="309.52" font-size="13.5" fill="#7cc6ff" font-weight="700" text-anchor="start">（牛頓）</text>
+<rect x="12.0" y="412.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="437" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">牛頓流體：通過原點的直線</text>
+<text x="24" y="459" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">皂土漿、泥漿：要超過 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">τ</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0" font-style="italic">y</tspan><tspan dy="-3.9">​</tspan> 才會流動</text>
+</svg>

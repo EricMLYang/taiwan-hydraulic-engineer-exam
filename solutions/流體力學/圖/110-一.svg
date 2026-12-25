@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="808" viewBox="0 0 360 404" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>風快一點，壓差多很多</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="404" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">風快一點，壓差多很多</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓差跟風速的平方成正比</text>
+<circle cx="76.0" cy="176.0" r="36" fill="#3b4b68" stroke="#f4f7fb" stroke-width="2.4"/>
+<path d="M40 176H76V236M76 140V160M88 168V236M76 152C84 152 88 158 88 168" fill="none" stroke="#ffd166" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="176.0" r="5" fill="#ffd166"/>
+<circle cx="76.0" cy="140.0" r="5" fill="#7cc6ff"/>
+<line x1="6.0" y1="152.0" x2="22.0" y2="152.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="30.0,152.0 22.0,156.2 22.0,147.8" fill="#7cc6ff"/>
+<line x1="6.0" y1="176.0" x2="22.0" y2="176.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="30.0,176.0 22.0,180.2 22.0,171.8" fill="#7cc6ff"/>
+<line x1="6.0" y1="200.0" x2="22.0" y2="200.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="30.0,200.0 22.0,204.2 22.0,195.8" fill="#7cc6ff"/>
+<text x="34" y="134" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.0" font-size="11.4">1</tspan><tspan dy="-4.0">​</tspan> 大</text>
+<text x="100" y="130" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.0" font-size="11.4">2</tspan><tspan dy="-4.0">​</tspan> 小</text>
+<text x="82" y="256" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">量 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">1</tspan><tspan dy="-3.9">​</tspan>－<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">P</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="3.9" font-size="11.0">2</tspan><tspan dy="-3.9">​</tspan></text>
+<line x1="180.0" y1="272.0" x2="342.0" y2="272.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="174" y="276.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="180.0" y1="184.0" x2="342.0" y2="184.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="174" y="188.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">100</text>
+<line x1="180.0" y1="96.0" x2="342.0" y2="96.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="174" y="100.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="180.0" y1="272.0" x2="180.0" y2="276.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="180" y="290" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="234.0" y1="272.0" x2="234.0" y2="276.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="234" y="290" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="288.0" y1="272.0" x2="288.0" y2="276.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="288" y="290" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="342.0" y1="272.0" x2="342.0" y2="276.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="342" y="290" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">12</text>
+<line x1="180.0" y1="272.0" x2="342.0" y2="272.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="180.0" y1="272.0" x2="180.0" y2="96.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="342" y="307" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">風速（m/s）</text>
+<text x="176" y="87" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">壓差（Pa）</text>
+<path d="M180.0 272.0L182.7 271.9L185.4 271.8L188.1 271.5L190.8 271.0L193.5 270.5L196.2 269.9L198.9 269.1L201.6 268.2L204.3 267.2L207.0 266.1L209.7 264.8L212.4 263.4L215.1 262.0L217.8 260.4L220.5 258.6L223.2 256.8L225.9 254.8L228.6 252.8L231.3 250.6L234.0 248.2L236.7 245.8L239.4 243.3L242.1 240.6L244.8 237.8L247.5 234.9L250.2 231.8L252.9 228.7L255.6 225.4L258.3 222.0L261.0 218.5L263.7 214.9L266.4 211.2L269.1 207.3L271.8 203.3L274.5 199.2L277.2 195.0L279.9 190.7L282.6 186.2L285.3 181.7L288.0 177.0L290.7 172.1L293.4 167.2L296.1 162.2L298.8 157.0L301.5 151.7L304.2 146.3L306.9 140.8L309.6 135.1L312.3 129.4L315.0 123.5L317.7 117.5L320.4 111.4L323.1 105.1L325.8 98.8" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="288.0" cy="177.0" r="6" fill="#f4f7fb"/>
+<circle cx="315.5" cy="122.4" r="6.5" fill="#ffd166"/>
+<line x1="315.5" y1="272.0" x2="315.5" y2="122.4" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="280" y="172.96" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="end">108</text>
+<text x="306.54" y="120.4" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">170</text>
+<rect x="12.0" y="322.0" width="336.0" height="64.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="347" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">球一樣、空氣一樣 → 壓差÷<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan> 不變</text>
+<text x="24" y="369" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan>＝8.0×√(170/108)＝10.0 m/s</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 360 420" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>板子拖著走，加上壓力往前推</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="420" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">板子拖著走，加上壓力往前推</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩種剖面疊起來，最快的地方不在正中間</text>
+<rect x="16.0" y="104.0" width="96.0" height="8.0" rx="0" fill="#56637d"/>
+<rect x="16.0" y="250.0" width="96.0" height="8.0" rx="0" fill="#56637d"/>
+<path d="M24.0 250.0L24.0 250.0L25.5 246.6L27.0 243.1L28.5 239.7L30.0 236.2L31.5 232.8L33.0 229.3L34.5 225.8L36.0 222.4L37.5 218.9L39.0 215.5L40.5 212.1L42.0 208.6L43.5 205.2L45.0 201.7L46.5 198.2L48.0 194.8L49.5 191.3L51.0 187.9L52.5 184.4L54.0 181.0L55.5 177.6L57.0 174.1L58.5 170.7L60.0 167.2L61.5 163.8L63.0 160.3L64.5 156.8L66.0 153.4L67.5 149.9L69.0 146.5L70.5 143.1L72.0 139.6L73.5 136.2L75.0 132.7L76.5 129.2L78.0 125.8L79.5 122.3L81.0 118.9L82.5 115.4L84.0 112.0L24.0 112.0Z" fill="#24508a"/>
+<path d="M24.0 250.0L25.5 246.6L27.0 243.1L28.5 239.7L30.0 236.2L31.5 232.8L33.0 229.3L34.5 225.8L36.0 222.4L37.5 218.9L39.0 215.5L40.5 212.1L42.0 208.6L43.5 205.2L45.0 201.7L46.5 198.2L48.0 194.8L49.5 191.3L51.0 187.9L52.5 184.4L54.0 181.0L55.5 177.6L57.0 174.1L58.5 170.7L60.0 167.2L61.5 163.8L63.0 160.3L64.5 156.8L66.0 153.4L67.5 149.9L69.0 146.5L70.5 143.1L72.0 139.6L73.5 136.2L75.0 132.7L76.5 129.2L78.0 125.8L79.5 122.3L81.0 118.9L82.5 115.4L84.0 112.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="24.0" y1="227.0" x2="26.0" y2="227.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="33.0,227.0 26.0,230.6 26.0,223.4" fill="#f4f7fb"/>
+<line x1="24.0" y1="204.0" x2="36.0" y2="204.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="43.0,204.0 36.0,207.6 36.0,200.4" fill="#f4f7fb"/>
+<line x1="24.0" y1="181.0" x2="46.0" y2="181.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="53.0,181.0 46.0,184.6 46.0,177.4" fill="#f4f7fb"/>
+<line x1="24.0" y1="158.0" x2="56.0" y2="158.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="63.0,158.0 56.0,161.6 56.0,154.4" fill="#f4f7fb"/>
+<line x1="24.0" y1="135.0" x2="66.0" y2="135.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="73.0,135.0 66.0,138.6 66.0,131.4" fill="#f4f7fb"/>
+<line x1="24.0" y1="112.0" x2="76.0" y2="112.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="83.0,112.0 76.0,115.6 76.0,108.4" fill="#f4f7fb"/>
+<text x="62" y="282" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">板子拖</text>
+<line x1="44.0" y1="97.0" x2="82.0" y2="97.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="90.0,97.0 82.0,101.2 82.0,92.8" fill="#f4f7fb"/>
+<text x="36" y="101" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">U</tspan></text>
+<rect x="130.0" y="104.0" width="96.0" height="8.0" rx="0" fill="#56637d"/>
+<rect x="130.0" y="250.0" width="96.0" height="8.0" rx="0" fill="#56637d"/>
+<path d="M138.0 250.0L138.0 250.0L142.4 246.6L146.6 243.1L150.5 239.7L154.2 236.2L157.7 232.8L160.9 229.3L164.0 225.8L166.8 222.4L169.4 218.9L171.8 215.5L173.9 212.1L175.8 208.6L177.5 205.2L178.9 201.7L180.2 198.2L181.2 194.8L182.0 191.3L182.6 187.9L182.9 184.4L183.0 181.0L182.9 177.6L182.6 174.1L182.0 170.7L181.2 167.2L180.2 163.8L178.9 160.3L177.5 156.8L175.8 153.4L173.9 149.9L171.8 146.5L169.4 143.1L166.8 139.6L164.0 136.2L161.0 132.7L157.7 129.2L154.2 125.8L150.5 122.3L146.6 118.9L142.4 115.4L138.0 112.0L138.0 112.0Z" fill="#24508a"/>
+<path d="M138.0 250.0L142.4 246.6L146.6 243.1L150.5 239.7L154.2 236.2L157.7 232.8L160.9 229.3L164.0 225.8L166.8 222.4L169.4 218.9L171.8 215.5L173.9 212.1L175.8 208.6L177.5 205.2L178.9 201.7L180.2 198.2L181.2 194.8L182.0 191.3L182.6 187.9L182.9 184.4L183.0 181.0L182.9 177.6L182.6 174.1L182.0 170.7L181.2 167.2L180.2 163.8L178.9 160.3L177.5 156.8L175.8 153.4L173.9 149.9L171.8 146.5L169.4 143.1L166.8 139.6L164.0 136.2L161.0 132.7L157.7 129.2L154.2 125.8L150.5 122.3L146.6 118.9L142.4 115.4L138.0 112.0" fill="none" stroke="#8fe3b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="138.0" y1="230.3" x2="152.0" y2="230.3" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="159.0,230.3 152.0,233.9 152.0,226.6" fill="#f4f7fb"/>
+<line x1="138.0" y1="210.6" x2="166.7" y2="210.6" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="173.7,210.6 166.7,214.2 166.7,206.9" fill="#f4f7fb"/>
+<line x1="138.0" y1="190.9" x2="174.1" y2="190.9" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="181.1,190.9 174.1,194.5 174.1,187.2" fill="#f4f7fb"/>
+<line x1="138.0" y1="171.1" x2="174.1" y2="171.1" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="181.1,171.1 174.1,174.8 174.1,167.5" fill="#f4f7fb"/>
+<line x1="138.0" y1="151.4" x2="166.7" y2="151.4" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="173.7,151.4 166.7,155.1 166.7,147.8" fill="#f4f7fb"/>
+<line x1="138.0" y1="131.7" x2="152.0" y2="131.7" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="159.0,131.7 152.0,135.4 152.0,128.1" fill="#f4f7fb"/>
+<text x="176" y="282" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="middle">壓力推</text>
+<rect x="244.0" y="104.0" width="96.0" height="8.0" rx="0" fill="#56637d"/>
+<rect x="244.0" y="250.0" width="96.0" height="8.0" rx="0" fill="#56637d"/>
+<path d="M252.0 250.0L252.0 250.0L257.9 246.6L263.6 243.1L269.0 239.7L274.2 236.2L279.2 232.8L283.9 229.3L288.5 225.8L292.8 222.4L296.9 218.9L300.8 215.5L304.4 212.1L307.8 208.6L311.0 205.2L313.9 201.7L316.7 198.2L319.2 194.8L321.5 191.3L323.6 187.9L325.4 184.4L327.0 181.0L328.4 177.6L329.6 174.1L330.5 170.7L331.2 167.2L331.7 163.8L331.9 160.3L332.0 156.8L331.8 153.4L331.4 149.9L330.8 146.5L329.9 143.1L328.8 139.6L327.5 136.2L325.9 132.7L324.2 129.2L322.2 125.8L320.0 122.3L317.6 118.9L314.9 115.4L312.0 112.0L252.0 112.0Z" fill="#24508a"/>
+<path d="M252.0 250.0L257.9 246.6L263.6 243.1L269.0 239.7L274.2 236.2L279.2 232.8L283.9 229.3L288.5 225.8L292.8 222.4L296.9 218.9L300.8 215.5L304.4 212.1L307.8 208.6L311.0 205.2L313.9 201.7L316.7 198.2L319.2 194.8L321.5 191.3L323.6 187.9L325.4 184.4L327.0 181.0L328.4 177.6L329.6 174.1L330.5 170.7L331.2 167.2L331.7 163.8L331.9 160.3L332.0 156.8L331.8 153.4L331.4 149.9L330.8 146.5L329.9 143.1L328.8 139.6L327.5 136.2L325.9 132.7L324.2 129.2L322.2 125.8L320.0 122.3L317.6 118.9L314.9 115.4L312.0 112.0" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="252.0" y1="227.0" x2="279.0" y2="227.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="286.0,227.0 279.0,230.6 279.0,223.4" fill="#f4f7fb"/>
+<line x1="252.0" y1="204.0" x2="304.0" y2="204.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="311.0,204.0 304.0,207.6 304.0,200.4" fill="#f4f7fb"/>
+<line x1="252.0" y1="181.0" x2="319.0" y2="181.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="326.0,181.0 319.0,184.6 319.0,177.4" fill="#f4f7fb"/>
+<line x1="252.0" y1="158.0" x2="324.0" y2="158.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="331.0,158.0 324.0,161.6 324.0,154.4" fill="#f4f7fb"/>
+<line x1="252.0" y1="135.0" x2="319.0" y2="135.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="326.0,135.0 319.0,138.6 319.0,131.4" fill="#f4f7fb"/>
+<line x1="252.0" y1="112.0" x2="304.0" y2="112.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="311.0,112.0 304.0,115.6 304.0,108.4" fill="#f4f7fb"/>
+<text x="290" y="282" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">合起來</text>
+<line x1="272.0" y1="97.0" x2="310.0" y2="97.0" stroke="#f4f7fb" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="318.0,97.0 310.0,101.2 310.0,92.8" fill="#f4f7fb"/>
+<text x="264" y="101" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="end"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">U</tspan></text>
+<text x="124" y="188" font-size="22" fill="#f4f7fb" font-weight="700" text-anchor="middle">＋</text>
+<text x="238" y="188" font-size="22" fill="#f4f7fb" font-weight="700" text-anchor="middle">＝</text>
+<line x1="244.0" y1="158.0" x2="346.0" y2="158.0" stroke="#ffd166" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="242" y="163" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">2<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>/3</text>
+<rect x="12.0" y="298.0" width="336.0" height="108.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="323" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">最快的地方，剖面的斜率＝0</text>
+<text x="24" y="345" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">U</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>＋(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>/6<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">μ</tspan>)·(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dp</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dx</tspan>)＝0</text>
+<text x="24" y="367" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">U</tspan>＝－(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-3.9" font-size="11.0">2</tspan><tspan dy="3.9">​</tspan>/6<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">μ</tspan>)·(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dp</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dx</tspan>)</text>
+<text x="24" y="389" font-size="14" fill="#b4bfcd" font-weight="700" text-anchor="start">壓力往下游變小，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dp</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">dx</tspan> 是負的，<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">U</tspan> 才是正的</text>
+</svg>

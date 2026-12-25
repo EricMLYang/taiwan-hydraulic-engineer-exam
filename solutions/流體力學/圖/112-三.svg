@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 360 400" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>六個變數，收成三個數字</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="400" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">六個變數，收成三個數字</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩個長度只挑一個當尺</text>
+<path d="M176.0 104.0L236.0 80.0L236.0 176.0L176.0 200.0Z" fill="#3b4b68" stroke="#f4f7fb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="206.0" cy="140.0" r="6" fill="#ffd166"/>
+<text x="220" y="146" font-size="16" fill="#ffd166" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">p</tspan></text>
+<line x1="60.0" y1="118.0" x2="154.0" y2="118.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="164.0,118.0 154.0,123.2 154.0,112.8" fill="#7cc6ff"/>
+<line x1="60.0" y1="146.0" x2="154.0" y2="146.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="164.0,146.0 154.0,151.2 154.0,140.8" fill="#7cc6ff"/>
+<line x1="60.0" y1="174.0" x2="154.0" y2="174.0" stroke="#7cc6ff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="164.0,174.0 154.0,179.2 154.0,168.8" fill="#7cc6ff"/>
+<text x="40" y="150" font-size="17" fill="#7cc6ff" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan></text>
+<line x1="250.0" y1="129.0" x2="250.0" y2="88.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,82.0 253.1,88.0 246.9,88.0" fill="#b4bfcd"/>
+<line x1="250.0" y1="129.0" x2="250.0" y2="170.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,176.0 246.9,170.0 253.1,170.0" fill="#b4bfcd"/>
+<text x="262" y="134" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="start">高 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<line x1="208.0" y1="200.0" x2="183.6" y2="209.8" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="178.0,212.0 182.4,206.9 184.7,212.7" fill="#b4bfcd"/>
+<line x1="208.0" y1="200.0" x2="232.4" y2="190.2" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="238.0,188.0 233.6,193.1 231.3,187.3" fill="#b4bfcd"/>
+<text x="222" y="218" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="start">寬 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">b</tspan></text>
+<rect x="12.0" y="240.0" width="105.3" height="54.0" rx="10" fill="#182234" stroke="#ffd166" stroke-width="1.5"/>
+<text x="64.6667" y="261" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">壓力係數</text>
+<text x="64.6667" y="283" font-size="16" fill="#ffd166" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">p</tspan>/(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ρV</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-4.4" font-size="12.6">2</tspan><tspan dy="4.4">​</tspan>)</text>
+<rect x="127.3" y="240.0" width="105.3" height="54.0" rx="10" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="180" y="261" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">長寬比</text>
+<text x="180" y="283" font-size="16" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">b</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<rect x="242.7" y="240.0" width="105.3" height="54.0" rx="10" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="295.333" y="261" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">雷諾數</text>
+<text x="295.333" y="283" font-size="16" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ρVh</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">μ</tspan></text>
+<rect x="12.0" y="306.0" width="336.0" height="80.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="331" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">6 個變數－3 種因次（M、L、T）＝3 個</text>
+<text x="24" y="353" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ρ</tspan>、<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan>、<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan> 當尺，去量剩下的三個</text>
+<text x="24" y="375" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">壓力係數只看長寬比和雷諾數</text>
+</svg>

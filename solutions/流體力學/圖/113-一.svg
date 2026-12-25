@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 360 470" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>五個名詞，各一張小圖</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="470" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">五個名詞，各一張小圖</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每題 4 分：一句定義＋一張圖＋一個例子</text>
+<rect x="12.0" y="74.0" width="164.0" height="98.0" rx="8" fill="#182234"/>
+<text x="94" y="190" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">（一）二相流</text>
+<rect x="20.0" y="94.0" width="148.0" height="60.0" rx="4" fill="#24508a"/>
+<circle cx="36.0" cy="108.0" r="5" fill="#dff0ff"/>
+<circle cx="60.0" cy="122.0" r="4" fill="#dff0ff"/>
+<circle cx="82.0" cy="106.0" r="6" fill="#dff0ff"/>
+<circle cx="108.0" cy="118.0" r="5" fill="#dff0ff"/>
+<circle cx="130.0" cy="104.0" r="4" fill="#dff0ff"/>
+<circle cx="150.0" cy="114.0" r="5" fill="#dff0ff"/>
+<circle cx="72.0" cy="138.0" r="3.4" fill="#dff0ff"/>
+<line x1="52.0" y1="146.0" x2="124.0" y2="146.0" stroke="#f4f7fb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="132.0,146.0 124.0,150.2 124.0,141.8" fill="#f4f7fb"/>
+<text x="94" y="89" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">水＋氣泡</text>
+<rect x="184.0" y="74.0" width="164.0" height="98.0" rx="8" fill="#182234"/>
+<text x="266" y="190" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">（二）邊界層</text>
+<line x1="192.0" y1="160.0" x2="340.0" y2="160.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
+<path d="M194.0 158.0L195.4 153.4L196.9 151.5L198.3 150.0L199.8 148.8L201.2 147.7L202.7 146.7L204.2 145.8L205.6 145.0L207.1 144.2L208.5 143.5L209.9 142.7L211.4 142.1L212.8 141.4L214.3 140.8L215.8 140.2L217.2 139.6L218.7 139.0L220.1 138.5L221.6 137.9L223.0 137.4L224.4 136.9L225.9 136.4L227.3 135.9L228.8 135.5L230.2 135.0L231.7 134.5L233.2 134.1L234.6 133.7L236.1 133.2L237.5 132.8L238.9 132.4L240.4 132.0L241.8 131.6L243.3 131.2L244.8 130.8L246.2 130.4L247.7 130.0L249.1 129.6L250.6 129.3L252.0 128.9L253.4 128.5L254.9 128.2L256.4 127.8L257.8 127.5L259.2 127.1L260.7 126.8L262.1 126.5L263.6 126.1L265.1 125.8L266.5 125.5L267.9 125.1L269.4 124.8L270.9 124.5L272.3 124.2L273.8 123.9L275.2 123.6L276.6 123.3L278.1 123.0L279.6 122.7L281.0 122.4L282.4 122.1L283.9 121.8L285.4 121.5L286.8 121.2L288.2 120.9L289.7 120.6L291.1 120.3L292.6 120.1L294.1 119.8L295.5 119.5L296.9 119.2L298.4 119.0L299.9 118.7L301.3 118.4L302.8 118.2L304.2 117.9L305.6 117.6L307.1 117.4L308.6 117.1L310.0 116.9L311.4 116.6L312.9 116.3L314.4 116.1L315.8 115.8L317.2 115.6L318.7 115.3L320.1 115.1L321.6 114.8L323.0 114.6L324.5 114.4L325.9 114.1L327.4 113.9L328.9 113.6L330.3 113.4L331.8 113.2L333.2 112.9L334.6 112.7L336.1 112.5L337.5 112.2L339.0 112.0" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="296.0" y1="152.0" x2="302.0" y2="152.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="308.0,152.0 302.0,155.1 302.0,148.9" fill="#7cc6ff"/>
+<line x1="296.0" y1="142.0" x2="310.0" y2="142.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="316.0,142.0 310.0,145.1 310.0,138.9" fill="#7cc6ff"/>
+<line x1="296.0" y1="132.0" x2="316.0" y2="132.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="322.0,132.0 316.0,135.1 316.0,128.9" fill="#7cc6ff"/>
+<line x1="296.0" y1="122.0" x2="320.0" y2="122.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="326.0,122.0 320.0,125.1 320.0,118.9" fill="#7cc6ff"/>
+<line x1="296.0" y1="112.0" x2="322.0" y2="112.0" stroke="#7cc6ff" stroke-width="2" stroke-linecap="round"/>
+<polygon points="328.0,112.0 322.0,115.1 322.0,108.9" fill="#7cc6ff"/>
+<text x="194" y="92" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">黃線以內被拖慢</text>
+<rect x="12.0" y="202.0" width="164.0" height="98.0" rx="8" fill="#182234"/>
+<text x="94" y="318" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">（三）自由渦流</text>
+<circle cx="94.0" cy="251.0" r="12" fill="none" stroke="#3a5f8f" stroke-width="1.6"/>
+<circle cx="94.0" cy="251.0" r="24" fill="none" stroke="#3a5f8f" stroke-width="1.6"/>
+<circle cx="94.0" cy="251.0" r="42" fill="none" stroke="#3a5f8f" stroke-width="1.6"/>
+<line x1="106.0" y1="266.0" x2="106.0" y2="244.0" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="106.0,236.0 110.2,244.0 101.8,244.0" fill="#7cc6ff"/>
+<line x1="118.0" y1="259.5" x2="118.0" y2="250.5" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="118.0,242.5 122.2,250.5 113.8,250.5" fill="#7cc6ff"/>
+<line x1="136.0" y1="255.5" x2="136.0" y2="254.5" stroke="#7cc6ff" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="136.0,246.5 140.2,254.5 131.8,254.5" fill="#7cc6ff"/>
+<text x="22" y="220" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">越裡面</text>
+<text x="22" y="236" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">越快</text>
+<rect x="184.0" y="202.0" width="164.0" height="98.0" rx="8" fill="#182234"/>
+<text x="266" y="318" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">（四）停滯點</text>
+<circle cx="288.0" cy="252.0" r="24" fill="#3b4b68" stroke="#f4f7fb" stroke-width="2"/>
+<path d="M192 230C236 230 252 212 288 212S324 220 342 220" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 242C236 242 252 222 288 222S324 232 342 232" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 262C236 262 252 282 288 282S324 272 342 272" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 274C236 274 252 292 288 292S324 284 342 284" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="192.0" y1="252.0" x2="248.0" y2="252.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="256.0,252.0 248.0,256.2 248.0,247.8" fill="#7cc6ff"/>
+<circle cx="264.0" cy="252.0" r="6" fill="#ff9b85"/>
+<text x="288" y="257" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">橋墩</text>
+<rect x="12.0" y="330.0" width="164.0" height="98.0" rx="8" fill="#182234"/>
+<text x="94" y="446" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">（五）煙線</text>
+<circle cx="30.0" cy="390.0" r="5" fill="#ff9b85"/>
+<path d="M30 390C62 350 86 416 116 380S152 360 168 366" fill="none" stroke="#c5cedb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="26" y="414" font-size="13" fill="#ff9b85" font-weight="400" text-anchor="start">放染料</text>
+<text x="116" y="350" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">拍一張照</text>
+<text x="188" y="352" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">例子：</text>
+<text x="188" y="372.25" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">（一）溢洪道摻氣水流</text>
+<text x="188" y="392.5" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">（二）河床剪應力</text>
+<text x="188" y="412.75" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">（三）取水口漩渦</text>
+<text x="188" y="433" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="start">（四）橋墩沖刷</text>
+</svg>

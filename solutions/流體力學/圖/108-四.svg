@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="928" viewBox="0 0 360 464" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>球一邊轉一邊飛，就有昇力</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="464" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">球一邊轉一邊飛，就有昇力</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">上面的空氣被球面帶快，壓力變小</text>
+<path d="M24 98C110 98 130 81.0 180 81.0S250 98 330 98" fill="none" stroke="#7cc6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 110C110 110 130 97.0 180 97.0S250 110 330 110" fill="none" stroke="#7cc6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 190C110 190 130 197.0 180 197.0S250 190 330 190" fill="none" stroke="#7cc6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 202C110 202 130 212.0 180 212.0S250 202 330 202" fill="none" stroke="#7cc6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180.0" cy="150.0" r="34" fill="#3b4b68" stroke="#f4f7fb" stroke-width="2.4"/>
+<path d="M160 142A22 22 0 0 1 199 139" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="197.0" y1="135.0" x2="197.6" y2="136.1" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+<polygon points="202.0,144.0 193.5,138.4 201.7,133.9" fill="#ffd166"/>
+<line x1="180.0" y1="150.0" x2="180.0" y2="96.0" stroke="#8fe3b0" stroke-width="4.4" stroke-linecap="round"/>
+<polygon points="180.0,84.0 186.2,96.0 173.8,96.0" fill="#8fe3b0"/>
+<text x="192" y="82" font-size="15" fill="#8fe3b0" font-weight="700" text-anchor="start">昇力 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan></text>
+<text x="74" y="79" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">上面：快、壓力小</text>
+<text x="84" y="222" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">下面：慢、壓力大</text>
+<text x="26" y="146" font-size="16" fill="#7cc6ff" font-weight="700" text-anchor="start"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan></text>
+<line x1="44.0" y1="142.0" x2="86.0" y2="142.0" stroke="#7cc6ff" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="96.0,142.0 86.0,147.2 86.0,136.8" fill="#7cc6ff"/>
+<rect x="12.0" y="236.0" width="163.0" height="54.0" rx="10" fill="#182234" stroke="#ffd166" stroke-width="1.5"/>
+<text x="93.5" y="257" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">昇力係數</text>
+<text x="93.5" y="279" font-size="16" fill="#ffd166" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">F</tspan>/(<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ρV</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-4.4" font-size="12.6">2</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="4.4" font-style="italic">D</tspan><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" dy="-4.4" font-size="12.6">2</tspan><tspan dy="4.4">​</tspan>)</text>
+<rect x="185.0" y="236.0" width="163.0" height="54.0" rx="10" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="266.5" y="257" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">雷諾數（黏不黏）</text>
+<text x="266.5" y="279" font-size="16" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ρVD</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">μ</tspan></text>
+<rect x="12.0" y="298.0" width="163.0" height="54.0" rx="10" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="93.5" y="319" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">相對糙度（粗不粗）</text>
+<text x="93.5" y="341" font-size="16" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ε</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan></text>
+<rect x="185.0" y="298.0" width="163.0" height="54.0" rx="10" fill="#182234" stroke="#7cc6ff" stroke-width="1.5"/>
+<text x="266.5" y="319" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">轉速比（轉多快）</text>
+<text x="266.5" y="341" font-size="16" fill="#f4f7fb" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">ωD</tspan>/<tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan></text>
+<rect x="12.0" y="366.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="391" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">7 個變數－3 種因次（M、L、T）＝4 個</text>
+<text x="24" y="413" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">糙度是長度，跟 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan> 比；轉速跟 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan> 比</text>
+<text x="24" y="435" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">昇力係數只看後面三個數字</text>
+</svg>

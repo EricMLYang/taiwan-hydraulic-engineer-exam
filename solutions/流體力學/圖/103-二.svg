@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="892" viewBox="0 0 360 446" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>縮小 100 倍，每個量縮得不一樣</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="446" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">縮小 100 倍，每個量縮得不一樣</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">只推一次流速，其他用長度和流速組出來</text>
+<path d="M24.0 92.0L86.0 92.0L86.0 170.0L24.0 170.0Z" fill="url(#w)"/>
+<path d="M86.0 170.0L86.0 78.0L104.0 78.0L154.0 170.0Z" fill="#56637d" stroke="#f4f7fb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.0 146.6L280.6 146.6L280.6 170.0L262.0 170.0Z" fill="url(#w)"/>
+<path d="M280.6 170.0L280.6 142.4L286.0 142.4L301.0 170.0Z" fill="#56637d" stroke="#f4f7fb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="16.0" y1="170.0" x2="344.0" y2="170.0" stroke="#7a5f43" stroke-width="4" stroke-linecap="round"/>
+<text x="96" y="192" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">現場</text>
+<text x="282" y="192" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">模型（沒照比例畫）</text>
+<line x1="196.0" y1="130.0" x2="235.0" y2="130.0" stroke="#b4bfcd" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="244.0,130.0 235.0,134.7 235.0,125.3" fill="#b4bfcd"/>
+<text x="40" y="222" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle"></text>
+<text x="126" y="222" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">現場</text>
+<text x="216" y="222" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">縮幾倍</text>
+<text x="304" y="222" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">模型</text>
+<line x1="20.0" y1="232.0" x2="340.0" y2="232.0" stroke="#2a3852" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="252" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">流速</text>
+<text x="126" y="252" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">5.0 m/s</text>
+<text x="216" y="252" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">10</text>
+<text x="304" y="252" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">0.5 m/s</text>
+<line x1="20.0" y1="262.0" x2="340.0" y2="262.0" stroke="#2a3852" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="282" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">時間</text>
+<text x="126" y="282" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">10 小時</text>
+<text x="216" y="282" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">10</text>
+<text x="304" y="282" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">1 小時</text>
+<line x1="20.0" y1="292.0" x2="340.0" y2="292.0" stroke="#2a3852" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="312" font-size="14.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">流量</text>
+<text x="126" y="312" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">2000 m³/s</text>
+<text x="216" y="312" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="middle">100,000</text>
+<text x="304" y="312" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">0.02 m³/s</text>
+<rect x="12.0" y="334.0" width="336.0" height="86.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="24" y="359" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">流速比＝√(1/100)＝1/10</text>
+<text x="24" y="381" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">時間＝長度÷流速 → 1/10</text>
+<text x="24" y="403" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">流量＝流速×面積 → 1/10×1/10,000</text>
+</svg>
