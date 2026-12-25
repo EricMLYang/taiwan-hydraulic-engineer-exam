@@ -24,24 +24,26 @@
 | 科目 | 約 | 教材 | 考古題詳解（102～115 年） |
 |---|---|---|---|
 | [基礎數學與力學](subjects/00-基礎數學/README.md) | 用到才補 | 7 份 | — |
-| [流體力學](subjects/01-流體力學/README.md) | 8 週 | 7 份 | [67／71](solutions/流體力學/README.md) |
-| [渠道水力學](subjects/02-渠道水力學/README.md) | 7 週 | 6 份 | [58／68](solutions/渠道水力學/README.md) |
-| [水文學](subjects/03-水文學/README.md) | 7 週 | 6 份 | [66／68](solutions/水文學/README.md) |
-| [大地工程學](subjects/04-大地工程學/README.md) | 7 週 | 7 份 | [67／76](solutions/大地工程學/README.md) |
-| [水資源工程與規劃](subjects/05-水資源工程與規劃/README.md) | 4 週 | 3 份 | [8／68](solutions/水資源工程與規劃/README.md)，待補 |
-| [水利工程](subjects/06-水利工程/README.md) | 2 週 | 4 份 | 0／67，待補 |
+| [流體力學](subjects/01-流體力學/README.md) | 8 週 | 7 份 | [67／67](solutions/流體力學/README.md) |
+| [渠道水力學](subjects/02-渠道水力學/README.md) | 7 週 | 6 份 | [58／58](solutions/渠道水力學/README.md) |
+| [水文學](subjects/03-水文學/README.md) | 7 週 | 6 份 | [66／66](solutions/水文學/README.md) |
+| [大地工程學](subjects/04-大地工程學/README.md) | 7 週 | 7 份 | [67／67](solutions/大地工程學/README.md) |
+| [水資源工程與規劃](subjects/05-水資源工程與規劃/README.md) | 4 週 | 3 份 | [8／64](solutions/水資源工程與規劃/README.md)，待補 |
+| [水利工程](subjects/06-水利工程/README.md) | 2 週 | 4 份 | 0／66，待補 |
 
 原卷與逐題索引在〈[歷屆試題](exams/README.md)〉。
 
 ## 內容有多可信
 
-申論題官方不公布答案，所以每份詳解都標狀態：
+申論題官方不公布答案，所以每份詳解都標狀態。以「題」計算，六科共 388 題，已有詳解 266 題：
 
 | 狀態 | 意思 | 詳解數 |
 |---|---|---|
 | 草稿 | 只有一個模型寫，或解法有爭議 | 1 |
-| 雙模型一致 | Claude 與 Codex 各自解題，數值相同 | 265 |
+| 雙模型一致 | Claude 與 Codex 各自解題，計算數字相同、申論要點相同 | 265 |
 | 人工核對 | 有人對過課本或手算過 | 0 |
+
+40 份教材也標了狀態：例題都由兩個模型算過，還沒有人對過課本。
 
 兩個模型也可能一起錯。和課本或現行法規不同時，以課本和法規為準。發現錯誤，請照〈[勘誤方式](CONTRIBUTING.md)〉告訴我們。
 
