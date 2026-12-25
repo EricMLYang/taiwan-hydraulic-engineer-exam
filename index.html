@@ -93,7 +93,7 @@ footer{color:#a9b4c2;font-size:15px;border-top:1px solid #2b3850;padding-top:22p
 
 <section>
   <h2>內容有多可信</h2>
-  <p class="sub">教材與詳解由 AI 撰寫。291 題詳解中，有 265 題是兩個 AI 各自解題、答案一致，26 題是還沒核對的草稿；<b>還沒有人工逐題核對課本</b>。和課本或現行法規不同時，以課本和法規為準。發現錯誤，請<a data-gh="CONTRIBUTING.md">告訴我們怎麼改</a>。</p>
+  <p class="sub">教材與詳解由 AI 撰寫。388 題詳解中，有 265 題是兩個 AI 各自解題、答案一致，123 題是還沒核對的草稿；<b>還沒有人工逐題核對課本</b>。和課本或現行法規不同時，以課本和法規為準。發現錯誤，請<a data-gh="CONTRIBUTING.md">告訴我們怎麼改</a>。</p>
 </section>
 </main>
 <footer>教材、詳解、動畫與程式採 <a data-gh="LICENSE">CC BY-NC-SA 4.0</a>：可以分享和改作，要註明出處，不能商用。試題來自考選部，不在授權範圍內。<br><a data-gh="">在 GitHub 看全部內容</a></footer>
@@ -110,8 +110,8 @@ const SIX = [
   ['渠道水力學', '02-渠道水力學', '一道水面，穿過閘門再跳起來', 6, 58],
   ['水文學', '03-水文學', '一場雨，從山坡流到水庫', 9, 66],
   ['大地工程學', '04-大地工程學', '房子旁邊，挖了一個坑', 9, 67],
-  ['水資源工程與規劃', '05-水資源工程與規劃', '一座水庫，分給電廠、田和城市', 3, 33],
-  ['水利工程', '06-水利工程', '一座夾在海和河中間的城', 4, 0],
+  ['水資源工程與規劃', '05-水資源工程與規劃', '一座水庫，分給電廠、田和城市', 3, 64],
+  ['水利工程', '06-水利工程', '一座夾在海和河中間的城', 4, 66],
 ]
 six.innerHTML = SIX.map(([s, d, t, n, k], i) => `<li><a href="subjects/${d}/${s}的本質.html"><figure><img src="site/0${i + 1}.jpg" width="720" height="504" alt="" loading="lazy"><figcaption>▶ 3 分鐘</figcaption></figure><h3>${s}</h3><p>${t}</p></a>
 <div class="more"><a href="subjects/短片.html#${s}">短片 ${LIST.find(([x]) => x === s)[1].length} 支</a><a data-gh="subjects/${d}/README.md">教材 ${n} 份</a>${k ? `<a data-gh="solutions/${s}/README.md">詳解 ${k} 題</a>` : ''}</div></li>`).join('')
