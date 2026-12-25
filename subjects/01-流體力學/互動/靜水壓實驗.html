@@ -332,7 +332,7 @@ function motion(){
 $('#motion').onclick=()=>{stopTween();paused=!paused;motion()}
 motion()
 $('#expand').hidden=!document.fullscreenEnabled
-$('#expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
+$('#expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{$('#expand').hidden=true})
 document.onfullscreenchange=()=>{
  const b=$('#expand')
  b.title=document.fullscreenElement?'退出全螢幕':'全螢幕'
