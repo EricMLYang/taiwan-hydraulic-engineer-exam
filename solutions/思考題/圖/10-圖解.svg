@@ -30,7 +30,7 @@
 <path d="M46.0 420.0L46.0 111.7L47.2 111.7L51.8 214.5L57.7 265.9L57.7 420.0Z" fill="#ff9b85" opacity="0.85"/>
 <path d="M46.0 420.0L46.0 360.0L47.2 360.0L51.8 380.0L57.7 390.0L104.4 410.0L338.0 420.0Z" fill="#7cc6ff" opacity="0.62"/>
 <path d="M46.0 360.0L47.2 360.0L51.8 380.0L57.7 390.0L104.4 410.0L338.0 420.0" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="75.2" y="180" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">堤防後面多了 5.14 倍的東西</text>
+<text x="75.2" y="180" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">堤防後面的東西變成 5.14 倍</text>
 <text x="75.2" y="201" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="start">很少淹，一淹就很慘</text>
 <text x="75.2" y="222" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">每年 0.447 億</text>
 <text x="127.76" y="344" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">以前：常常淹，每次不多</text>
