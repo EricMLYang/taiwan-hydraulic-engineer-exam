@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="668" viewBox="0 0 360 334" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水位往下降，黏土被壓得更緊</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="334" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水位往下降，黏土被壓得更緊</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從側面看地底</text>
+<rect x="20.0" y="74.0" width="210.0" height="90.0" rx="0" fill="#8a7550"/>
+<rect x="20.0" y="164.0" width="210.0" height="120.0" rx="0" fill="#5b4a3a"/>
+<rect x="20.0" y="284.0" width="210.0" height="30.0" rx="0" fill="#8a7550"/>
+<text x="74" y="132" font-size="15.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">砂 6 m</text>
+<text x="74" y="220" font-size="15.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">黏土 8 m</text>
+<text x="74" y="242" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">擠水擠得很慢</text>
+<text x="74" y="304" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">砂</text>
+<line x1="134.0" y1="74.0" x2="248.0" y2="74.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M230 63h12l-6 9z" fill="none" stroke="#7cc6ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254" y="83" font-size="13.5" fill="#7cc6ff" font-weight="600" text-anchor="start">原本：地表</text>
+<line x1="134.0" y1="119.0" x2="248.0" y2="119.0" stroke="#ffd166" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M230 108h12l-6 9z" fill="none" stroke="#ffd166" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254" y="124" font-size="13.5" fill="#ffd166" font-weight="600" text-anchor="start">抽水後：深 3 m</text>
+<line x1="134.0" y1="149.0" x2="248.0" y2="149.0" stroke="#ff9b85" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M230 138h12l-6 9z" fill="none" stroke="#ff9b85" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254" y="154" font-size="13.5" fill="#ff9b85" font-weight="600" text-anchor="start">大旱：深 5 m</text>
+<circle cx="188.0" cy="224.0" r="6" fill="#f4f7fb"/>
+<line x1="196.0" y1="224.0" x2="250.0" y2="224.0" stroke="#f4f7fb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="254" y="221" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="start">黏土中點</text>
+<text x="254" y="241" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">深 10 m</text>
+<line x1="150.0" y1="186.0" x2="150.0" y2="176.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="150.0,168.0 154.2,176.0 145.8,176.0" fill="#7cc6ff"/>
+<line x1="150.0" y1="262.0" x2="150.0" y2="272.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="150.0,280.0 145.8,272.0 154.2,272.0" fill="#7cc6ff"/>
+<text x="254" y="278" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="start">水往兩邊擠出</text>
+<line x1="156.0" y1="272.0" x2="250.0" y2="273.0" stroke="#7cc6ff" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+</svg>

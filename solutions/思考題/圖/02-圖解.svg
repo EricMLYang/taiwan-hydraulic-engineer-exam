@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 360 560" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>跑太慢或太快，功率都是 0</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="560" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">跑太慢或太快，功率都是 0</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">橫軸是板子的速度，最高點就是最好的速度</text>
+<line x1="52.0" y1="262.0" x2="338.0" y2="262.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="266.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="52.0" y1="213.4" x2="338.0" y2="213.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="217.929" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">40</text>
+<line x1="52.0" y1="164.9" x2="338.0" y2="164.9" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="169.357" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">80</text>
+<line x1="52.0" y1="116.3" x2="338.0" y2="116.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="120.786" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">120</text>
+<line x1="52.0" y1="262.0" x2="52.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="52" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="99.7" y1="262.0" x2="99.7" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="99.6667" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="147.3" y1="262.0" x2="147.3" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="147.333" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">10</text>
+<line x1="195.0" y1="262.0" x2="195.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="195" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">15</text>
+<line x1="242.7" y1="262.0" x2="242.7" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="242.667" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">20</text>
+<line x1="290.3" y1="262.0" x2="290.3" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="290.333" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">25</text>
+<line x1="338.0" y1="262.0" x2="338.0" y2="266.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="280" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">30</text>
+<line x1="52.0" y1="262.0" x2="338.0" y2="262.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="52.0" y1="262.0" x2="52.0" y2="92.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="297" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">板子的速度 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">u</tspan>（m/s）</text>
+<text x="48" y="83" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">功率（kW）</text>
+<path d="M52.0 262.0L56.8 256.7L61.5 251.8L66.3 247.2L71.1 243.0L75.8 239.0L80.6 235.4L85.4 232.2L90.1 229.2L94.9 226.5L99.7 224.1L104.4 221.9L109.2 220.0L114.0 218.4L118.7 217.0L123.5 215.9L128.3 215.0L133.0 214.3L137.8 213.8L142.6 213.5L147.3 213.4L152.1 213.5L156.9 213.8L161.6 214.2L166.4 214.8L171.2 215.5L175.9 216.4L180.7 217.4L185.5 218.5L190.2 219.7L195.0 221.0L199.8 222.4L204.5 223.9L209.3 225.5L214.1 227.1L218.8 228.8L223.6 230.5L228.4 232.3L233.1 234.1L237.9 235.9L242.7 237.7L247.4 239.5L252.2 241.3L257.0 243.1L261.7 244.9L266.5 246.6L271.3 248.3L276.0 249.9L280.8 251.5L285.6 253.0L290.3 254.4L295.1 255.7L299.9 256.9L304.6 258.1L309.4 259.0L314.2 259.9L318.9 260.6L323.7 261.2L328.5 261.6L333.2 261.9L338.0 262.0" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52.0 262.0L56.8 256.6L61.5 251.4L66.3 246.4L71.1 241.6L75.8 237.0L80.6 232.5L85.4 228.2L90.1 224.1L94.9 220.2L99.7 216.5L104.4 212.9L109.2 209.5L114.0 206.4L118.7 203.3L123.5 200.5L128.3 197.9L133.0 195.4L137.8 193.1L142.6 191.1L147.3 189.1L152.1 187.4L156.9 185.9L161.6 184.5L166.4 183.3L171.2 182.3L175.9 181.5L180.7 180.9L185.5 180.4L190.2 180.1L195.0 180.0L199.8 180.1L204.5 180.4L209.3 180.9L214.1 181.5L218.8 182.3L223.6 183.3L228.4 184.5L233.1 185.9L237.9 187.4L242.7 189.1L247.4 191.1L252.2 193.1L257.0 195.4L261.7 197.9L266.5 200.5L271.3 203.3L276.0 206.4L280.8 209.5L285.6 212.9L290.3 216.5L295.1 220.2L299.9 224.1L304.6 228.2L309.4 232.5L314.2 237.0L318.9 241.6L323.7 246.4L328.5 251.4L333.2 256.6L338.0 262.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52.0 262.0L56.8 251.3L61.5 240.9L66.3 230.9L71.1 221.2L75.8 211.9L80.6 203.0L85.4 194.4L90.1 186.2L94.9 178.4L99.7 170.9L104.4 163.8L109.2 157.1L114.0 150.7L118.7 144.7L123.5 139.1L128.3 133.8L133.0 128.9L137.8 124.3L142.6 120.1L147.3 116.3L152.1 112.8L156.9 109.7L161.6 107.0L166.4 104.6L171.2 102.6L175.9 101.0L180.7 99.7L185.5 98.8L190.2 98.3L195.0 98.1L199.8 98.3L204.5 98.8L209.3 99.7L214.1 101.0L218.8 102.6L223.6 104.6L228.4 107.0L233.1 109.7L237.9 112.8L242.7 116.3L247.4 120.1L252.2 124.3L257.0 128.9L261.7 133.8L266.5 139.1L271.3 144.7L276.0 150.7L280.8 157.1L285.6 163.8L290.3 170.9L295.1 178.4L299.9 186.2L304.6 194.4L309.4 203.0L314.2 211.9L318.9 221.2L323.7 230.9L328.5 240.9L333.2 251.3L338.0 262.0" fill="none" stroke="#8fe3b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="147.3" cy="213.4" r="5" fill="#ffd166"/>
+<circle cx="195.0" cy="180.0" r="5" fill="#7cc6ff"/>
+<circle cx="195.0" cy="98.1" r="5" fill="#8fe3b0"/>
+<text x="195" y="88.0714" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="middle">勺子 135</text>
+<text x="195" y="170.036" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="middle">一排平板 67.5</text>
+<text x="143.333" y="233.429" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle">一塊板 40</text>
+<line x1="20.0" y1="312.0" x2="340.0" y2="312.0" stroke="#3a4d70" stroke-width="1.4" stroke-linecap="round"/>
+<text x="180" y="338" font-size="16" fill="#f4f7fb" font-weight="800" text-anchor="middle">水柱每秒帶來 135 kJ，去了哪裡？</text>
+<text x="30" y="369" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="start">一塊板（10 m/s）</text>
+<rect x="30.0" y="376.0" width="87.4" height="26.0" rx="3" fill="#8fe3b0"/>
+<text x="74.4444" y="394" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">板 40</text>
+<rect x="118.9" y="376.0" width="109.6" height="26.0" rx="3" fill="#ff9b85"/>
+<text x="174.444" y="394" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">濺走 50</text>
+<rect x="230.0" y="376.0" width="98.5" height="26.0" rx="3" fill="#7cc6ff"/>
+<text x="280" y="394" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">水柱變長 45</text>
+<text x="30" y="431" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="start">一排平板（15 m/s）</text>
+<rect x="30.0" y="438.0" width="148.5" height="26.0" rx="3" fill="#8fe3b0"/>
+<text x="105" y="456" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">板 67.5</text>
+<rect x="180.0" y="438.0" width="148.5" height="26.0" rx="3" fill="#ff9b85"/>
+<text x="255" y="456" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">濺走 67.5</text>
+<text x="30" y="493" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="start">一排勺子（15 m/s）</text>
+<rect x="30.0" y="500.0" width="298.5" height="26.0" rx="3" fill="#8fe3b0"/>
+<text x="180" y="518" font-size="13.5" fill="#10151f" font-weight="700" text-anchor="middle">勺子 135</text>
+</svg>

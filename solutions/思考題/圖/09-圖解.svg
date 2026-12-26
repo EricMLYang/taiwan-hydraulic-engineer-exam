@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="744" viewBox="0 0 360 372" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩種錢加起來，中間最低</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="372" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩種錢加起來，中間最低</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">電價 3 元；揚高 30 m 的電費和管徑無關，沒畫</text>
+<line x1="52.0" y1="312.0" x2="338.0" y2="312.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="316.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="52.0" y1="270.0" x2="338.0" y2="270.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="274.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">200</text>
+<line x1="52.0" y1="228.0" x2="338.0" y2="228.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="232.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">400</text>
+<line x1="52.0" y1="186.0" x2="338.0" y2="186.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="190.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">600</text>
+<line x1="52.0" y1="144.0" x2="338.0" y2="144.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="46" y="148.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">800</text>
+<line x1="52.0" y1="312.0" x2="52.0" y2="316.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="52" y="330" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.4</text>
+<line x1="123.5" y1="312.0" x2="123.5" y2="316.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="123.5" y="330" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="195.0" y1="312.0" x2="195.0" y2="316.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="195" y="330" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.6</text>
+<line x1="266.5" y1="312.0" x2="266.5" y2="316.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="266.5" y="330" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.7</text>
+<line x1="338.0" y1="312.0" x2="338.0" y2="316.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="330" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.8</text>
+<line x1="52.0" y1="312.0" x2="338.0" y2="312.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="52.0" y1="312.0" x2="52.0" y2="102.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="347" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">管子直徑 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">D</tspan>（m）</text>
+<text x="48" y="93" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">每年花多少（萬元）</text>
+<path d="M52.0 227.7L55.6 226.7L59.2 225.6L62.7 224.6L66.3 223.5L69.9 222.5L73.5 221.4L77.0 220.4L80.6 219.3L84.2 218.3L87.8 217.2L91.3 216.2L94.9 215.1L98.5 214.1L102.1 213.0L105.6 211.9L109.2 210.9L112.8 209.8L116.3 208.8L119.9 207.7L123.5 206.7L127.1 205.6L130.6 204.6L134.2 203.5L137.8 202.5L141.4 201.4L144.9 200.4L148.5 199.3L152.1 198.3L155.7 197.2L159.2 196.1L162.8 195.1L166.4 194.0L170.0 193.0L173.6 191.9L177.1 190.9L180.7 189.8L184.3 188.8L187.9 187.7L191.4 186.7L195.0 185.6L198.6 184.6L202.1 183.5L205.7 182.5L209.3 181.4L212.9 180.4L216.4 179.3L220.0 178.2L223.6 177.2L227.2 176.1L230.8 175.1L234.3 174.0L237.9 173.0L241.5 171.9L245.1 170.9L248.6 169.8L252.2 168.8L255.8 167.7L259.3 166.7L262.9 165.6L266.5 164.6L270.1 163.5L273.6 162.4L277.2 161.4L280.8 160.3L284.4 159.3L287.9 158.2L291.5 157.2L295.1 156.1L298.7 155.1L302.2 154.0L305.8 153.0L309.4 151.9L313.0 150.9L316.5 149.8L320.1 148.8L323.7 147.7L327.3 146.6L330.8 145.6L334.4 144.5L338.0 143.5" fill="none" stroke="#7cc6ff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52.0 177.4L55.6 185.5L59.2 193.0L62.7 200.0L66.3 206.5L69.9 212.6L73.5 218.2L77.0 223.5L80.6 228.4L84.2 233.0L87.8 237.3L91.3 241.3L94.9 245.1L98.5 248.6L102.1 251.9L105.6 255.0L109.2 257.9L112.8 260.6L116.3 263.2L119.9 265.6L123.5 267.9L127.1 270.0L130.6 272.0L134.2 273.9L137.8 275.7L141.4 277.4L144.9 279.0L148.5 280.5L152.1 282.0L155.7 283.3L159.2 284.6L162.8 285.8L166.4 287.0L170.0 288.1L173.6 289.1L177.1 290.1L180.7 291.0L184.3 291.9L187.9 292.7L191.4 293.5L195.0 294.3L198.6 295.0L202.1 295.7L205.7 296.3L209.3 297.0L212.9 297.5L216.4 298.1L220.0 298.6L223.6 299.2L227.2 299.6L230.8 300.1L234.3 300.6L237.9 301.0L241.5 301.4L245.1 301.8L248.6 302.2L252.2 302.5L255.8 302.9L259.3 303.2L262.9 303.5L266.5 303.8L270.1 304.1L273.6 304.4L277.2 304.6L280.8 304.9L284.4 305.1L287.9 305.3L291.5 305.6L295.1 305.8L298.7 306.0L302.2 306.2L305.8 306.4L309.4 306.6L313.0 306.7L316.5 306.9L320.1 307.1L323.7 307.2L327.3 307.4L330.8 307.5L334.4 307.7L338.0 307.8" fill="none" stroke="#ff9b85" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59.2 106.6L62.7 112.6L66.3 118.0L69.9 123.0L73.5 127.6L77.0 131.9L80.6 135.7L84.2 139.3L87.8 142.5L91.3 145.5L94.9 148.2L98.5 150.6L102.1 152.9L105.6 154.9L109.2 156.8L112.8 158.5L116.3 160.0L119.9 161.3L123.5 162.6L127.1 163.6L130.6 164.6L134.2 165.5L137.8 166.2L141.4 166.8L144.9 167.4L148.5 167.9L152.1 168.2L155.7 168.5L159.2 168.8L162.8 168.9L166.4 169.0L170.0 169.0L173.6 169.0L177.1 168.9L180.7 168.8L184.3 168.7L187.9 168.4L191.4 168.2L195.0 167.9L198.6 167.6L202.1 167.2L205.7 166.8L209.3 166.4L212.9 165.9L216.4 165.4L220.0 164.9L223.6 164.4L227.2 163.8L230.8 163.2L234.3 162.6L237.9 162.0L241.5 161.3L245.1 160.7L248.6 160.0L252.2 159.3L255.8 158.6L259.3 157.8L262.9 157.1L266.5 156.3L270.1 155.6L273.6 154.8L277.2 154.0L280.8 153.2L284.4 152.4L287.9 151.6L291.5 150.8L295.1 149.9L298.7 149.1L302.2 148.2L305.8 147.3L309.4 146.5L313.0 145.6L316.5 144.7L320.1 143.8L323.7 142.9L327.3 142.0L330.8 141.1L334.4 140.2L338.0 139.3" fill="none" stroke="#ffd166" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170.4" cy="169.0" r="7" fill="#ffd166"/>
+<line x1="170.4" y1="312.0" x2="170.4" y2="177.2" stroke="#ffd166" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="170.404" y="155.2" font-size="15" fill="#ffd166" font-weight="800" text-anchor="middle">0.57 m：681</text>
+<text x="295.1" y="180.128" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">管子錢</text>
+<text x="259.35" y="292.184" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">摩擦電費</text>
+<text x="330.85" y="117.75" font-size="14.5" fill="#ffd166" font-weight="700" text-anchor="end">合計</text>
+</svg>

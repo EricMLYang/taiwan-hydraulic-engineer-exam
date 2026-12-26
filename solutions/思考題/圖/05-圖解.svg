@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 360 620" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>B 的洪峰砍半，村子的洪峰反而變大</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="620" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">B 的洪峰砍半，村子的洪峰反而變大</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">藍色是 A，黃色是 B，疊起來就是村子的流量</text>
+<text x="180" y="101" font-size="15.5" fill="#8fe3b0" font-weight="800" text-anchor="middle">沒有池子：B 的水先走掉了</text>
+<line x1="48.0" y1="306.0" x2="338.0" y2="306.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="310.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="48.0" y1="266.2" x2="338.0" y2="266.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="270.66" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">30</text>
+<line x1="48.0" y1="226.3" x2="338.0" y2="226.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="230.82" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">60</text>
+<line x1="48.0" y1="186.5" x2="338.0" y2="186.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="190.98" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">90</text>
+<line x1="48.0" y1="146.6" x2="338.0" y2="146.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="151.14" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">120</text>
+<line x1="66.9" y1="306.0" x2="66.9" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="66.913" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="98.4" y1="306.0" x2="98.4" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="98.4348" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="130.0" y1="306.0" x2="130.0" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.957" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<line x1="161.5" y1="306.0" x2="161.5" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="161.478" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="193.0" y1="306.0" x2="193.0" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="193" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="224.5" y1="306.0" x2="224.5" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="224.522" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="256.0" y1="306.0" x2="256.0" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="256.043" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<line x1="287.6" y1="306.0" x2="287.6" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="287.565" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="319.1" y1="306.0" x2="319.1" y2="310.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="319.087" y="324" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<line x1="48.0" y1="306.0" x2="338.0" y2="306.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="48.0" y1="306.0" x2="48.0" y2="140.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="341" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">第幾小時</text>
+<text x="44" y="131" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<rect x="54.9" y="299.4" width="24.0" height="6.6" rx="0" fill="#2f8fd0"/>
+<rect x="54.9" y="259.5" width="24.0" height="39.8" rx="0" fill="#ffd166"/>
+<rect x="86.4" y="286.1" width="24.0" height="19.9" rx="0" fill="#2f8fd0"/>
+<rect x="86.4" y="206.4" width="24.0" height="79.7" rx="0" fill="#ffd166"/>
+<rect x="118.0" y="259.5" width="24.0" height="46.5" rx="0" fill="#2f8fd0"/>
+<rect x="118.0" y="206.4" width="24.0" height="53.1" rx="0" fill="#ffd166"/>
+<rect x="149.5" y="226.3" width="24.0" height="79.7" rx="0" fill="#2f8fd0"/>
+<rect x="149.5" y="199.8" width="24.0" height="26.6" rx="0" fill="#ffd166"/>
+<rect x="181.0" y="199.8" width="24.0" height="106.2" rx="0" fill="#2f8fd0"/>
+<rect x="181.0" y="186.5" width="24.0" height="13.3" rx="0" fill="#ffd166"/>
+<rect x="212.5" y="213.0" width="24.0" height="93.0" rx="0" fill="#2f8fd0"/>
+<rect x="212.5" y="206.4" width="24.0" height="6.6" rx="0" fill="#ffd166"/>
+<rect x="244.0" y="239.6" width="24.0" height="66.4" rx="0" fill="#2f8fd0"/>
+<rect x="275.6" y="259.5" width="24.0" height="46.5" rx="0" fill="#2f8fd0"/>
+<rect x="307.1" y="279.4" width="24.0" height="26.6" rx="0" fill="#2f8fd0"/>
+<line x1="48.0" y1="186.5" x2="338.0" y2="186.5" stroke="#8fe3b0" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="293.87" y="179.48" font-size="15" fill="#8fe3b0" font-weight="800" text-anchor="middle">洪峰 90</text>
+<text x="180" y="367" font-size="15.5" fill="#ff9b85" font-weight="800" text-anchor="middle">B 蓋了池子：B 的水留到 A 的洪峰才走</text>
+<line x1="48.0" y1="572.0" x2="338.0" y2="572.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="576.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="48.0" y1="532.2" x2="338.0" y2="532.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="536.66" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">30</text>
+<line x1="48.0" y1="492.3" x2="338.0" y2="492.3" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="496.82" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">60</text>
+<line x1="48.0" y1="452.5" x2="338.0" y2="452.5" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="456.98" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">90</text>
+<line x1="48.0" y1="412.6" x2="338.0" y2="412.6" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="417.14" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">120</text>
+<line x1="66.9" y1="572.0" x2="66.9" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="66.913" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="98.4" y1="572.0" x2="98.4" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="98.4348" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">2</text>
+<line x1="130.0" y1="572.0" x2="130.0" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.957" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">3</text>
+<line x1="161.5" y1="572.0" x2="161.5" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="161.478" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">4</text>
+<line x1="193.0" y1="572.0" x2="193.0" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="193" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">5</text>
+<line x1="224.5" y1="572.0" x2="224.5" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="224.522" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">6</text>
+<line x1="256.0" y1="572.0" x2="256.0" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="256.043" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">7</text>
+<line x1="287.6" y1="572.0" x2="287.6" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="287.565" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">8</text>
+<line x1="319.1" y1="572.0" x2="319.1" y2="576.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="319.087" y="590" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">9</text>
+<line x1="48.0" y1="572.0" x2="338.0" y2="572.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="48.0" y1="572.0" x2="48.0" y2="406.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="607" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">第幾小時</text>
+<text x="44" y="397" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">流量（cms）</text>
+<rect x="54.9" y="565.4" width="24.0" height="6.6" rx="0" fill="#2f8fd0"/>
+<rect x="54.9" y="525.5" width="24.0" height="39.8" rx="0" fill="#ffd166"/>
+<rect x="86.4" y="552.1" width="24.0" height="19.9" rx="0" fill="#2f8fd0"/>
+<rect x="86.4" y="512.2" width="24.0" height="39.8" rx="0" fill="#ffd166"/>
+<rect x="118.0" y="525.5" width="24.0" height="46.5" rx="0" fill="#2f8fd0"/>
+<rect x="118.0" y="485.7" width="24.0" height="39.8" rx="0" fill="#ffd166"/>
+<rect x="149.5" y="492.3" width="24.0" height="79.7" rx="0" fill="#2f8fd0"/>
+<rect x="149.5" y="452.5" width="24.0" height="39.8" rx="0" fill="#ffd166"/>
+<rect x="181.0" y="465.8" width="24.0" height="106.2" rx="0" fill="#2f8fd0"/>
+<rect x="181.0" y="425.9" width="24.0" height="39.8" rx="0" fill="#ffd166"/>
+<rect x="212.5" y="479.0" width="24.0" height="93.0" rx="0" fill="#2f8fd0"/>
+<rect x="212.5" y="459.1" width="24.0" height="19.9" rx="0" fill="#ffd166"/>
+<rect x="244.0" y="505.6" width="24.0" height="66.4" rx="0" fill="#2f8fd0"/>
+<rect x="275.6" y="525.5" width="24.0" height="46.5" rx="0" fill="#2f8fd0"/>
+<rect x="307.1" y="545.4" width="24.0" height="26.6" rx="0" fill="#2f8fd0"/>
+<line x1="48.0" y1="425.9" x2="338.0" y2="425.9" stroke="#ff9b85" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="293.87" y="418.92" font-size="15" fill="#ff9b85" font-weight="800" text-anchor="middle">洪峰 110</text>
+</svg>

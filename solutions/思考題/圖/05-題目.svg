@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 360 330" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>兩條支流，在村子前面匯合</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="330" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">兩條支流，在村子前面匯合</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從上空看</text>
+<path d="M52 78Q70 130 104 158T180 232" fill="none" stroke="#2f8fd0" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 150Q262 168 232 196T180 232" fill="none" stroke="#2f8fd0" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 232L180 300" fill="none" stroke="#2f8fd0" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M11.0 109.0L28.0 80.0L45.0 109.0Z" fill="#33507a"/>
+<path d="M67.0 97.0L84.0 68.0L101.0 97.0Z" fill="#33507a"/>
+<path d="M17.0 145.0L34.0 116.0L51.0 145.0Z" fill="#33507a"/>
+<text x="104" y="96" font-size="15" fill="#7cc6ff" font-weight="700" text-anchor="start">A：從山上來</text>
+<text x="104" y="117" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="start">第 5 小時才到洪峰</text>
+<text x="334" y="122" font-size="15" fill="#ffd166" font-weight="700" text-anchor="end">B：離村子近</text>
+<text x="334" y="142" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="end">第 2 小時就到洪峰</text>
+<circle cx="214.0" cy="213.0" r="10" fill="#8fe3b0" stroke="#10151f" stroke-width="2"/>
+<text x="228" y="226" font-size="14" fill="#8fe3b0" font-weight="600" text-anchor="start">池子（㈡ 蓋這裡）</text>
+<circle cx="139.0" cy="185.0" r="10" fill="#10151f" stroke="#8fe3b0" stroke-width="2.6"/>
+<text x="126" y="206" font-size="14" fill="#8fe3b0" font-weight="600" text-anchor="end">（㈢ 改蓋這裡）</text>
+<path d="M198.0 276.0L198.0 267.0L206.0 260.0L214.0 267.0L214.0 276.0Z" fill="#f4f7fb"/>
+<path d="M222.0 284.0L222.0 275.0L230.0 268.0L238.0 275.0L238.0 284.0Z" fill="#f4f7fb"/>
+<path d="M206.0 300.0L206.0 291.0L214.0 284.0L222.0 291.0L222.0 300.0Z" fill="#f4f7fb"/>
+<path d="M232.0 304.0L232.0 295.0L240.0 288.0L248.0 295.0L248.0 304.0Z" fill="#f4f7fb"/>
+<path d="M132.0 284.0L132.0 275.0L140.0 268.0L148.0 275.0L148.0 284.0Z" fill="#f4f7fb"/>
+<path d="M112.0 298.0L112.0 289.0L120.0 282.0L128.0 289.0L128.0 298.0Z" fill="#f4f7fb"/>
+<path d="M140.0 304.0L140.0 295.0L148.0 288.0L156.0 295.0L156.0 304.0Z" fill="#f4f7fb"/>
+<text x="286" y="298" font-size="15.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">村子</text>
+</svg>

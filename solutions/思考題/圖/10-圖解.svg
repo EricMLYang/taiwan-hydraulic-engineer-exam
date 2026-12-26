@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="972" viewBox="0 0 360 486" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>塗色的面積，就是平均每年的損失</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="486" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">塗色的面積，就是平均每年的損失</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">以前矮而寬，後來窄而高；兩塊一樣大</text>
+<line x1="46.0" y1="420.0" x2="338.0" y2="420.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="424.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="46.0" y1="320.0" x2="338.0" y2="320.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="324.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">10</text>
+<line x1="46.0" y1="220.0" x2="338.0" y2="220.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="224.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">20</text>
+<line x1="46.0" y1="120.0" x2="338.0" y2="120.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="40" y="124.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">30</text>
+<line x1="46.0" y1="420.0" x2="46.0" y2="424.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="438" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="104.4" y1="420.0" x2="104.4" y2="424.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="104.4" y="438" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="162.8" y1="420.0" x2="162.8" y2="424.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="162.8" y="438" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.2</text>
+<line x1="221.2" y1="420.0" x2="221.2" y2="424.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="221.2" y="438" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.3</text>
+<line x1="279.6" y1="420.0" x2="279.6" y2="424.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="279.6" y="438" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.4</text>
+<line x1="338.0" y1="420.0" x2="338.0" y2="424.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="338" y="438" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="46.0" y1="420.0" x2="338.0" y2="420.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46.0" y1="420.0" x2="46.0" y2="90.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="338" y="455" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">每年發生的機率（右邊是常來的小洪水）</text>
+<text x="42" y="81" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">淹一次的損失（億元）</text>
+<path d="M46.0 420.0L46.0 111.7L47.2 111.7L51.8 214.5L57.7 265.9L57.7 420.0Z" fill="#ff9b85" opacity="0.85"/>
+<path d="M46.0 420.0L46.0 360.0L47.2 360.0L51.8 380.0L57.7 390.0L104.4 410.0L338.0 420.0Z" fill="#7cc6ff" opacity="0.62"/>
+<path d="M46.0 360.0L47.2 360.0L51.8 380.0L57.7 390.0L104.4 410.0L338.0 420.0" fill="none" stroke="#7cc6ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75.2" y="180" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">堤防後面多了 5.14 倍的東西</text>
+<text x="75.2" y="201" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="start">很少淹，一淹就很慘</text>
+<text x="75.2" y="222" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="start">每年 0.447 億</text>
+<text x="127.76" y="344" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">以前：常常淹，每次不多</text>
+<text x="127.76" y="365" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="start">每年 0.447 億</text>
+<line x1="72.3" y1="175.0" x2="66.4" y2="175.0" stroke="#ff9b85" stroke-width="2" stroke-linecap="round"/>
+<polygon points="59.4,175.0 66.4,171.4 66.4,178.6" fill="#ff9b85"/>
+<text x="61.68" y="444" font-size="13" fill="#f4f7fb" font-weight="400" text-anchor="middle"></text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="600" viewBox="0 0 360 300" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>門底有門檻，門只能往一邊翻</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="300" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">門底有門檻，門只能往一邊翻</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">從側面看；門高 1.2 m、寬 2 m</text>
+<rect x="20.0" y="79.0" width="178.0" height="165.0" rx="0" fill="url(#w)"/>
+<line x1="20.0" y1="79.0" x2="198.0" y2="79.0" stroke="#7cc6ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M54 68h12l-6 9z" fill="none" stroke="#7cc6ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="198.0" y="68.0" width="14.0" height="44.0" rx="0" fill="#56637d"/>
+<rect x="20.0" y="244.0" width="320.0" height="14.0" rx="0" fill="#56637d"/>
+<rect x="212.0" y="227.0" width="17.0" height="17.0" rx="0" fill="#56637d"/>
+<rect x="200.0" y="112.0" width="9.0" height="132.0" rx="2" fill="#ffd166"/>
+<circle cx="204.5" cy="189.0" r="6.5" fill="#10151f" stroke="#f4f7fb" stroke-width="2.4"/>
+<line x1="100.0" y1="112.0" x2="198.0" y2="112.0" stroke="#b4bfcd" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="112.0" y1="95.5" x2="112.0" y2="85.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="112.0,79.0 115.1,85.0 108.9,85.0" fill="#b4bfcd"/>
+<line x1="112.0" y1="95.5" x2="112.0" y2="106.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="112.0,112.0 108.9,106.0 115.1,106.0" fill="#b4bfcd"/>
+<text x="126" y="100.5" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan></text>
+<line x1="212.0" y1="112.0" x2="262.0" y2="112.0" stroke="#b4bfcd" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="212.0" y1="189.0" x2="262.0" y2="189.0" stroke="#b4bfcd" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="256.0" y1="150.5" x2="256.0" y2="118.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="256.0,112.0 259.1,118.0 252.9,118.0" fill="#b4bfcd"/>
+<line x1="256.0" y1="150.5" x2="256.0" y2="183.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="256.0,189.0 252.9,183.0 259.1,183.0" fill="#b4bfcd"/>
+<text x="284" y="155.5" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.7 m</text>
+<line x1="256.0" y1="216.5" x2="256.0" y2="195.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="256.0,189.0 259.1,195.0 252.9,195.0" fill="#b4bfcd"/>
+<line x1="256.0" y1="216.5" x2="256.0" y2="238.0" stroke="#b4bfcd" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="256.0,244.0 252.9,238.0 259.1,238.0" fill="#b4bfcd"/>
+<text x="284" y="221.5" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.5 m</text>
+<text x="60" y="140" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">上游</text>
+<text x="312" y="84" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">下游</text>
+<text x="170" y="194" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">鉸鏈</text>
+<text x="221" y="276" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">門檻</text>
+<line x1="221.0" y1="262.0" x2="221.0" y2="252.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="221.0,246.0 224.1,252.0 217.9,252.0" fill="#b4bfcd"/>
+<line x1="214.0" y1="130.0" x2="235.0" y2="130.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="244.0,130.0 235.0,134.7 235.0,125.3" fill="#ff9b85"/>
+<line x1="194.0" y1="230.0" x2="173.0" y2="230.0" stroke="#ff9b85" stroke-width="3" stroke-linecap="round"/>
+<polygon points="164.0,230.0 173.0,225.3 173.0,234.7" fill="#ff9b85"/>
+<text x="110" y="235" font-size="14" fill="#ff9b85" font-weight="400" text-anchor="middle">翻開的方向</text>
+</svg>

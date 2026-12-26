@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="784" viewBox="0 0 360 392" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>同一支噴嘴，兩種接水的方法</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="392" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">同一支噴嘴，兩種接水的方法</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水柱速度 30 m/s、斷面積 0.01 m²</text>
+<text x="20" y="84" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">㈠ 一塊會後退的平板</text>
+<path d="M18.0 109.0L46.0 109.0L66.0 118.0L66.0 134.0L46.0 143.0L18.0 143.0Z" fill="#56637d"/>
+<rect x="66.0" y="119.0" width="170.0" height="14.0" rx="0" fill="url(#w)"/>
+<rect x="236.0" y="92.0" width="8.0" height="68.0" rx="2" fill="#ffd166"/>
+<path d="M232 118q-2 -14 -14 -24M232 134q-2 14 -14 24" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="252.0" y1="126.0" x2="296.0" y2="126.0" stroke="#8fe3b0" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="306.0,126.0 296.0,131.2 296.0,120.8" fill="#8fe3b0"/>
+<text x="280" y="115" font-size="16" fill="#8fe3b0" font-weight="400" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">u</tspan></text>
+<line x1="96.0" y1="126.0" x2="142.0" y2="126.0" stroke="#f4f7fb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="150.0,126.0 142.0,130.2 142.0,121.8" fill="#f4f7fb"/>
+<text x="122" y="113" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">V</tspan> = 30 m/s</text>
+<text x="150" y="173" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">板子一直退，這段水柱越來越長</text>
+<line x1="20.0" y1="187.0" x2="340.0" y2="187.0" stroke="#3a4d70" stroke-width="1.4" stroke-linecap="round"/>
+<text x="20" y="212" font-size="15" fill="#ffd166" font-weight="700" text-anchor="start">㈡ 一整排平板，裝在輪子上</text>
+<path d="M18.0 229.0L46.0 229.0L66.0 238.0L66.0 254.0L46.0 263.0L18.0 263.0Z" fill="#56637d"/>
+<rect x="66.0" y="239.0" width="146.0" height="14.0" rx="0" fill="url(#w)"/>
+<circle cx="218.0" cy="312.0" r="46" fill="none" stroke="#56637d" stroke-width="7"/>
+<circle cx="218.0" cy="312.0" r="6" fill="#f4f7fb"/>
+<line x1="218.0" y1="263.0" x2="218.0" y2="235.0" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="252.6" y1="277.4" x2="272.4" y2="257.6" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="267.0" y1="312.0" x2="295.0" y2="312.0" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="252.6" y1="346.6" x2="272.4" y2="366.4" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="218.0" y1="361.0" x2="218.0" y2="389.0" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="183.4" y1="346.6" x2="163.6" y2="366.4" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="169.0" y1="312.0" x2="141.0" y2="312.0" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<line x1="183.4" y1="277.4" x2="163.6" y2="257.6" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+<path d="M284 260a84 84 0 0 1 22 40" fill="none" stroke="#8fe3b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308.0 308.0L299.0 297.0L313.0 296.0Z" fill="#8fe3b0"/>
+<text x="322" y="278" font-size="16" fill="#8fe3b0" font-weight="400" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">u</tspan></text>
+<text x="84" y="300" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">前一塊剛離開，</text>
+<text x="84" y="321" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">後一塊就補上</text>
+</svg>

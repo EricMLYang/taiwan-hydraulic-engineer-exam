@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 360 500" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>水壓拆成兩份：一份關門、一份開門</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="500" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">水壓拆成兩份：一份關門、一份開門</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">水漲高時，只有「開門」那一份會變大</text>
+<path d="M128.0 78.0L128.0 222.0L58.0 222.0Z" fill="#7cc6ff" opacity="0.42"/>
+<rect x="128.0" y="78.0" width="7.0" height="144.0" rx="0" fill="#ffd166"/>
+<line x1="36.0" y1="162.0" x2="156.0" y2="162.0" stroke="#f4f7fb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="131.5" cy="162.0" r="6" fill="#10151f" stroke="#f4f7fb" stroke-width="2.2"/>
+<line x1="38.0" y1="174.0" x2="115.0" y2="174.0" stroke="#8fe3b0" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="126.0,174.0 115.0,179.7 115.0,168.3" fill="#8fe3b0"/>
+<text x="94" y="245" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">三角形：推在鉸鏈下方</text>
+<text x="94" y="266" font-size="14.5" fill="#8fe3b0" font-weight="700" text-anchor="middle">把門壓緊</text>
+<rect x="252.0" y="78.0" width="54.0" height="144.0" rx="0" fill="#7cc6ff" opacity="0.42"/>
+<rect x="306.0" y="78.0" width="7.0" height="144.0" rx="0" fill="#ffd166"/>
+<line x1="214.0" y1="162.0" x2="334.0" y2="162.0" stroke="#f4f7fb" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="309.5" cy="162.0" r="6" fill="#10151f" stroke="#f4f7fb" stroke-width="2.2"/>
+<line x1="216.0" y1="150.0" x2="293.0" y2="150.0" stroke="#ff9b85" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="304.0,150.0 293.0,155.7 293.0,144.3" fill="#ff9b85"/>
+<text x="272" y="245" font-size="14" fill="#f4f7fb" font-weight="600" text-anchor="middle">長方形：推在鉸鏈上方</text>
+<text x="272" y="266" font-size="14.5" fill="#ff9b85" font-weight="700" text-anchor="middle">把門推開</text>
+<line x1="56.0" y1="456.0" x2="332.0" y2="456.0" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="460.5" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">0</text>
+<line x1="56.0" y1="399.2" x2="332.0" y2="399.2" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="403.7" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">1</text>
+<line x1="56.0" y1="342.4" x2="332.0" y2="342.4" stroke="#26334a" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="346.9" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">2</text>
+<line x1="56.0" y1="456.0" x2="56.0" y2="460.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="56" y="474" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0</text>
+<line x1="111.2" y1="456.0" x2="111.2" y2="460.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="111.2" y="474" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.2</text>
+<line x1="166.4" y1="456.0" x2="166.4" y2="460.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="166.4" y="474" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.4</text>
+<line x1="221.6" y1="456.0" x2="221.6" y2="460.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="221.6" y="474" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.6</text>
+<line x1="276.8" y1="456.0" x2="276.8" y2="460.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="276.8" y="474" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">0.8</text>
+<line x1="332.0" y1="456.0" x2="332.0" y2="460.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round"/>
+<text x="332" y="474" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="middle">1</text>
+<line x1="56.0" y1="456.0" x2="332.0" y2="456.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="56.0" y1="456.0" x2="56.0" y2="314.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
+<text x="332" y="491" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="end">水面高出門頂 <tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">h</tspan>（m）</text>
+<text x="52" y="305" font-size="13" fill="#b4bfcd" font-weight="400" text-anchor="start">對鉸鏈的力矩（kN·m）</text>
+<path d="M56.0 375.8L332.0 375.8" fill="none" stroke="#8fe3b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56.0 456.0L332.0 322.3" fill="none" stroke="#ff9b85" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="221.6" cy="375.8" r="6" fill="#ffd166"/>
+<text x="100.16" y="366.764" font-size="14" fill="#8fe3b0" font-weight="700" text-anchor="middle">關門：不變</text>
+<text x="221.6" y="331.04" font-size="14" fill="#ff9b85" font-weight="700" text-anchor="middle">開門：一直變大</text>
+<line x1="221.6" y1="382.8" x2="221.6" y2="456.0" stroke="#ffd166" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="229.6" y="432.144" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">0.6 m 打平</text>
+</svg>
