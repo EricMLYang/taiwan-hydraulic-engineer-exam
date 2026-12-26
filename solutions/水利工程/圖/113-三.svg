@@ -5,7 +5,7 @@
 <text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">開發後的尖峰，要壓回開發前</text>
 <path d="M40.0 292.0L136.7 122.0L156.0 156.0Z" fill="#7cc6ff" opacity="0.6"/>
 <path d="M40.0 292.0L136.7 122.0L233.3 292.0" fill="none" stroke="#7cc6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M40.0 292.0L156.0 156.0L272.0 292.0" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40.0 292.0L156.0 156.0L281.7 292.0" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="40.0" y1="292.0" x2="344.0" y2="292.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="40.0" y1="292.0" x2="40.0" y2="96.0" stroke="#b4bfcd" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="40.0" y1="122.0" x2="136.7" y2="122.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
@@ -15,6 +15,7 @@
 <line x1="136.7" y1="122.0" x2="136.7" y2="292.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
 <text x="136.667" y="311" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">90 分</text>
 <text x="233.333" y="311" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">180 分</text>
+<text x="281.7" y="311" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="middle">225 分</text>
 <text x="147.407" y="253.75" font-size="14.5" fill="#7cc6ff" font-weight="700" text-anchor="middle">藍色 ＝ 216 m³</text>
 <text x="201.111" y="143.25" font-size="14" fill="#7cc6ff" font-weight="700" text-anchor="start">開發後流入</text>
 <text x="231.185" y="179.8" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">放出去的水</text>
