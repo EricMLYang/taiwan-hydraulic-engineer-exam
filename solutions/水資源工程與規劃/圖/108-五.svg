@@ -2,7 +2,7 @@
 <title>放水越放越慢：把水分成六層來算</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
 <rect width="360" height="430" rx="12" fill="#10151f"/>
 <text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">放水越放越慢：把水分成六層來算</text>
-<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每一層的時間 ＝ 那層的水量 ÷ 那層的平均流量</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">每一層的時間 ＝ 那層的水量 ÷ 中間水位的流量</text>
 <path d="M160.6 292.0L247.4 292.0L252.2 258.0L155.8 258.0Z" fill="#2a6fa6" stroke="#10151f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="204" y="280" font-size="13.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">2,900 m³</text>
 <text x="346" y="280" font-size="13.5" fill="#ffd166" font-weight="400" text-anchor="end">13.0 小時</text>

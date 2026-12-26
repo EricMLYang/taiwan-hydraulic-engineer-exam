@@ -5,7 +5,7 @@
 <text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">108 年第四題</text>
 <path d="M22.0 300.0L20.0 216.0L46.0 150.0L110.0 108.0L214.0 96.0L296.0 92.0L336.0 124.0L330.0 176.0L296.0 232.0L250.0 262.0L140.0 284.0Z" fill="#1c2f4a" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M22 300Q44 268 60 246T112 196T168 150T236 134" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M112 196Q134 160 166 140T240 112" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 178Q150 152 172 138T240 112" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M44 268Q100 262 142 236T210 186T262 172" fill="none" stroke="#5fb2ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="86.0" cy="178.0" r="7" fill="#10151f" stroke="#f4f7fb" stroke-width="2.2"/>
 <text x="99" y="183" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="start">B</text>
