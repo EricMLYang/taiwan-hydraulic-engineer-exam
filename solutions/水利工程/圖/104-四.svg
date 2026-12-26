@@ -1,41 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 360 430" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
-<title>涵洞卡在哪裡？兩個都算，取小的</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
-<rect width="360" height="430" rx="12" fill="#10151f"/>
-<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">涵洞卡在哪裡？兩個都算，取小的</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 360 470" font-family="PingFang TC,Noto Sans TC,Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>這根管子裝得滿嗎？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
+<rect width="360" height="470" rx="12" fill="#10151f"/>
+<text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">這根管子裝得滿嗎？</text>
 <text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">104 年第四題，垂直方向放大畫</text>
-<path d="M70.0 108.0L290.0 124.0L290.0 152.0L70.0 136.0Z" fill="#7a5f43"/>
-<path d="M0.0 216.0L70.0 216.0L290.0 232.0L360.0 232.0L360.0 250.0L0.0 250.0Z" fill="#7a5f43"/>
-<path d="M70.0 136.0L290.0 152.0L290.0 232.0L70.0 216.0Z" fill="url(#w)"/>
+<path d="M70.0 108.0L290.0 128.0L290.0 156.0L70.0 136.0Z" fill="#7a5f43"/>
+<path d="M0.0 216.0L70.0 216.0L290.0 236.0L360.0 236.0L360.0 252.0L0.0 252.0Z" fill="#7a5f43"/>
+<path d="M70.0 136.0L290.0 156.0L290.0 236.0L70.0 216.0Z" fill="#0b0f17"/>
 <rect x="0.0" y="106.0" width="70.0" height="110.0" rx="0" fill="url(#w)"/>
 <line x1="0.0" y1="106.0" x2="70.0" y2="106.0" stroke="#7cc6ff" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M290.0 152.0L306.0 156.0L322.0 176.0L330.0 232.0L290.0 232.0Z" fill="url(#w)"/>
-<line x1="70.0" y1="136.0" x2="290.0" y2="152.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
-<line x1="70.0" y1="216.0" x2="290.0" y2="232.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
-<line x1="76.0" y1="106.0" x2="352.0" y2="106.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 5"/>
-<line x1="40.0" y1="121.0" x2="40.0" y2="114.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
-<polygon points="40.0,108.0 43.1,114.0 36.9,114.0" fill="#ffd166"/>
-<line x1="40.0" y1="121.0" x2="40.0" y2="128.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
-<polygon points="40.0,134.0 36.9,128.0 43.1,128.0" fill="#ffd166"/>
-<line x1="0.0" y1="136.0" x2="70.0" y2="136.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
-<text x="34" y="126" font-size="14" fill="#ffd166" font-weight="700" text-anchor="end">1.5</text>
-<line x1="290.0" y1="152.0" x2="352.0" y2="152.0" stroke="#b4bfcd" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
-<line x1="351.0" y1="129.0" x2="351.0" y2="114.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
-<polygon points="351.0,108.0 354.1,114.0 347.9,114.0" fill="#ffd166"/>
-<line x1="351.0" y1="129.0" x2="351.0" y2="144.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
-<polygon points="351.0,150.0 347.9,144.0 354.1,144.0" fill="#ffd166"/>
-<text x="318" y="134" font-size="14" fill="#ffd166" font-weight="700" text-anchor="middle"><tspan font-family="STIX Two Text,Cambria Math,Times New Roman,serif" font-style="italic">H</tspan>＝2.5</text>
-<line x1="120.0" y1="184.0" x2="182.0" y2="188.4" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
-<polygon points="190.0,189.0 181.7,192.6 182.3,184.3" fill="#f4f7fb"/>
-<text x="180" y="214" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="middle">4 m × 4 m，長 100 m</text>
-<text x="180" y="96" font-size="13.5" fill="#7cc6ff" font-weight="400" text-anchor="middle">上游水面</text>
-<rect x="12.0" y="266.0" width="162.0" height="92.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
-<text x="93" y="290" font-size="15" fill="#f4f7fb" font-weight="700" text-anchor="middle">卡在入口</text>
-<text x="93" y="314" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">像從洞口噴進去</text>
-<text x="93" y="344" font-size="18" fill="#f4f7fb" font-weight="800" text-anchor="middle">92.8 cms</text>
-<rect x="186.0" y="266.0" width="162.0" height="92.0" rx="10" fill="#182234" stroke="#ffd166" stroke-width="2.4"/>
-<text x="267" y="290" font-size="15" fill="#ffd166" font-weight="700" text-anchor="middle">卡在管內和出口</text>
-<text x="267" y="314" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">摩擦、出口都耗能</text>
-<text x="267" y="344" font-size="18" fill="#ffd166" font-weight="800" text-anchor="middle">82.8 cms</text>
-<rect x="12.0" y="370.0" width="336.0" height="48.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
-<text x="180" y="400" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">最窄的關卡決定流量 → 取 82.8</text>
+<path d="M70 138C88 140 96 161 120 164.5L290 180L290 236L70 216Z" fill="url(#w)"/>
+<path d="M70 138C88 140 96 161 120 164.5L290 180" fill="none" stroke="#7cc6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290.0 180.0L308.0 186.0L322.0 202.0L330.0 236.0L290.0 236.0Z" fill="url(#w)"/>
+<line x1="70.0" y1="136.0" x2="290.0" y2="156.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
+<line x1="70.0" y1="216.0" x2="290.0" y2="236.0" stroke="#56637d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="70.0" cy="176.0" r="5" fill="#ffd166"/>
+<line x1="16.0" y1="176.0" x2="66.0" y2="176.0" stroke="#ffd166" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="28.0" y1="141.5" x2="28.0" y2="114.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="28.0,108.0 31.1,114.0 24.9,114.0" fill="#ffd166"/>
+<line x1="28.0" y1="141.5" x2="28.0" y2="169.0" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="28.0,175.0 24.9,169.0 31.1,169.0" fill="#ffd166"/>
+<text x="35" y="150" font-size="14" fill="#ffd166" font-weight="700" text-anchor="start">3.5 m</text>
+<text x="226" y="170" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">空氣</text>
+<line x1="150.0" y1="187.0" x2="203.0" y2="191.8" stroke="#f4f7fb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="212.0,192.6 202.6,196.5 203.5,187.1" fill="#f4f7fb"/>
+<text x="196" y="214" font-size="13.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">水只有 2.7 m 深</text>
+<text x="180" y="96" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">管高 4 m、長 100 m</text>
+<rect x="12.0" y="268.0" width="162.0" height="84.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="93" y="293" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">坡度給的高差</text>
+<text x="93" y="331" font-size="22" fill="#f4f7fb" font-weight="800" text-anchor="middle">1.0 m</text>
+<rect x="186.0" y="268.0" width="162.0" height="84.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
+<text x="267" y="293" font-size="14" fill="#b4bfcd" font-weight="400" text-anchor="middle">滿管時摩擦用掉</text>
+<text x="267" y="331" font-size="22" fill="#f4f7fb" font-weight="800" text-anchor="middle">0.45 m</text>
+<rect x="12.0" y="364.0" width="336.0" height="94.0" rx="10" fill="#182234" stroke="#ffd166" stroke-width="2.2"/>
+<text x="180" y="390" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">給的比用掉的多：水加速、變淺</text>
+<text x="180" y="414" font-size="14.5" fill="#f4f7fb" font-weight="400" text-anchor="middle">管子裝不滿，瓶頸在入口</text>
+<text x="180" y="443" font-size="18" fill="#ffd166" font-weight="800" text-anchor="middle">排水量 ＝ 92.8 cms</text>
 </svg>

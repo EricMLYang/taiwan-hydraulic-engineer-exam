@@ -23,7 +23,9 @@
 <text x="108" y="194" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="end">留：滯洪池</text>
 <text x="292" y="176" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">分：分洪道</text>
 <text x="126" y="276" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">擋：堤防</text>
-<text x="258" y="276" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="middle">導：疏濬</text>
+<path d="M208 256Q213 274 213.500 290" fill="none" stroke="#ffd166" stroke-width="5" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<line x1="219" y1="280" x2="229" y2="280" stroke="#ffd166" stroke-width="1.6" stroke-linecap="round"/>
+<text x="233" y="285" font-size="14.5" fill="#f4f7fb" font-weight="700" text-anchor="start">導：疏濬</text>
 <text x="30" y="310" font-size="14" fill="#f4f7fb" font-weight="700" text-anchor="middle">海</text>
 <rect x="12.0" y="332.0" width="336.0" height="110.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="357" font-size="14" fill="#f4f7fb" font-weight="400" text-anchor="start">擋：把水圍在河道裡</text>

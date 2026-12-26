@@ -2,7 +2,7 @@
 <title>入口淹沒時，先問：卡在哪裡？</title><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fd0"/><stop offset="1" stop-color="#174a78"/></linearGradient></defs>
 <rect width="360" height="500" rx="12" fill="#10151f"/>
 <text x="180" y="31" font-size="17" fill="#f4f7fb" font-weight="800" text-anchor="middle">入口淹沒時，先問：卡在哪裡？</text>
-<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">兩種都算，取流量小的那個</text>
+<text x="180" y="53" font-size="13.5" fill="#b4bfcd" font-weight="400" text-anchor="middle">坡陡、下游低看上圖；坡緩、下游高看下圖</text>
 <rect x="12.0" y="74.0" width="336.0" height="184.0" rx="10" fill="#182234" stroke="#3a4d70" stroke-width="1.5"/>
 <text x="24" y="99" font-size="15" fill="#ffd166" font-weight="800" text-anchor="start">入口控制：卡在門口</text>
 <path d="M18.0 220.0L342.0 220.0L342.0 232.0L18.0 232.0Z" fill="#7a5f43"/>
